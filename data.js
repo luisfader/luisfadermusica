@@ -937,11 +937,17 @@ window.PORTAL={
        "src": "audio/volny-v-chetyre-ruki/03-maska-sladkogo-obmana.mp3",
        "d": "3:07",
        "ly": 1
+      },
+      {
+       "t": "Весна после вьюги",
+       "src": "audio/volny-v-chetyre-ruki/04-vesna-posle-vyugi.mp3",
+       "d": "3:12",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AAM",
-     "voice": "SSS"
+     "mood": "AAME",
+     "voice": "SSSS"
     }
    ],
    "tr": {
