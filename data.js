@@ -931,11 +931,17 @@ window.PORTAL={
        "src": "audio/volny-v-chetyre-ruki/02-odno-serdce.mp3",
        "d": "3:19",
        "ly": 1
+      },
+      {
+       "t": "Маска сладкого обмана",
+       "src": "audio/volny-v-chetyre-ruki/03-maska-sladkogo-obmana.mp3",
+       "d": "3:07",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AA",
-     "voice": "SS"
+     "mood": "AAM",
+     "voice": "SSS"
     }
    ],
    "tr": {
