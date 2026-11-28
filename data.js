@@ -925,11 +925,17 @@ window.PORTAL={
        "src": "audio/volny-v-chetyre-ruki/01-v-chetyre-ruki.mp3",
        "d": "3:33",
        "ly": 1
+      },
+      {
+       "t": "Одно сердце",
+       "src": "audio/volny-v-chetyre-ruki/02-odno-serdce.mp3",
+       "d": "3:19",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "A",
-     "voice": "S"
+     "mood": "AA",
+     "voice": "SS"
     }
    ],
    "tr": {
