@@ -968,7 +968,7 @@ window.PORTAL={
       },
       {
        "t": "Наши мгновения",
-       "src": "audio/volny-v-chetyre-ruki/09-nashi-mgnoveniya.mp3",
+       "src": "audio/volny-v-chetyre-ruki/09-nashi-mgnoveniya-final.mp3",
        "d": "2:45",
        "ly": 1
       }
