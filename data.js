@@ -2455,11 +2455,17 @@ window.PORTAL={
        "src": "audio/dikij-chas/02-ljubav-i-bol.mp3",
        "d": "2:42",
        "ly": 1
+      },
+      {
+       "t": "Дивљи час",
+       "src": "audio/dikij-chas/03-divlji-chas.mp3",
+       "d": "2:28",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AL",
-     "voice": "SS"
+     "mood": "ALA",
+     "voice": "SSS"
     }
    ]
   },
