@@ -2405,6 +2405,59 @@ window.PORTAL={
    ]
   },
   {
+   "id": "dikij",
+   "repo": "dikij-chas",
+   "title": "Дикий час",
+   "lang": "sr",
+   "author": "Роберт Фадер",
+   "accent": "#e0582e",
+   "place": {
+    "es": "Belgrado",
+    "ru": "Белград",
+    "en": "Belgrade",
+    "it": "Belgrado"
+   },
+   "tr": {
+    "es": "La hora salvaje",
+    "en": "The Wild Hour",
+    "it": "L'ora selvaggia"
+   },
+   "blurb": {
+    "es": "Belgrado es una ciudad con secretos: bajo sus calles y sus murallas antiguas se esconden fuerzas de las que nadie quiere hablar. Luis, pintor y viajero solitario, llega a Serbia para dibujar ciudades y aprender el idioma. Un encuentro casual con Natasha, una mujer de carácter y con un pasado difícil, lo mete en un juego peligroso de leyendas antiguas, conspiradores e intrigas de espías. Y a veces es la ciudad la que te elige a vos.",
+    "ru": "Белград — город с тайной: под его улицами и древними стенами скрываются силы, о которых предпочитают молчать. Луис, одинокий художник и путешественник, приезжает в Сербию, чтобы рисовать города и учить язык. Случайная встреча с Наташей — местной женщиной с характером и непростым прошлым — втягивает его в опасную игру, где переплетаются древние легенды, заговорщики и шпионские интриги. Иногда город выбирает тебя.",
+    "en": "Belgrade is a city with a secret: beneath its streets and ancient walls lie forces no one likes to talk about. Luis, a lonely painter and traveller, comes to Serbia to draw cities and learn the language. A chance meeting with Natasha, a local woman with a strong character and a difficult past, pulls him into a dangerous game of ancient legends, conspirators and spy intrigue. Sometimes the city chooses you.",
+    "it": "Belgrado è una città con un segreto: sotto le sue strade e le sue antiche mura si nascondono forze di cui nessuno vuole parlare. Luis, pittore e viaggiatore solitario, arriva in Serbia per disegnare città e imparare la lingua. Un incontro casuale con Natasha, una donna del posto con un carattere forte e un passato difficile, lo trascina in un gioco pericoloso di antiche leggende, cospiratori e intrighi di spie. A volte è la città a scegliere te."
+   },
+   "kind": {
+    "es": "Música de la novela",
+    "ru": "Музыка к роману",
+    "en": "Music from the novel",
+    "it": "Musica del romanzo"
+   },
+   "discs": [
+    {
+     "name": {
+      "es": "Дикий час",
+      "ru": "Дикий час",
+      "en": "Дикий час",
+      "it": "Дикий час"
+     },
+     "cover": "img/mundos/dikij-chas.jpg",
+     "tracks": [
+      {
+       "t": "Моја тајна",
+       "src": "audio/dikij-chas/01-moja-tajna.mp3",
+       "d": "2:40",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "A",
+     "voice": "S"
+    }
+   ]
+  },
+  {
    "id": "piramidy",
    "repo": "dikij-chas-tajna-piramid",
    "title": "Дикий час: Тайна пирамид",
@@ -2463,17 +2516,11 @@ window.PORTAL={
        "t": "Пробуждение любви",
        "src": "audio/dikij-chas-tajna-piramid/04-probuzhdenie-lyubvi.mp3",
        "d": "3:53"
-      },
-      {
-       "t": "Моја тајна",
-       "src": "audio/dikij-chas-tajna-piramid/05-moja-tajna.mp3",
-       "d": "2:40",
-       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AFAAA",
-     "voice": "SSSSS"
+     "mood": "AFAA",
+     "voice": "SSSS"
     }
    ]
   },
@@ -2532,6 +2579,25 @@ window.PORTAL={
   }
  ],
  "sagas": [
+  {
+   "id": "dikij",
+   "name": {
+    "es": "La hora salvaje",
+    "ru": "Дикий час",
+    "en": "The Wild Hour",
+    "it": "L'ora selvaggia"
+   },
+   "note": {
+    "es": "Luis y Natasha, de Belgrado a las pirámides de Visoko",
+    "ru": "Луис и Наташа: от Белграда до пирамид Високо",
+    "en": "Luis and Natasha, from Belgrade to the pyramids of Visoko",
+    "it": "Luis e Natasha, da Belgrado alle piramidi di Visoko"
+   },
+   "worlds": [
+    "dikij",
+    "piramidy"
+   ]
+  },
   {
    "id": "volny",
    "name": {
