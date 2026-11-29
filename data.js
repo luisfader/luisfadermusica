@@ -971,11 +971,17 @@ window.PORTAL={
        "src": "audio/volny-v-chetyre-ruki/09-nashi-mgnoveniya-final.mp3",
        "d": "2:45",
        "ly": 1
+      },
+      {
+       "t": "Тайна твоих нот",
+       "src": "audio/volny-v-chetyre-ruki/10-tajna-tvoih-not.mp3",
+       "d": "3:44",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AAMEMALLA",
-     "voice": "SSSSSiSiS"
+     "mood": "AAMEMALLAM",
+     "voice": "SSSSSiSiSS"
     }
    ],
    "tr": {
