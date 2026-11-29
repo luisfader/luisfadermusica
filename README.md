@@ -35,7 +35,7 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 | Сердце дракона (álbum «Corazón de dragón») | ruso | [podcasts](https://luisfader.github.io/podcasts/) (`novels/serdce-drakona/music/`) |
 | Венецианская маска (no confundir con *Maschera di Venezia*: son novelas distintas) | ruso | en este mismo portal (`audio/venecianskaya-maska/`) |
 | Голос | ruso | [litmir](https://luisfader.github.io/litmir/) (`novels/golos/music/`) |
-| Дикий час: Тайна пирамид | ruso | en este mismo portal (`audio/dikij-chas-tajna-piramid/`); el segundo disco, *Дикий час* (canciones en serbio), en `audio/dikij-chas/` |
+| Дикий час: Тайна пирамид | ruso | en este mismo portal (`audio/dikij-chas-tajna-piramid/`) |
 | Женщина из лепестков | ruso | en este mismo portal (`audio/zhenshchina-iz-lepestkov/`) |
 
 ## Donaciones
