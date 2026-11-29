@@ -2575,7 +2575,6 @@ window.PORTAL={
       "it": "Женщина из лепестков"
      },
      "cover": "img/mundos/zhenshchina-iz-lepestkov.jpg",
-     "released": "2026-11-29",
      "tracks": [
       {
        "t": "Женщина из лепестков",
