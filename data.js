@@ -940,11 +940,16 @@ window.PORTAL={
        "src": "audio/volny-narisovannyj-mir/03-narisovannye-mirazhi.mp3",
        "d": "3:37",
        "ly": 1
+      },
+      {
+       "t": "Миражи",
+       "src": "audio/volny-narisovannyj-mir/04-mirazhi.mp3",
+       "d": "2:58"
       }
      ],
      "pending": 0,
-     "mood": "ELA",
-     "voice": "SSS"
+     "mood": "ELAM",
+     "voice": "SSSi"
     },
     {
      "name": {
