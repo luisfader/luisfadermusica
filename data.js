@@ -3,6 +3,8 @@
    Cada disco tiene «mood»: una letra por pista (A amor, L lluvia, F lucha, M misterio, E esperanza)
    que decide en qué mezcla va.
    «voice»: S si la pista tiene voz (canción), i si es instrumental.
+   «sagas» (al final): agrupa varias novelas en una saga para la vista «Por saga». Una novela con
+   varios discos que no esté en ninguna saga sale sola como grupo; las de un solo disco van juntas al final.
    «released» (AAAA-MM-DD): fecha de salida del disco; durante 21 días el portal lo anuncia
    arriba como «Nuevo álbum». Todo disco nuevo debería llevarla.
    «ly»: la pista tiene letra en letras/<novela>/<archivo>.txt; «lyt»: traducciones disponibles. */
@@ -2430,6 +2432,49 @@ window.PORTAL={
      "mood": "AFAA",
      "voice": "SSSS"
     }
+   ]
+  }
+ ],
+ "sagas": [
+  {
+   "id": "volny",
+   "name": {
+    "es": "Ondas de amor",
+    "ru": "Волны любви",
+    "en": "Волны любви",
+    "it": "Onde d'amore"
+   },
+   "note": {
+    "es": "La misma historia de amor en ruso, castellano e italiano",
+    "ru": "Одна история любви на русском, испанском и итальянском",
+    "en": "One love story in Russian, Spanish and Italian",
+    "it": "La stessa storia d'amore in russo, spagnolo e italiano"
+   },
+   "worlds": [
+    "volny",
+    "ondas",
+    "onde",
+    "momento"
+   ]
+  },
+  {
+   "id": "predchuvstvie",
+   "name": {
+    "es": "La Corazonada",
+    "ru": "Предчувствие",
+    "en": "Предчувствие",
+    "it": "Предчувствие"
+   },
+   "note": {
+    "es": "Después de la catástrofe: la fortaleza, Oxana y las bandas de Nuestra Utopía",
+    "ru": "После катастрофы: крепость, Оксана и группы «Нашей утопии»",
+    "en": "After the catastrophe: the fortress, Oxana and the bands of Nuestra Utopía",
+    "it": "Dopo la catastrofe: la fortezza, Oxana e le band di Nuestra Utopía"
+   },
+   "worlds": [
+    "predchuvstvie",
+    "corazonada",
+    "horizonte"
    ]
   }
  ],

@@ -57,6 +57,12 @@ La única salida del portal es la de donaciones: «Donar» en el menú de arriba
 
 Sitio estático para GitHub Pages: rama `main`, carpeta raíz.
 
+## Discos por saga
+
+Arriba de la cuadrícula de discos hay dos opciones: «Todos» (como siempre) y «Por saga». La elección queda guardada en cada navegador. En «Por saga», los discos se agrupan y cada grupo tiene su botón «Escuchar la saga», que pasa todos sus discos en orden.
+
+Las sagas se arman en `data.js`, en la lista `sagas`: cada una tiene `id`, nombre (`name`) y una línea (`note`) en los cuatro idiomas, y las novelas que junta (`worlds`, con los `id` de cada novela). Una novela con varios discos que no está en ninguna saga (por ejemplo *Северная любовь*) aparece como grupo propio. Las de un solo disco van juntas al final, en «Otras novelas».
+
 ## Anuncio de álbum nuevo
 
 Cuando sale un disco nuevo, el portal lo anuncia solo: en la portada aparece una etiqueta «Nuevo álbum: …» y, arriba de todo, un aviso grande con la tapa, «Escuchar» y «Abrir el disco»; en la cuadrícula el disco lleva la marca «Nuevo». Para que pase, el disco tiene que tener en `data.js` su fecha de salida: `"released": "AAAA-MM-DD"` (por ejemplo, *В четыре руки* tiene `"released": "2026-11-28"`). El anuncio dura 21 días (`NEW_DAYS` en `app.js`); si hay varios discos nuevos, salen todos, el más reciente primero. Con una fecha futura, el anuncio espera hasta ese día. Cada visitante puede cerrar un anuncio con la ✕ y ya no le vuelve a aparecer ese.

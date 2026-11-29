@@ -441,3 +441,13 @@ html.album-open{overflow:hidden}
 }
 .share-btn svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .av-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* Discos por saga */
+.view-pick{margin:-1.25rem 0 2rem}
+.saga{margin:0 0 3rem}
+.saga-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;padding:0 0 .9rem;margin:0 0 1.25rem;border-bottom:1px solid var(--rule);border-image:linear-gradient(90deg,var(--w),transparent 70%) 1}
+.saga-head h3{margin:0;font-size:clamp(1.5rem,3.5vw,2.1rem);line-height:1.1;font-weight:800;color:var(--paper)}
+.saga-head p{margin:.25rem 0 0;font-family:var(--sans);font-size:.95rem;color:var(--muted)}
+.saga-play{padding:.5rem 1rem;font-size:.95rem}
+.saga-play svg{width:.9rem;height:.9rem;fill:currentColor}
+.saga-play.on{border-color:var(--w);color:var(--w)}

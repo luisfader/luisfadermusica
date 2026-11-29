@@ -26,6 +26,7 @@
   const S = {
     es:{
       newH:"Nuevo álbum", newOut:d=>"Salió el "+d, newSoon:"Ya está para escuchar", newClose:"Ocultar el anuncio", newBadge:"Nuevo",
+      viewPick:"Cómo ver los discos", viewAll:"Todos", viewSaga:"Por saga", sagaInfo:(n,d)=>n+(n===1?" novela":" novelas")+" · "+d+(d===1?" disco":" discos"), sagaDiscs:d=>d+(d===1?" disco":" discos"), sagaPlay:"Escuchar la saga", sagaOthers:"Otras novelas", sagaOthersP:"Bandas sonoras de un solo disco",
       navCanal:"Canal", chanH:"Música nueva", chanP:"Canciones e instrumentales que van saliendo de a una, de las novelas o de cualquier otra cosa.", chanFrom:"Canal de Luis Fader", chanMore:"Ver publicaciones anteriores", chanShare:"Compartir", chanCopied:"Enlace copiado", chanLyrics:"Ver la letra",
       title:"Luis Fader — bandas sonoras de sus novelas",
       desc:"Las bandas sonoras de las novelas de Luis Fader en un solo lugar: Mendoza, la fortaleza turquesa, el horizonte después de la catástrofe, Verdegrado y Sinea.",
@@ -50,6 +51,7 @@
     },
     ru:{
       newH:"Новый альбом", newOut:d=>"Вышел "+d, newSoon:"Уже можно слушать", newClose:"Скрыть объявление", newBadge:"Новинка",
+      viewPick:"Как показывать альбомы", viewAll:"Все", viewSaga:"По сагам", sagaInfo:(n,d)=>ruPlural(n,"роман","романа","романов")+" · "+ruPlural(d,"альбом","альбома","альбомов"), sagaDiscs:d=>ruPlural(d,"альбом","альбома","альбомов"), sagaPlay:"Слушать сагу", sagaOthers:"Другие романы", sagaOthersP:"Саундтреки из одного альбома",
       navCanal:"Канал", chanH:"Новая музыка", chanP:"Песни и инструментальные треки, которые выходят по одному: из романов и не только.", chanFrom:"Канал Луиса Фадера", chanMore:"Показать предыдущие публикации", chanShare:"Поделиться", chanCopied:"Ссылка скопирована", chanLyrics:"Показать текст",
       title:"Луис Фадер — саундтреки к его романам",
       desc:"Саундтреки к романам Луиса Фадера в одном месте: Мендоса, бирюзовая крепость, горизонт после катастрофы, Вердеград и Синея.",
@@ -74,6 +76,7 @@
     },
     en:{
       newH:"New album", newOut:d=>"Out "+d, newSoon:"Out now", newClose:"Hide this announcement", newBadge:"New",
+      viewPick:"How to show the albums", viewAll:"All", viewSaga:"By saga", sagaInfo:(n,d)=>n+(n===1?" novel":" novels")+" · "+d+(d===1?" album":" albums"), sagaDiscs:d=>d+(d===1?" album":" albums"), sagaPlay:"Play the saga", sagaOthers:"Other novels", sagaOthersP:"Single-album soundtracks",
       navCanal:"Channel", chanH:"New music", chanP:"Songs and instrumentals released one at a time, from the novels or from anywhere else.", chanFrom:"Luis Fader's channel", chanMore:"Show earlier posts", chanShare:"Share", chanCopied:"Link copied", chanLyrics:"Show the lyrics",
       title:"Luis Fader — soundtracks to his novels",
       desc:"The soundtracks to Luis Fader's novels in one place: Mendoza, the turquoise fortress, the horizon after the catastrophe, Verdegrad and Sinea.",
@@ -98,6 +101,7 @@
     },
     it:{
       newH:"Nuovo album", newOut:d=>"Uscito il "+d, newSoon:"Già da ascoltare", newClose:"Nascondi l'annuncio", newBadge:"Nuovo",
+      viewPick:"Come mostrare gli album", viewAll:"Tutti", viewSaga:"Per saga", sagaInfo:(n,d)=>n+(n===1?" romanzo":" romanzi")+" · "+d+(d===1?" album":" album"), sagaDiscs:d=>d+" album", sagaPlay:"Ascolta la saga", sagaOthers:"Altri romanzi", sagaOthersP:"Colonne sonore di un solo album",
       navCanal:"Canale", chanH:"Musica nuova", chanP:"Canzoni e brani strumentali che escono uno alla volta, dai romanzi o da qualsiasi altra cosa.", chanFrom:"Il canale di Luis Fader", chanMore:"Mostra i post precedenti", chanShare:"Condividi", chanCopied:"Link copiato", chanLyrics:"Mostra il testo",
       title:"Luis Fader — le colonne sonore dei suoi romanzi",
       desc:"Le colonne sonore dei romanzi di Luis Fader in un solo posto: Mendoza, la fortezza turchese, l'orizzonte dopo la catastrofe, Verdegrado e Sinea.",
@@ -620,11 +624,56 @@
     if(p && !p.disabled){ const k = "d"+p.dataset.playdisc; if(current.qk === k){ toggle(); return; } start(k, 0); }
   });
 
+  /* ---------- Vista de los discos: todos juntos o por saga ----------
+     Las sagas están en data.js («sagas»): cada una junta varias novelas. Una novela con varios
+     discos que no está en ninguna saga forma su propio grupo; las de un solo disco van al final. */
+  let view = "all";
+  try{ if(localStorage.getItem("fader-view") === "saga") view = "saga"; }catch(e){}
+  const sagaGroups = () => {
+    const used = new Set(), groups = [];
+    (D.sagas || []).forEach(sg => {
+      const ws = sg.worlds.map(id => D.worlds.find(w => w.id === id)).filter(Boolean);
+      if(!ws.length) return; ws.forEach(w => used.add(w));
+      groups.push({key: "s:"+sg.id, name: tx(sg.name), note: tx(sg.note), worlds: ws});
+    });
+    D.worlds.filter(w => !used.has(w) && w.discs.length > 1).forEach(w => { used.add(w);
+      groups.push({key: "s:"+w.id, name: w.title, lang: w.lang, note: w.tr && w.tr[L] || "", worlds: [w]}); });
+    const rest = D.worlds.filter(w => !used.has(w));
+    if(rest.length) groups.push({key: "s:otras", name: T.sagaOthers, note: T.sagaOthersP, worlds: rest, others: true});
+    groups.forEach(g => { g.discs = g.worlds.flatMap(w => w.discs); queues[g.key] = g.discs.flatMap(d => queues["d"+discs.indexOf(d)] || []); });
+    return groups;
+  };
   function renderWorlds(){
-    $("#worlds").innerHTML = '<div class="albums">'+discs.filter(d => !d.world.canal).map(card).join("")+'</div>';
+    $("#view-pick").innerHTML = ["all","saga"].map(v => '<button type="button" data-view="'+v+'" aria-pressed="'+(view===v)+'">'+esc(v==="all" ? T.viewAll : T.viewSaga)+'</button>').join("");
+    $("#view-pick").setAttribute("aria-label", T.viewPick);
+    const groups = sagaGroups();
+    if(view === "saga"){
+      $("#worlds").innerHTML = groups.map(g => {
+        const info = g.others ? T.sagaDiscs(g.discs.length) : T.sagaInfo(g.worlds.length, g.discs.length);
+        const playing = current.qk === g.key;
+        return '<section class="saga" style="--w:'+g.worlds[0].accent+'">'+
+          '<div class="saga-head"><div><h3'+(g.lang ? ' lang="'+esc(g.lang)+'"' : '')+'>'+esc(g.name)+'</h3>'+
+          '<p>'+(g.note ? esc(g.note)+' · ' : '')+esc(info)+'</p></div>'+
+          (g.others ? '' : '<button type="button" class="btn saga-play'+(playing ? ' on' : '')+'" data-playsaga="'+esc(g.key)+'">'+PLAY_ICON+'<span>'+esc(T.sagaPlay)+'</span></button>')+
+          '</div><div class="albums">'+g.discs.map(card).join("")+'</div></section>';
+      }).join("");
+    } else {
+      $("#worlds").innerHTML = '<div class="albums">'+discs.filter(d => !d.world.canal).map(card).join("")+'</div>';
+    }
     renderAlbum();
     markCurrent();
   }
+  $("#view-pick").addEventListener("click", e => {
+    const b = e.target.closest("[data-view]"); if(!b || b.dataset.view === view) return;
+    view = b.dataset.view;
+    try{ localStorage.setItem("fader-view", view); }catch(err){}
+    renderWorlds();
+  });
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-playsaga]"); if(!b) return;
+    const k = b.dataset.playsaga; if(current.qk === k){ toggle(); return; }
+    start(k, 0); renderWorlds();
+  });
 
   /* ---------- Mezclas ---------- */
   const PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19 12 7 19.5z"/></svg>';
