@@ -3,6 +3,8 @@
    Cada disco tiene «mood»: una letra por pista (A amor, L lluvia, F lucha, M misterio, E esperanza)
    que decide en qué mezcla va.
    «voice»: S si la pista tiene voz (canción), i si es instrumental.
+   «released» (AAAA-MM-DD): fecha de salida del disco; durante 21 días el portal lo anuncia
+   arriba como «Nuevo álbum». Todo disco nuevo debería llevarla.
    «ly»: la pista tiene letra en letras/<novela>/<archivo>.txt; «lyt»: traducciones disponibles. */
 window.PORTAL={
  "worlds": [
@@ -917,6 +919,7 @@ window.PORTAL={
       "en": "В четыре руки",
       "it": "В четыре руки"
      },
+     "released": "2026-11-28",
      "cover": "img/mundos/volny-v-chetyre-ruki.jpg",
      "tracks": [
       {

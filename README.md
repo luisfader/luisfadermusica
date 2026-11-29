@@ -57,6 +57,10 @@ La única salida del portal es la de donaciones: «Donar» en el menú de arriba
 
 Sitio estático para GitHub Pages: rama `main`, carpeta raíz.
 
+## Anuncio de álbum nuevo
+
+Cuando sale un disco nuevo, el portal lo anuncia solo: en la portada aparece una etiqueta «Nuevo álbum: …» y, arriba de todo, un aviso grande con la tapa, «Escuchar» y «Abrir el disco»; en la cuadrícula el disco lleva la marca «Nuevo». Para que pase, el disco tiene que tener en `data.js` su fecha de salida: `"released": "AAAA-MM-DD"` (por ejemplo, *В четыре руки* tiene `"released": "2026-11-28"`). El anuncio dura 21 días (`NEW_DAYS` en `app.js`); si hay varios discos nuevos, salen todos, el más reciente primero. Con una fecha futura, el anuncio espera hasta ese día. Cada visitante puede cerrar un anuncio con la ✕ y ya no le vuelve a aparecer ese.
+
 ## Música nueva (el canal)
 
 Arriba de todo está «Música nueva»: un feed como el de un canal de Telegram, con publicaciones sueltas (una imagen, un texto y una canción o un instrumental), sean o no de una novela. La más nueva va primero; se ven cinco y el resto con «Ver publicaciones anteriores». Cada una tiene su dirección (`#post-<id>`) y un botón «Compartir». Las canciones suenan en el mismo reproductor, con su imagen como portada, y entran en «Todo al azar», en el ranking y, si se les elige un ánimo, en esa mezcla. Mientras no haya ninguna publicación, la sección y su enlace («Canal») no aparecen.

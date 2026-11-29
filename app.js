@@ -25,6 +25,7 @@
 
   const S = {
     es:{
+      newH:"Nuevo álbum", newOut:d=>"Salió el "+d, newSoon:"Ya está para escuchar", newClose:"Ocultar el anuncio", newBadge:"Nuevo",
       navCanal:"Canal", chanH:"Música nueva", chanP:"Canciones e instrumentales que van saliendo de a una, de las novelas o de cualquier otra cosa.", chanFrom:"Canal de Luis Fader", chanMore:"Ver publicaciones anteriores", chanShare:"Compartir", chanCopied:"Enlace copiado", chanLyrics:"Ver la letra",
       title:"Luis Fader — bandas sonoras de sus novelas",
       desc:"Las bandas sonoras de las novelas de Luis Fader en un solo lugar: Mendoza, la fortaleza turquesa, el horizonte después de la catástrofe, Verdegrado y Sinea.",
@@ -48,6 +49,7 @@
       pending:n=>(n===1?"Una canción más todavía sin grabar.":n+" canciones más todavía sin grabar.")+" Sus letras ya están en el sitio."
     },
     ru:{
+      newH:"Новый альбом", newOut:d=>"Вышел "+d, newSoon:"Уже можно слушать", newClose:"Скрыть объявление", newBadge:"Новинка",
       navCanal:"Канал", chanH:"Новая музыка", chanP:"Песни и инструментальные треки, которые выходят по одному: из романов и не только.", chanFrom:"Канал Луиса Фадера", chanMore:"Показать предыдущие публикации", chanShare:"Поделиться", chanCopied:"Ссылка скопирована", chanLyrics:"Показать текст",
       title:"Луис Фадер — саундтреки к его романам",
       desc:"Саундтреки к романам Луиса Фадера в одном месте: Мендоса, бирюзовая крепость, горизонт после катастрофы, Вердеград и Синея.",
@@ -71,6 +73,7 @@
       pending:n=>"Ещё "+ruPlural(n,"песня пока не записана","песни пока не записаны","песен пока не записаны")+". Их тексты уже есть на сайте."
     },
     en:{
+      newH:"New album", newOut:d=>"Out "+d, newSoon:"Out now", newClose:"Hide this announcement", newBadge:"New",
       navCanal:"Channel", chanH:"New music", chanP:"Songs and instrumentals released one at a time, from the novels or from anywhere else.", chanFrom:"Luis Fader's channel", chanMore:"Show earlier posts", chanShare:"Share", chanCopied:"Link copied", chanLyrics:"Show the lyrics",
       title:"Luis Fader — soundtracks to his novels",
       desc:"The soundtracks to Luis Fader's novels in one place: Mendoza, the turquoise fortress, the horizon after the catastrophe, Verdegrad and Sinea.",
@@ -94,6 +97,7 @@
       pending:n=>(n===1?"One more song":n+" more songs")+" not recorded yet. The lyrics are already on the site."
     },
     it:{
+      newH:"Nuovo album", newOut:d=>"Uscito il "+d, newSoon:"Già da ascoltare", newClose:"Nascondi l'annuncio", newBadge:"Nuovo",
       navCanal:"Canale", chanH:"Musica nuova", chanP:"Canzoni e brani strumentali che escono uno alla volta, dai romanzi o da qualsiasi altra cosa.", chanFrom:"Il canale di Luis Fader", chanMore:"Mostra i post precedenti", chanShare:"Condividi", chanCopied:"Link copiato", chanLyrics:"Mostra il testo",
       title:"Luis Fader — le colonne sonore dei suoi romanzi",
       desc:"Le colonne sonore dei romanzi di Luis Fader in un solo posto: Mendoza, la fortezza turchese, l'orizzonte dopo la catastrofe, Verdegrado e Sinea.",
@@ -492,6 +496,47 @@
      Cada disco es un cuadrado; al tocarlo se abre su página, con la portada, la
      información y todas sus pistas. La página del disco tiene su propia dirección
      (#disco-<novela>-<n>), así el botón «atrás» del teléfono la cierra. */
+  /* ---------- Anuncio de álbum nuevo ----------
+     Cada disco puede llevar «released» (fecha de salida, AAAA-MM-DD) en data.js. Durante NEW_DAYS
+     días después de esa fecha, arriba del portal aparece el anuncio «Nuevo álbum» (si hay varios,
+     el más reciente primero) y el disco lleva la marca «Nuevo» en la cuadrícula. Con fecha futura
+     no se anuncia hasta ese día. Cada visitante puede ocultar un anuncio y no le vuelve a salir. */
+  const NEW_DAYS = 21, DAY = 864e5;
+  const relTime = d => d.released ? Date.parse(d.released + (d.released.length <= 10 ? "T00:00:00" : "")) : NaN;
+  const isNew = d => { const t = relTime(d), now = Date.now(); return t <= now && now - t < NEW_DAYS * DAY; };
+  const newKey = d => "fader-new-" + d.world.id + "-" + (d.world.discs.indexOf(d) + 1) + "-" + d.released;
+  const newSeen = d => { try{ return localStorage.getItem(newKey(d)) === "1"; }catch(e){ return false; } };
+  function renderNew(){
+    const box = $("#estreno");
+    const list = discs.filter(d => !d.world.canal && isNew(d) && !newSeen(d)).sort((a,b) => relTime(b) - relTime(a));
+    box.hidden = !list.length;
+    const chip = $("#new-chip"), top = list[0];
+    chip.hidden = !top;
+    if(top){ const di = discs.indexOf(top);
+      chip.href = albumHash(top); chip.dataset.album = di; chip.style.setProperty("--w", top.world.accent);
+      chip.innerHTML = '<span class="new-dot" aria-hidden="true"></span><b>'+esc(T.newH)+':</b> <span lang="'+esc(top.world.lang)+'">'+esc(tx(top.name))+'</span>'; }
+    box.innerHTML = list.map(d => {
+      const di = discs.indexOf(d), w = d.world, name = tx(d.name), t = relTime(d);
+      const when = Date.now() - t < DAY ? T.newSoon : T.newOut(fmtDate(d.released));
+      return '<article class="new-al" style="--w:'+w.accent+'">'+
+        '<a class="new-cover" href="'+albumHash(d)+'" data-album="'+di+'"><img src="'+esc(d.cover)+'" alt="'+esc(T.cover(name))+'" width="560" height="560"></a>'+
+        '<div class="new-text">'+
+          '<p class="new-kicker"><span class="new-dot" aria-hidden="true"></span>'+esc(T.newH)+'<span class="new-when">'+esc(when)+'</span></p>'+
+          '<h2 lang="'+esc(w.lang)+'"><a href="'+albumHash(d)+'" data-album="'+di+'">'+esc(name)+'</a></h2>'+
+          '<p class="new-sub">'+(name !== w.title ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : '')+esc(discInfo(d))+'</p>'+
+          '<div class="new-actions"><button type="button" class="btn primary" data-playdisc="'+di+'">'+esc(T.listen)+'</button>'+
+          '<a class="btn" href="'+albumHash(d)+'" data-album="'+di+'">'+esc(T.seeTracks)+'</a></div>'+
+        '</div>'+
+        '<button type="button" class="new-x" data-newx="'+di+'" aria-label="'+esc(T.newClose)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>'+
+      '</article>';
+    }).join("");
+  }
+  document.addEventListener("click", e => {
+    const x = e.target.closest("[data-newx]"); if(!x) return;
+    try{ localStorage.setItem(newKey(discs[+x.dataset.newx]), "1"); }catch(err){}
+    renderNew();
+  });
+
   const PLAY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19 12 7 19.5z"/></svg>';
   const albumHash = d => "#disco-" + d.world.id + "-" + (d.world.discs.indexOf(d) + 1);
   const albumFromHash = h => { const m = /^#disco-(.+)-(\d+)$/.exec(h || ""); if(!m) return -1;
@@ -501,7 +546,7 @@
     const di = discs.indexOf(d), w = d.world, name = tx(d.name);
     return '<div class="al-card" data-card="'+di+'" style="--w:'+w.accent+'">'+
       '<a class="al-link" href="'+albumHash(d)+'" data-album="'+di+'" aria-label="'+esc(T.openAlbum(name))+'">'+
-        '<span class="al-img"><img src="'+esc(d.cover)+'" alt="" loading="lazy" width="560" height="560"></span>'+
+        '<span class="al-img"><img src="'+esc(d.cover)+'" alt="" loading="lazy" width="560" height="560">'+(isNew(d) ? '<span class="al-new">'+esc(T.newBadge)+'</span>' : '')+'</span>'+
         '<span class="al-name" lang="'+esc(w.lang)+'">'+esc(name)+'</span>'+
         '<span class="al-sub">'+(name !== w.title ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : '')+esc(T.tracks(d.tracks.length))+'</span>'+
       '</a>'+
@@ -1336,7 +1381,7 @@
       if(b.getAttribute("role") === "radio") b.setAttribute("aria-label", w.title + (w.tr && w.tr[L] ? " ("+w.tr[L]+")" : ""));
     });
     if(cur >= 0) tune(cur, false);
-    renderWorlds(); renderMixes(); renderTop(); renderCanal(); playerText(); specLabel(); lyLoad(); qRender();
+    renderWorlds(); renderNew(); renderMixes(); renderTop(); renderCanal(); playerText(); specLabel(); lyLoad(); qRender();
     if(audioFailed) $("#p-error").textContent = T.error;
     if(save){
       try{ localStorage.setItem("fader-lang", L); }catch(e){}
