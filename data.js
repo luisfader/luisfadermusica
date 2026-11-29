@@ -949,11 +949,16 @@ window.PORTAL={
        "src": "audio/volny-v-chetyre-ruki/05-sem-ognej.mp3",
        "d": "3:11",
        "ly": 1
+      },
+      {
+       "t": "В четыре руки (фортепиано)",
+       "src": "audio/volny-v-chetyre-ruki/06-v-chetyre-ruki-fortepiano.mp3",
+       "d": "2:41"
       }
      ],
      "pending": 0,
-     "mood": "AAMEM",
-     "voice": "SSSSS"
+     "mood": "AAMEMA",
+     "voice": "SSSSSi"
     }
    ],
    "tr": {
