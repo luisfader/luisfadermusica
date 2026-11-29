@@ -934,11 +934,17 @@ window.PORTAL={
        "src": "audio/volny-narisovannyj-mir/02-odinochestvo-gost.mp3",
        "d": "4:14",
        "ly": 1
+      },
+      {
+       "t": "Нарисованные миражи",
+       "src": "audio/volny-narisovannyj-mir/03-narisovannye-mirazhi.mp3",
+       "d": "3:37",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "EL",
-     "voice": "SS"
+     "mood": "ELA",
+     "voice": "SSS"
     },
     {
      "name": {
