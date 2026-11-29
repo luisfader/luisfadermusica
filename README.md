@@ -61,6 +61,12 @@ Sitio estático para GitHub Pages: rama `main`, carpeta raíz.
 
 Cuando sale un disco nuevo, el portal lo anuncia solo: en la portada aparece una etiqueta «Nuevo álbum: …» y, arriba de todo, un aviso grande con la tapa, «Escuchar» y «Abrir el disco»; en la cuadrícula el disco lleva la marca «Nuevo». Para que pase, el disco tiene que tener en `data.js` su fecha de salida: `"released": "AAAA-MM-DD"` (por ejemplo, *В четыре руки* tiene `"released": "2026-11-28"`). El anuncio dura 21 días (`NEW_DAYS` en `app.js`); si hay varios discos nuevos, salen todos, el más reciente primero. Con una fecha futura, el anuncio espera hasta ese día. Cada visitante puede cerrar un anuncio con la ✕ y ya no le vuelve a aparecer ese.
 
+## Compartir
+
+Cada disco tiene un botón «Compartir» (en su página y en el aviso de álbum nuevo), igual que cada publicación del canal. El enlace no es el del portal con `#`, sino una página propia: `disco/<novela>-<n>/` (por ejemplo https://luisfader.github.io/luisfadermusica/disco/volny-4/) o `post/<id>/`. Telegram, WhatsApp, VK y demás no leen lo que va después de `#`, así que esas páginas son las que llevan la portada, el título y una descripción en las etiquetas `og:`, para que al pegar el enlace se vea la imagen. Quien lo abre pasa solo al disco dentro del portal, en el idioma de quien lo compartió.
+
+Esas páginas las hace `tools/compartir.js` a partir de `data.js` y `canal/posts.js`. No hace falta correrlo a mano: GitHub Actions (`.github/workflows/compartir.yml`) lo corre solo cada vez que cambian esos archivos y sube las páginas en un commit aparte. Si Telegram muestra una vista previa vieja de un enlace, se actualiza mandándole el enlace a @WebpageBot.
+
 ## Música nueva (el canal)
 
 Arriba de todo está «Música nueva»: un feed como el de un canal de Telegram, con publicaciones sueltas (una imagen, un texto y una canción o un instrumental), sean o no de una novela. La más nueva va primero; se ven cinco y el resto con «Ver publicaciones anteriores». Cada una tiene su dirección (`#post-<id>`) y un botón «Compartir». Las canciones suenan en el mismo reproductor, con su imagen como portada, y entran en «Todo al azar», en el ranking y, si se les elige un ánimo, en esa mezcla. Mientras no haya ninguna publicación, la sección y su enlace («Canal») no aparecen.

@@ -496,6 +496,8 @@
      Cada disco es un cuadrado; al tocarlo se abre su página, con la portada, la
      información y todas sus pistas. La página del disco tiene su propia dirección
      (#disco-<novela>-<n>), así el botón «atrás» del teléfono la cierra. */
+
+  const SHARE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v5.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V13"/></svg>';
   /* ---------- Anuncio de álbum nuevo ----------
      Cada disco puede llevar «released» (fecha de salida, AAAA-MM-DD) en data.js. Durante NEW_DAYS
      días después de esa fecha, arriba del portal aparece el anuncio «Nuevo álbum» (si hay varios,
@@ -525,7 +527,8 @@
           '<h2 lang="'+esc(w.lang)+'"><a href="'+albumHash(d)+'" data-album="'+di+'">'+esc(name)+'</a></h2>'+
           '<p class="new-sub">'+(name !== w.title ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : '')+esc(discInfo(d))+'</p>'+
           '<div class="new-actions"><button type="button" class="btn primary" data-playdisc="'+di+'">'+esc(T.listen)+'</button>'+
-          '<a class="btn" href="'+albumHash(d)+'" data-album="'+di+'">'+esc(T.seeTracks)+'</a></div>'+
+          '<a class="btn" href="'+albumHash(d)+'" data-album="'+di+'">'+esc(T.seeTracks)+'</a>'+
+          '<button type="button" class="btn share-btn" data-sharedisc="'+di+'">'+SHARE_SVG+'<span>'+esc(T.chanShare)+'</span></button></div>'+
         '</div>'+
         '<button type="button" class="new-x" data-newx="'+di+'" aria-label="'+esc(T.newClose)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>'+
       '</article>';
@@ -572,7 +575,7 @@
             (tr && name === w.title ? '<p class="av-tr">'+esc(tr)+'</p>' : '')+
             '<p class="av-meta"><b>'+esc(tx(w.place))+'</b>. '+esc(w.author)+', '+esc(inLang(w.lang))+'. '+esc(discInfo(d))+(d.note ? '. '+esc(tx(d.note)) : '')+'.</p>'+
             '<p class="av-desc">'+esc(tx(w.blurb))+'</p>'+
-            '<div class="av-actions"><button type="button" class="btn primary" data-playdisc="'+di+'"'+(getQueue("d"+di).length ? '' : ' disabled')+'>'+esc(T.listen)+'</button></div>'+
+            '<div class="av-actions"><button type="button" class="btn primary" data-playdisc="'+di+'"'+(getQueue("d"+di).length ? '' : ' disabled')+'>'+esc(T.listen)+'</button><button type="button" class="btn share-btn" data-sharedisc="'+di+'">'+SHARE_SVG+'<span>'+esc(T.chanShare)+'</span></button></div>'+
           '</div>'+
         '</div>'+
         '<div class="disc av-tracks">'+saveRow(d)+trackList(d)+'</div>'+
@@ -1302,7 +1305,6 @@
   const linkify = h => h.replace(/(https?:\/\/[^\s<]+[^\s<.,;:!?)»"'])/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
   const paras = s => String(s || "").trim().split(/\n\s*\n/).filter(Boolean).map(p => '<p>'+linkify(esc(p)).replace(/\n/g, "<br>")+'</p>').join("");
   const PP_SVG = '<svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5 18.5 12 8 18.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg>';
-  const SHARE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v5.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V13"/></svg>';
   const LY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h11M4 10h11M4 14h7"/><circle cx="17.5" cy="17" r="2.5"/><path d="M20 17V7l-3 1"/></svg>';
   function renderCanal(){
     const list = CANAL_W.discs, sec = $("#canal");
@@ -1348,14 +1350,26 @@
       box.dataset.done = "1";
     }catch(err){ box.innerHTML = '<p class="ly-msg">'+esc(T.lyError)+'</p>'; }
   }, true);
-  $("#feed").addEventListener("click", async e => {
-    const b = e.target.closest("[data-share]"); if(!b) return;
-    const d = CANAL_W.discs.find(x => x.post.id === b.dataset.share); if(!d) return;
-    const u = new URL(location.href); u.hash = "post-" + d.post.id;
-    const url = u.href;
-    if(navigator.share){ try{ await navigator.share({title: d.post.titulo + " — Luis Fader", url}); return; }catch(err){ if(err && err.name === "AbortError") return; } }
+  /* Compartir: los enlaces van a las páginas disco/<novela>-<n>/ y post/<id>/ (las hace
+     tools/compartir.js), que tienen la imagen y el título para Telegram, WhatsApp, etc.,
+     y pasan solas al disco o a la publicación dentro del portal. */
+  const shareUrl = path => { const u = new URL(path, location.href); if(L !== "es") u.searchParams.set("lang", L); return u.href; };
+  document.addEventListener("click", async e => {
+    const b = e.target.closest("[data-share],[data-sharedisc]"); if(!b) return;
+    let url, title;
+    if(b.dataset.sharedisc != null){
+      const d = discs[+b.dataset.sharedisc]; if(!d) return;
+      url = shareUrl("disco/" + d.world.id + "-" + (d.world.discs.indexOf(d) + 1) + "/");
+      title = tx(d.name) + " — Luis Fader";
+    } else {
+      const d = CANAL_W.discs.find(x => x.post.id === b.dataset.share); if(!d) return;
+      url = shareUrl("post/" + encodeURIComponent(d.post.id) + "/");
+      title = d.post.titulo + " — Luis Fader";
+    }
+    if(navigator.share){ try{ await navigator.share({title, url}); return; }catch(err){ if(err && err.name === "AbortError") return; } }
     try{ await navigator.clipboard.writeText(url); }catch(err){ prompt("", url); return; }
-    const s = b.querySelector("span"); s.textContent = T.chanCopied; setTimeout(() => { s.textContent = T.chanShare; }, 2200);
+    const s = b.querySelector("span"); if(!s) return;
+    s.textContent = T.chanCopied; setTimeout(() => { s.textContent = T.chanShare; }, 2200);
   });
   /* Si se entra con #post-<id>, se muestra esa publicación */
   function canalFromHash(){
