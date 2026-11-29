@@ -2268,11 +2268,36 @@ window.PORTAL={
        "src": "audio/venecianskaya-maska/03-matevirus.mp3",
        "d": "3:51",
        "ly": 1
+      },
+      {
+       "t": "Notte di mistero",
+       "src": "audio/venecianskaya-maska/04-notte-di-mistero.mp3",
+       "d": "4:50"
+      },
+      {
+       "t": "Maschera di Venezia (II)",
+       "src": "audio/venecianskaya-maska/05-maschera-di-venezia-2.mp3",
+       "d": "3:28"
+      },
+      {
+       "t": "Amore lunare",
+       "src": "audio/venecianskaya-maska/06-amore-lunare.mp3",
+       "d": "2:43"
+      },
+      {
+       "t": "Le donne di fuoco",
+       "src": "audio/venecianskaya-maska/07-le-donne-di-fuoco.mp3",
+       "d": "3:33"
+      },
+      {
+       "t": "Balla con me",
+       "src": "audio/venecianskaya-maska/08-balla-con-me.mp3",
+       "d": "4:10"
       }
      ],
      "pending": 0,
-     "mood": "MAF",
-     "voice": "SSS"
+     "mood": "MAFMMAFA",
+     "voice": "SSSSSSSS"
     }
    ]
   },
