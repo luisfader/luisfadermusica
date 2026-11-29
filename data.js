@@ -965,11 +965,17 @@ window.PORTAL={
        "t": "Боль и любовь во мне (фортепиано)",
        "src": "audio/volny-v-chetyre-ruki/08-bol-i-lyubov-vo-mne-fortepiano.mp3",
        "d": "2:43"
+      },
+      {
+       "t": "Наши мгновения",
+       "src": "audio/volny-v-chetyre-ruki/09-nashi-mgnoveniya.mp3",
+       "d": "2:45",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AAMEMALL",
-     "voice": "SSSSSiSi"
+     "mood": "AAMEMALLA",
+     "voice": "SSSSSiSiS"
     }
    ],
    "tr": {
