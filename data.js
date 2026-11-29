@@ -954,11 +954,22 @@ window.PORTAL={
        "t": "В четыре руки (фортепиано)",
        "src": "audio/volny-v-chetyre-ruki/06-v-chetyre-ruki-fortepiano.mp3",
        "d": "2:41"
+      },
+      {
+       "t": "Боль и любовь во мне",
+       "src": "audio/volny-v-chetyre-ruki/07-bol-i-lyubov-vo-mne.mp3",
+       "d": "3:24",
+       "ly": 1
+      },
+      {
+       "t": "Боль и любовь во мне (фортепиано)",
+       "src": "audio/volny-v-chetyre-ruki/08-bol-i-lyubov-vo-mne-fortepiano.mp3",
+       "d": "2:43"
       }
      ],
      "pending": 0,
-     "mood": "AAMEMA",
-     "voice": "SSSSSi"
+     "mood": "AAMEMALL",
+     "voice": "SSSSSiSi"
     }
    ],
    "tr": {
