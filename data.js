@@ -2449,11 +2449,17 @@ window.PORTAL={
        "src": "audio/dikij-chas/01-moja-tajna.mp3",
        "d": "2:40",
        "ly": 1
+      },
+      {
+       "t": "Љубав и бол",
+       "src": "audio/dikij-chas/02-ljubav-i-bol.mp3",
+       "d": "2:42",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "A",
-     "voice": "S"
+     "mood": "AL",
+     "voice": "SS"
     }
    ]
   },
