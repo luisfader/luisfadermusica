@@ -819,18 +819,11 @@ window.PORTAL={
        "d": "4:33",
        "s": "Утро. Финал",
        "ly": 1
-      },
-      {
-       "t": "Столько любви",
-       "src": "https://luisfader.github.io/volny/audio/17-stolko-lyubvi.mp3",
-       "d": "3:58",
-       "s": "Вне глав",
-       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "EMMMAMAFMLLLLLEA",
-     "voice": "iiiiSiSiSSSSSSSS"
+     "mood": "EMMMAMAFMLLLLLE",
+     "voice": "iiiiSiSiSSSSSSS"
     },
     {
      "name": {
@@ -905,11 +898,17 @@ window.PORTAL={
        "src": "audio/volny-gorod-bez-ulybok/11-zolotaya-nit.mp3",
        "d": "3:49",
        "ly": 1
+      },
+      {
+       "t": "Столько любви",
+       "src": "https://luisfader.github.io/volny/audio/17-stolko-lyubvi.mp3",
+       "d": "3:58",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "LEELMELAEEA",
-     "voice": "SSSSSSSiSSS"
+     "mood": "LEELMELAEEAA",
+     "voice": "SSSSSSSiSSSS"
     },
     {
      "name": {
