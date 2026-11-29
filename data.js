@@ -2470,6 +2470,59 @@ window.PORTAL={
      "voice": "SSSS"
     }
    ]
+  },
+  {
+   "id": "lepestki",
+   "repo": "zhenshchina-iz-lepestkov",
+   "title": "Женщина из лепестков",
+   "lang": "ru",
+   "author": "Роберт Фадер",
+   "accent": "#e2566f",
+   "place": {
+    "es": "Una ciudad de adoquines y la Biblioteca del Amor",
+    "ru": "Город старинных улиц и Библиотека Любви",
+    "en": "A town of cobbled streets and the Library of Love",
+    "it": "Una città di ciottoli e la Biblioteca dell'Amore"
+   },
+   "tr": {
+    "es": "La mujer de pétalos",
+    "en": "The Woman of Petals",
+    "it": "La donna di petali"
+   },
+   "blurb": {
+    "es": "Una tarde dorada, un desconocido de ojos gris azulados detiene a Rosa en plena calle, le da una rosa roja y le dice: «Sos muy linda». Minutos después la flor se deshace en sus manos y una lluvia de pétalos luminosos despierta en ella, a los cuarenta y ocho años, un poder que no conocía. Pero detrás del milagro llegan las Brujas de la Discordia, que cada cien años se alimentan del brillo ajeno. Junto a Alex, Rosa busca la respuesta en la Biblioteca del Amor.",
+    "ru": "Однажды золотистым вечером незнакомец с серо-голубыми глазами останавливает Розу посреди улицы, протягивает ей алую розу и говорит: «Ты очень красивая». Через несколько минут цветок рассыпается в её руках, и дождь светящихся лепестков пробуждает в сорокавосьмилетней женщине неведомую силу. Но вслед за чудом приходят Ведьмы Раздора, которые раз в сто лет питаются чужим сиянием. Вместе с Алексом Роза ищет ответ в Библиотеке Любви.",
+    "en": "One golden evening a stranger with grey-blue eyes stops Rosa in the middle of the street, hands her a red rose and says: “You are very beautiful.” Minutes later the flower crumbles in her hands, and a rain of glowing petals awakens in this forty-eight-year-old woman a power she never knew she had. But after the miracle come the Witches of Discord, who every hundred years feed on other people's radiance. With Alex, Rosa looks for the answer in the Library of Love.",
+    "it": "Una sera dorata uno sconosciuto dagli occhi grigio-azzurri ferma Rosa in mezzo alla strada, le porge una rosa rossa e le dice: «Sei bellissima». Pochi minuti dopo il fiore si sfalda tra le sue mani e una pioggia di petali luminosi risveglia in lei, a quarantotto anni, un potere che non sapeva di avere. Ma dopo il miracolo arrivano le Streghe della Discordia, che ogni cento anni si nutrono dello splendore altrui. Insieme ad Alex, Rosa cerca la risposta nella Biblioteca dell'Amore."
+   },
+   "kind": {
+    "es": "Música de la novela",
+    "ru": "Музыка к роману",
+    "en": "Music from the novel",
+    "it": "Musica del romanzo"
+   },
+   "discs": [
+    {
+     "name": {
+      "es": "Женщина из лепестков",
+      "ru": "Женщина из лепестков",
+      "en": "Женщина из лепестков",
+      "it": "Женщина из лепестков"
+     },
+     "cover": "img/mundos/zhenshchina-iz-lepestkov.jpg",
+     "released": "2026-11-29",
+     "tracks": [
+      {
+       "t": "Женщина из лепестков",
+       "src": "audio/zhenshchina-iz-lepestkov/01-zhenshchina-iz-lepestkov.mp3",
+       "d": "2:43"
+      }
+     ],
+     "pending": 0,
+     "mood": "A",
+     "voice": "S"
+    }
+   ]
   }
  ],
  "sagas": [
