@@ -332,8 +332,10 @@ html.album-open{overflow:hidden}
 }
 
 /* Lo más escuchado */
-.toplist{max-width:40rem;border:1px solid var(--rule);border-radius:8px;background:rgba(255,255,255,.02)}
-.toplist ol{list-style:none;margin:0;padding:.5rem}
+.toplist{max-width:64rem;border:1px solid var(--rule);border-radius:8px;background:rgba(255,255,255,.02)}
+.toplist ol{list-style:none;margin:0;padding:.5rem;column-count:2;column-gap:1.25rem;column-rule:1px solid var(--rule)}
+.toplist li{break-inside:avoid}
+@media (max-width:700px){ .toplist ol{column-count:1} }
 .toplist li:nth-child(-n+3) .n{color:var(--paper);font-weight:700}
 .toplist .pending{padding:1rem}
 
