@@ -943,11 +943,17 @@ window.PORTAL={
        "src": "audio/volny-v-chetyre-ruki/04-vesna-posle-vyugi.mp3",
        "d": "3:12",
        "ly": 1
+      },
+      {
+       "t": "Семь огней",
+       "src": "audio/volny-v-chetyre-ruki/05-sem-ognej.mp3",
+       "d": "3:11",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AAME",
-     "voice": "SSSS"
+     "mood": "AAMEM",
+     "voice": "SSSSS"
     }
    ],
    "tr": {
