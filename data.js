@@ -2468,6 +2468,33 @@ window.PORTAL={
      "pending": 0,
      "mood": "AFAA",
      "voice": "SSSS"
+    },
+    {
+     "name": {
+      "es": "Дикий час",
+      "ru": "Дикий час",
+      "en": "Дикий час",
+      "it": "Дикий час"
+     },
+     "note": {
+      "es": "Canciones en serbio",
+      "ru": "Песни на сербском",
+      "en": "Songs in Serbian",
+      "it": "Canzoni in serbo"
+     },
+     "cover": "img/mundos/dikij-chas-tajna-piramid.jpg",
+     "released": "2026-11-29",
+     "tracks": [
+      {
+       "t": "Моја тајна",
+       "src": "audio/dikij-chas/01-moja-tajna.mp3",
+       "d": "2:40",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "A",
+     "voice": "S"
     }
    ]
   },
