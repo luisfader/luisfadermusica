@@ -2352,6 +2352,26 @@ window.PORTAL={
      "pending": 0,
      "mood": "MAFMMAFA",
      "voice": "SSSSSSSS"
+    },
+    {
+     "name": {
+      "es": "Песнь сирен",
+      "ru": "Песнь сирен",
+      "en": "Песнь сирен",
+      "it": "Песнь сирен"
+     },
+     "cover": "img/mundos/venecianskaya-maska-2.jpg",
+     "tracks": [
+      {
+       "t": "Il canto delle sirene",
+       "src": "audio/venecianskaya-maska/09-il-canto-delle-sirene.mp3",
+       "d": "3:56",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "M",
+     "voice": "S"
     }
    ]
   },
