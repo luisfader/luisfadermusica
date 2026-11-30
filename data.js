@@ -1018,11 +1018,17 @@ window.PORTAL={
        "src": "audio/volny-v-chetyre-ruki/10-tajna-tvoih-not.mp3",
        "d": "3:44",
        "ly": 1
+      },
+      {
+       "t": "Одна строка",
+       "src": "audio/volny-v-chetyre-ruki/11-odna-stroka.mp3",
+       "d": "4:22",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AAMEMALLAM",
-     "voice": "SSSSSiSiSS"
+     "mood": "AAMEMALLAMA",
+     "voice": "SSSSSiSiSSS"
     }
    ],
    "tr": {
