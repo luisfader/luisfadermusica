@@ -2371,8 +2371,7 @@ window.PORTAL={
      ],
      "pending": 0,
      "mood": "M",
-     "voice": "S",
-     "released": "2026-12-01"
+     "voice": "S"
     }
    ]
   },
