@@ -945,11 +945,17 @@ window.PORTAL={
        "t": "Миражи",
        "src": "audio/volny-narisovannyj-mir/04-mirazhi.mp3",
        "d": "2:58"
+      },
+      {
+       "t": "Каменный сон",
+       "src": "audio/volny-narisovannyj-mir/05-kamennyj-son.mp3",
+       "d": "4:27",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "ELAM",
-     "voice": "SSSi"
+     "mood": "ELAML",
+     "voice": "SSSiS"
     },
     {
      "name": {
