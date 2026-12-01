@@ -2367,11 +2367,17 @@ window.PORTAL={
        "src": "audio/venecianskaya-maska/09-il-canto-delle-sirene.mp3",
        "d": "3:56",
        "ly": 1
+      },
+      {
+       "t": "Ti ricordi?",
+       "src": "audio/venecianskaya-maska/10-ti-ricordi.mp3",
+       "d": "3:43",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "M",
-     "voice": "S"
+     "mood": "MA",
+     "voice": "SS"
     }
    ]
   },
