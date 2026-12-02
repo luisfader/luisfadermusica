@@ -951,11 +951,17 @@ window.PORTAL={
        "src": "audio/volny-narisovannyj-mir/05-kamennyj-son.mp3",
        "d": "4:27",
        "ly": 1
+      },
+      {
+       "t": "Дорисуй",
+       "src": "audio/volny-narisovannyj-mir/06-dorisuj.mp3",
+       "d": "2:55",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "ELAML",
-     "voice": "SSSiS"
+     "mood": "ELAMLE",
+     "voice": "SSSiSS"
     },
     {
      "name": {
