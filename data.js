@@ -2379,11 +2379,17 @@ window.PORTAL={
        "src": "audio/venecianskaya-maska/11-non-stanotte.mp3",
        "d": "4:09",
        "ly": 1
+      },
+      {
+       "t": "Più veloce del vento",
+       "src": "audio/venecianskaya-maska/12-piu-veloce-del-vento.mp3",
+       "d": "3:11",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MAM",
-     "voice": "SSS"
+     "mood": "MAMF",
+     "voice": "SSSS"
     }
    ]
   },
