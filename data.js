@@ -2385,11 +2385,17 @@ window.PORTAL={
        "src": "audio/venecianskaya-maska/12-piu-veloce-del-vento.mp3",
        "d": "3:11",
        "ly": 1
+      },
+      {
+       "t": "Io, il sindaco",
+       "src": "audio/venecianskaya-maska/13-io-il-sindaco.mp3",
+       "d": "2:50",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MAMF",
-     "voice": "SSSS"
+     "mood": "MAMFE",
+     "voice": "SSSSS"
     }
    ]
   },
