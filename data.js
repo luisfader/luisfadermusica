@@ -957,11 +957,17 @@ window.PORTAL={
        "src": "audio/volny-narisovannyj-mir/06-dorisuj.mp3",
        "d": "2:55",
        "ly": 1
+      },
+      {
+       "t": "Скажите ей",
+       "src": "audio/volny-narisovannyj-mir/07-skazhite-ej.mp3",
+       "d": "4:11",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "ELAMLE",
-     "voice": "SSSiSS"
+     "mood": "ELAMLEL",
+     "voice": "SSSiSSS"
     },
     {
      "name": {
