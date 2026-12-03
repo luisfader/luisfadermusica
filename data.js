@@ -963,11 +963,17 @@ window.PORTAL={
        "src": "audio/volny-narisovannyj-mir/07-skazhite-ej.mp3",
        "d": "4:11",
        "ly": 1
+      },
+      {
+       "t": "Беги",
+       "src": "audio/volny-narisovannyj-mir/08-begi.mp3",
+       "d": "3:23",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "ELAMLEL",
-     "voice": "SSSiSSS"
+     "mood": "ELAMLELF",
+     "voice": "SSSiSSSS"
     },
     {
      "name": {
