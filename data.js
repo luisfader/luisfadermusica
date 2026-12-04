@@ -2547,11 +2547,41 @@ window.PORTAL={
        "src": "audio/dikij-chas/03-divlji-chas.mp3",
        "d": "2:28",
        "ly": 1
+      },
+      {
+       "t": "Хладноћа на планини",
+       "src": "audio/dikij-chas/04-hladnoca-na-planini.mp3",
+       "d": "3:22",
+       "ly": 1
+      },
+      {
+       "t": "Ти си мој ветар",
+       "src": "audio/dikij-chas/05-ti-si-moj-vetar.mp3",
+       "d": "2:26",
+       "ly": 1
+      },
+      {
+       "t": "Kad me pogledaš",
+       "src": "audio/dikij-chas/06-kad-me-pogledas.mp3",
+       "d": "3:16",
+       "ly": 1
+      },
+      {
+       "t": "Кралица",
+       "src": "audio/dikij-chas/07-kralica.mp3",
+       "d": "2:42",
+       "ly": 1
+      },
+      {
+       "t": "Судбина моја",
+       "src": "audio/dikij-chas/08-sudbina-moja.mp3",
+       "d": "3:24",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "ALA",
-     "voice": "SSS"
+     "mood": "ALAAAAFM",
+     "voice": "SSSSSSSS"
     }
    ]
   },
