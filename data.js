@@ -969,11 +969,16 @@ window.PORTAL={
        "src": "audio/volny-narisovannyj-mir/08-begi.mp3",
        "d": "3:23",
        "ly": 1
+      },
+      {
+       "t": "Бури сердца",
+       "src": "audio/volny-narisovannyj-mir/09-buri-serdca.mp3",
+       "d": "2:49"
       }
      ],
      "pending": 0,
-     "mood": "ELAMLELF",
-     "voice": "SSSiSSSS"
+     "mood": "ELAMLELFF",
+     "voice": "SSSiSSSSi"
     },
     {
      "name": {
