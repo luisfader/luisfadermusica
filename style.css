@@ -467,3 +467,36 @@ html.album-open{overflow:hidden}
 .saga-play{padding:.5rem 1rem;font-size:.95rem}
 .saga-play svg{width:.9rem;height:.9rem;fill:currentColor}
 .saga-play.on{border-color:var(--w);color:var(--w)}
+
+/* Blog: se abre encima del portal (como un disco), así la música sigue sonando */
+html.blog-open{overflow:hidden}
+.blog-view{--w:var(--accent)}
+.blog-view::before{background:radial-gradient(ellipse at 30% 0,rgba(208,96,126,.22),transparent 60%),linear-gradient(to bottom,var(--night-2),var(--night));height:22rem}
+.bl-inner{max-width:48rem}
+.bl-h{font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.08;margin:0;font-weight:800}
+.bl-h:focus{outline:none}
+.bl-list{display:grid;gap:1rem;margin:1.75rem 0 1.5rem}
+.bl-card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.1rem;align-items:center;text-decoration:none;border:1px solid var(--rule);border-radius:1rem;padding:1rem 1.1rem;background:rgba(241,235,223,.04);transition:border-color .2s,background .2s}
+.bl-card:hover{border-color:var(--muted);background:rgba(241,235,223,.07)}
+.bl-img img{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:.8rem;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.bl-text{display:flex;flex-direction:column;gap:.15rem;min-width:0}
+.bl-date{font-family:var(--sans);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.bl-title{font-size:1.3rem;font-weight:700;line-height:1.2}
+.bl-lead{color:var(--muted);font-size:1rem;line-height:1.45}
+.bl-more{font-family:var(--sans);font-size:.92rem;margin-top:.3rem}
+.bl-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1rem,4vw,1.75rem);align-items:end;margin:1rem 0 2rem}
+.bl-head .bl-img img{width:clamp(5.5rem,16vw,9rem);height:auto;aspect-ratio:1}
+.bl-lead-big{font-size:1.25rem;font-style:italic;color:var(--muted);margin:.75rem 0 0}
+.bl-note{font-family:var(--sans);font-size:.92rem;color:var(--muted);border-left:2px solid var(--accent);padding-left:.75rem}
+.bl-body{font-size:1.15rem;line-height:1.75;border-top:1px solid var(--rule);padding-top:1.25rem}
+.bl-body h3{font-size:1.45rem;margin:2rem 0 .5rem;font-weight:700}
+.bl-body p{margin:0 0 1.1rem}
+.bl-body ul{margin:0 0 1.1rem;padding-left:1.25rem}
+.bl-body li{margin-bottom:.5rem}
+.bl-body a{color:var(--accent);text-underline-offset:3px}
+.blog-teaser .bl-list{margin-top:0;max-width:48rem}
+@media (max-width:820px){
+  .bl-head{grid-template-columns:1fr;align-items:start}
+  .bl-img img{width:4.5rem;height:4.5rem}
+  .bl-body{font-size:1.08rem}
+}

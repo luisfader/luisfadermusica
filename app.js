@@ -40,6 +40,7 @@
       soundtracksH:"Las bandas sonoras",
       soundtracksP:"Elegí un disco para ver sus canciones y escucharlo.",
       footName:"Luis Fader. Robert Fader en ruso, Roberto Fader en italiano.",
+      navBlog:"Blog", blogH:"Blog", blogP:"Notas de Luis Fader sobre la música, las novelas y las herramientas con las que las hace.", blogBack:"Volver a la música", blogBackList:"Volver al blog", blogRead:"Leer", blogAll:"Ver todas las entradas", blogOnlyIn:"",
       navDonate:"Donar", donateH:"Apoyá la música", donateP:"Toda la música del sitio se escucha gratis. Si querés apoyar a Luis Fader y ayudar a que salgan nuevas canciones y bandas sonoras, podés enviar una donación.", donateBtn:"Apoyar al autor", donateQr:"O escaneá el código QR",
       lyrics:"Letra", lyricsClose:"Cerrar la letra", queueOpen:"Ver la lista completa", queueClose:"Cerrar la lista", coverOpen:"Ver la portada", coverClose:"Cerrar la imagen", install:"Instalar la app", installTitle:"Instalar la aplicación", installIOS:"En el iPhone: tocá el botón Compartir de Safari (el cuadrado con la flecha) y elegí «Agregar a inicio». La app queda en tu pantalla con su ícono.", installOk:"Entendido", lyOrig:"Original", lyTr:"Traducción", lyInst:"Esta pista es instrumental.", lyNone:"La letra de esta canción todavía no está cargada.", lyLoading:"Cargando la letra…", lyError:"No se pudo cargar la letra. Probá de nuevo en un rato.",
       prev:"Pista anterior", next:"Pista siguiente", pause:"Pausar", play:"Reproducir", seek:"Posición en la pista",
@@ -65,6 +66,7 @@
       soundtracksH:"Саундтреки",
       soundtracksP:"Выберите альбом, чтобы увидеть его песни и послушать.",
       footName:"Луис Фадер. В русских книгах — Роберт Фадер, в итальянских — Роберто Фадер.",
+      navBlog:"Блог", blogH:"Блог", blogP:"Заметки Луиса Фадера о музыке, романах и инструментах, с которыми он её создаёт.", blogBack:"Назад к музыке", blogBackList:"Назад в блог", blogRead:"Читать", blogAll:"Все записи", blogOnlyIn:"Эта запись на испанском языке.",
       navDonate:"Поддержать", donateH:"Поддержите музыку", donateP:"Вся музыка на сайте бесплатная. Если хотите поддержать Луиса Фадера и помочь новым песням и саундтрекам появиться, можно отправить донат.", donateBtn:"Поддержать автора", donateQr:"Или отсканируйте QR-код",
       lyrics:"Текст", queueOpen:"Показать весь список", queueClose:"Закрыть список", coverOpen:"Открыть обложку", coverClose:"Закрыть изображение", install:"Установить приложение", installTitle:"Установить приложение", installIOS:"На iPhone: нажмите в Safari кнопку «Поделиться» (квадрат со стрелкой) и выберите «На экран «Домой»». Приложение появится на экране со своим значком.", installOk:"Понятно", lyricsClose:"Закрыть текст", lyOrig:"Оригинал", lyTr:"Перевод", lyInst:"Это инструментальный трек.", lyNone:"Текст этой песни ещё не добавлен.", lyLoading:"Загружаем текст…", lyError:"Не удалось загрузить текст. Попробуйте чуть позже.",
       prev:"Предыдущий трек", next:"Следующий трек", pause:"Пауза", play:"Воспроизвести", seek:"Позиция в треке",
@@ -90,6 +92,7 @@
       soundtracksH:"The soundtracks",
       soundtracksP:"Pick an album to see its songs and listen.",
       footName:"Luis Fader. Robert Fader in Russian, Roberto Fader in Italian.",
+      navBlog:"Blog", blogH:"Blog", blogP:"Notes by Luis Fader on music, novels and the tools he makes them with.", blogBack:"Back to the music", blogBackList:"Back to the blog", blogRead:"Read", blogAll:"See all posts", blogOnlyIn:"This post is in Spanish.",
       navDonate:"Donate", donateH:"Support the music", donateP:"All the music on this site is free to listen to. If you'd like to support Luis Fader and help new songs and soundtracks come out, you can send a donation.", donateBtn:"Support the author", donateQr:"Or scan the QR code",
       lyrics:"Lyrics", lyricsClose:"Close lyrics", queueOpen:"Show the full list", queueClose:"Close the list", coverOpen:"View the cover", coverClose:"Close the image", install:"Install the app", installTitle:"Install the app", installIOS:"On iPhone: tap Safari's Share button (the square with the arrow) and choose «Add to Home Screen». The app will appear on your screen with its own icon.", installOk:"Got it", lyOrig:"Original", lyTr:"Translation", lyInst:"This track is instrumental.", lyNone:"The lyrics for this song aren't here yet.", lyLoading:"Loading lyrics…", lyError:"Couldn't load the lyrics. Try again in a moment.",
       prev:"Previous track", next:"Next track", pause:"Pause", play:"Play", seek:"Position in track",
@@ -115,6 +118,7 @@
       soundtracksH:"Le colonne sonore",
       soundtracksP:"Scegli un album per vedere le sue canzoni e ascoltarlo.",
       footName:"Luis Fader. Robert Fader in russo, Roberto Fader in italiano.",
+      navBlog:"Blog", blogH:"Blog", blogP:"Note di Luis Fader sulla musica, i romanzi e gli strumenti con cui la crea.", blogBack:"Torna alla musica", blogBackList:"Torna al blog", blogRead:"Leggi", blogAll:"Vedi tutti i post", blogOnlyIn:"Questo post è in spagnolo.",
       navDonate:"Dona", donateH:"Sostieni la musica", donateP:"Tutta la musica del sito si ascolta gratis. Se vuoi sostenere Luis Fader e aiutare l'uscita di nuove canzoni e colonne sonore, puoi fare una donazione.", donateBtn:"Sostieni l'autore", donateQr:"Oppure scansiona il codice QR",
       lyrics:"Testo", lyricsClose:"Chiudi il testo", queueOpen:"Mostra l'elenco completo", queueClose:"Chiudi l'elenco", coverOpen:"Vedi la copertina", coverClose:"Chiudi l'immagine", install:"Installa l'app", installTitle:"Installa l'applicazione", installIOS:"Su iPhone: tocca il pulsante Condividi di Safari (il quadrato con la freccia) e scegli «Aggiungi alla schermata Home». L'app comparirà sullo schermo con la sua icona.", installOk:"Capito", lyOrig:"Originale", lyTr:"Traduzione", lyInst:"Questo brano è strumentale.", lyNone:"Il testo di questa canzone non è ancora disponibile.", lyLoading:"Caricamento del testo…", lyError:"Non è stato possibile caricare il testo. Riprova tra poco.",
       prev:"Brano precedente", next:"Brano successivo", pause:"Pausa", play:"Riproduci", seek:"Posizione nel brano",
@@ -1468,6 +1472,87 @@
     if(el) setTimeout(() => el.scrollIntoView({block: "start"}), 60);
   }
 
+  /* ---------- Blog ----------
+     Las entradas están en blog/posts.js. El blog se abre encima del portal (como un disco),
+     así el reproductor sigue sonando. #blog es la lista y #blog-<id> una entrada; el botón
+     de volver y el «atrás» del navegador regresan a donde estaba el visitante. */
+  const BLOG = Array.isArray(window.BLOG) ? window.BLOG : [];
+  const blogEl = $("#blog");
+  let blogOpen = null, blogPushed = 0;          // null = cerrado, "" = lista, "<id>" = entrada
+  const blogHash = id => id ? "#blog-" + encodeURIComponent(id) : "#blog";
+  const blogFromHashStr = h => { if(h === "#blog") return ""; const m = /^#blog-(.+)$/.exec(h || ""); if(!m) return null;
+    const id = decodeURIComponent(m[1]); return BLOG.some(p => p.id === id) ? id : ""; };
+  const blogImg = p => p.img ? '<img src="'+esc(p.img)+'" alt="" loading="lazy" width="192" height="192">' : '';
+  const blogCard = p =>
+    '<a class="bl-card" href="'+blogHash(p.id)+'" data-blog="'+esc(p.id)+'">'+
+      (p.img ? '<span class="bl-img">'+blogImg(p)+'</span>' : '')+
+      '<span class="bl-text"><span class="bl-date">'+esc(fmtDate(p.date))+'</span>'+
+      '<span class="bl-title" lang="'+esc(p.lang || "es")+'">'+esc(p.title)+'</span>'+
+      '<span class="bl-lead" lang="'+esc(p.lang || "es")+'">'+esc(p.lead || "")+'</span>'+
+      '<span class="bl-more">'+esc(T.blogRead)+' →</span></span>'+
+    '</a>';
+  function renderBlogTeaser(){
+    const box = $("#blog-teaser"); if(!box) return;
+    box.hidden = !BLOG.length; if(!BLOG.length) return;
+    box.innerHTML = '<div class="block-head"><h2 id="blog-teaser-t">'+esc(T.blogH)+'</h2><p>'+esc(T.blogP)+'</p></div>'+
+      '<div class="bl-list">'+BLOG.slice(0, 2).map(blogCard).join("")+'</div>'+
+      (BLOG.length > 2 ? '<a class="btn" href="#blog" data-blog="">'+esc(T.blogAll)+'</a>' : '');
+    const nav = $("#nav-blog"); if(nav) nav.hidden = false;
+  }
+  function renderBlog(){
+    renderBlogTeaser();
+    if(blogOpen === null){ blogEl.innerHTML = ""; return; }
+    const p = blogOpen ? BLOG.find(x => x.id === blogOpen) : null;
+    const back = '<div class="av-bar"><button type="button" class="av-back" id="bl-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>'+esc(p ? T.blogBackList : T.blogBack)+'</span></button></div>';
+    if(!p){
+      blogEl.innerHTML = back + '<div class="av-inner bl-inner"><p class="av-kicker">Luis Fader</p><h2 id="bl-title" class="bl-h">'+esc(T.blogH)+'</h2>'+
+        '<p class="av-desc">'+esc(T.blogP)+'</p><div class="bl-list">'+BLOG.map(blogCard).join("")+'</div></div>';
+    } else {
+      const lang = p.lang || "es";
+      blogEl.innerHTML = back + '<article class="av-inner bl-inner bl-post">'+
+        '<header class="bl-head">'+(p.img ? '<span class="bl-img">'+blogImg(p)+'</span>' : '')+
+          '<div><p class="av-kicker"><time datetime="'+esc(p.date)+'">'+esc(fmtDate(p.date))+'</time></p>'+
+          '<h2 id="bl-title" class="bl-h" lang="'+esc(lang)+'">'+esc(p.title)+'</h2>'+
+          (p.lead ? '<p class="bl-lead-big" lang="'+esc(lang)+'">'+esc(p.lead)+'</p>' : '')+'</div></header>'+
+        (lang !== L && T.blogOnlyIn ? '<p class="bl-note">'+esc(T.blogOnlyIn)+'</p>' : '')+
+        '<div class="bl-body" lang="'+esc(lang)+'">'+p.body+'</div>'+
+        (BLOG.length > 1 ? '<h3 class="av-more">'+esc(T.blogAll)+'</h3><div class="bl-list">'+BLOG.filter(x => x !== p).map(blogCard).join("")+'</div>' : '')+
+      '</article>';
+    }
+    $("#bl-back").addEventListener("click", blogBack);
+  }
+  function openBlog(id, push = true){
+    const wasOpen = blogOpen !== null;
+    blogOpen = id || "";
+    renderBlog();
+    blogEl.hidden = false; blogEl.scrollTop = 0;
+    document.documentElement.classList.add("blog-open");
+    if(push){ try{ history.pushState({blog:blogOpen},"",location.search+blogHash(blogOpen)); blogPushed++; }catch(e){} }
+    if(!wasOpen || push){ const t = $("#bl-title"); if(t){ t.tabIndex = -1; t.focus({preventScroll:true}); } }
+  }
+  function hideBlog(){
+    if(blogOpen === null) return;
+    blogOpen = null; blogPushed = 0; blogEl.hidden = true; blogEl.innerHTML = "";
+    document.documentElement.classList.remove("blog-open");
+  }
+  function blogBack(){
+    if(blogPushed > 0){ history.back(); return; }   // popstate decide qué mostrar
+    if(blogOpen){ openBlog("", false); try{ history.replaceState(null,"",location.search+"#blog"); }catch(e){} return; }
+    hideBlog();
+    try{ history.replaceState(null,"",location.search+(cur >= 0 ? "#"+D.worlds[cur].id : "")); }catch(e){}
+  }
+  window.addEventListener("popstate", () => {
+    const id = blogFromHashStr(location.hash);
+    if(blogPushed > 0) blogPushed--;
+    if(id === null) hideBlog(); else openBlog(id, false);
+  });
+  document.addEventListener("keydown", e => { if(e.key === "Escape" && blogOpen !== null && albumOpen < 0 && !lyOpen && !qOpen && !(cv && cv.open)) blogBack(); });
+  document.addEventListener("click", e => {
+    const a = e.target.closest("[data-blog]"); if(!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault(); openBlog(a.dataset.blog);
+  });
+  function blogFromHash(){ const id = blogFromHashStr(location.hash); if(id !== null) openBlog(id, false); }
+
   /* ---------- Aplicar idioma ---------- */
   function applyLang(l, save){
     L = l; T = S[L];
@@ -1483,7 +1568,7 @@
       if(b.getAttribute("role") === "radio") b.setAttribute("aria-label", w.title + (w.tr && w.tr[L] ? " ("+w.tr[L]+")" : ""));
     });
     if(cur >= 0) tune(cur, false);
-    renderWorlds(); renderNew(); renderLast(); renderMixes(); renderTop(); renderCanal(); playerText(); specLabel(); lyLoad(); qRender();
+    renderWorlds(); renderNew(); renderLast(); renderMixes(); renderTop(); renderCanal(); renderBlog(); playerText(); specLabel(); lyLoad(); qRender();
     if(audioFailed) $("#p-error").textContent = T.error;
     if(save){
       try{ localStorage.setItem("fader-lang", L); }catch(e){}
@@ -1503,6 +1588,7 @@
   applyLang(L, false);
   if(fromAlbum >= 0) openAlbum(fromAlbum, false);
   canalFromHash();
+  blogFromHash();
   restoreState();
 
   /* ---------- Aplicación instalable ----------
