@@ -7,6 +7,7 @@ window.CANAL = [
   "titulo": "CONFLICTO",
   "texto": "",
   "img": "canal/img/2026-12-05-conflicto.jpg",
+  "imgFeed": false,
   "lang": "es",
   "voz": true,
   "animo": "F",
