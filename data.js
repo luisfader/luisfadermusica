@@ -9,6 +9,7 @@
    arriba como «Nuevo álbum». Todo disco nuevo debería llevarla.
    «up» (fecha y hora, ISO): cuándo se subió la pista; la sección «Últimos» muestra las dos más
    recientes (junto con las publicaciones del canal). Cada pista nueva debería llevarla.
+   «nolast»: 1 en una pista la deja fuera de «Últimos» aunque sea nueva.
    «ly»: la pista tiene letra en letras/<novela>/<archivo>.txt; «lyt»: traducciones disponibles. */
 window.PORTAL={
  "worlds": [
@@ -1076,12 +1077,20 @@ window.PORTAL={
        "t": "Паутина разочарования",
        "src": "audio/volny-pautina-razocharovaniya/01-pautina-razocharovaniya.mp3",
        "d": "4:19",
-       "ly": 1
+       "ly": 1,
+       "up": "2026-12-05T20:33:58Z"
+      },
+      {
+       "t": "Зов",
+       "src": "audio/volny-pautina-razocharovaniya/02-zov.mp3",
+       "d": "2:34",
+       "nolast": 1
       }
      ],
      "pending": 0,
-     "mood": "M",
-     "voice": "S"
+     "mood": "MM",
+     "voice": "Si",
+     "released": "2026-12-05"
     }
    ],
    "tr": {

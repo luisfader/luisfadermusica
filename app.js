@@ -195,7 +195,7 @@
     const s = tr.up || (it.d.post && it.d.post.fecha) || it.d.released || "";
     return Date.parse(s.length <= 10 && s ? s + "T00:00:00" : s) || 0; };
   queues.ultimos = allItemsRaw().map((it, n) => ({it, n, u: upTime(it)}))
-    .filter(x => x.u && x.u <= Date.now())
+    .filter(x => x.u && x.u <= Date.now() && !x.it.d.tracks[x.it.t].nolast)
     .sort((a, b) => b.u - a.u || b.n - a.n)
     .slice(0, LAST_N).map(x => x.it);
   function interleave(items, random){
