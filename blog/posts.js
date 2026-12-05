@@ -45,7 +45,7 @@ window.BLOG = [
 <p>Mis novelas viven en castellano y en ruso, así que el Gran Compositor también: toda la aplicación está en los dos idiomas.</p>
 
 <h3>Probalo</h3>
-<p>Hacer mi propia herramienta me dio algo que no encontraba: libertad para equivocarme rápido y para que cada idea suene, desde el primer minuto, como el mundo de la novela al que pertenece. Si te dan ganas de probarlo, está abierto: <a href="https://luisfader.github.io/Compositor/" target="_blank" rel="noopener">abrir el Gran Compositor</a>. El código está en <a href="https://github.com/luisfader/Compositor" target="_blank" rel="noopener">GitHub</a>.</p>
+<p>Hacer mi propia herramienta me dio algo que no encontraba: libertad para equivocarme rápido y para que cada idea suene, desde el primer minuto, como el mundo de la novela al que pertenece. Si te dan ganas de probarlo, está abierto: <a href="https://luisfader.github.io/Compositor/" target="_blank" rel="noopener">abrir el Gran Compositor</a>.</p>
 <p>— Luis</p>
 `,
       ru: `
@@ -73,7 +73,7 @@ window.BLOG = [
 <p>Мои романы живут на испанском и на русском, поэтому и Великий Композитор тоже: всё приложение доступно на обоих языках.</p>
 
 <h3>Попробуйте</h3>
-<p>Собственный инструмент дал мне то, чего я не находил: свободу быстро ошибаться и возможность с первой минуты слышать каждую идею так, как звучит мир романа, которому она принадлежит. Если захочется попробовать — он открыт для всех: <a href="https://luisfader.github.io/Compositor/" target="_blank" rel="noopener">открыть Великого Композитора</a>. Код лежит на <a href="https://github.com/luisfader/Compositor" target="_blank" rel="noopener">GitHub</a>.</p>
+<p>Собственный инструмент дал мне то, чего я не находил: свободу быстро ошибаться и возможность с первой минуты слышать каждую идею так, как звучит мир романа, которому она принадлежит. Если захочется попробовать — он открыт для всех: <a href="https://luisfader.github.io/Compositor/" target="_blank" rel="noopener">открыть Великого Композитора</a>.</p>
 <p>— Луис</p>
 `,
       en: `
@@ -101,7 +101,7 @@ window.BLOG = [
 <p>My novels live in Spanish and in Russian, so Gran Compositor does too: the whole app is in both languages.</p>
 
 <h3>Try it</h3>
-<p>Making my own tool gave me something I couldn't find: the freedom to make mistakes quickly, and to have every idea sound, from the very first minute, like the world of the novel it belongs to. If you feel like trying it, it's open: <a href="https://luisfader.github.io/Compositor/" target="_blank" rel="noopener">open Gran Compositor</a>. The code is on <a href="https://github.com/luisfader/Compositor" target="_blank" rel="noopener">GitHub</a>.</p>
+<p>Making my own tool gave me something I couldn't find: the freedom to make mistakes quickly, and to have every idea sound, from the very first minute, like the world of the novel it belongs to. If you feel like trying it, it's open: <a href="https://luisfader.github.io/Compositor/" target="_blank" rel="noopener">open Gran Compositor</a>.</p>
 <p>— Luis</p>
 `,
       it: `
@@ -129,7 +129,7 @@ window.BLOG = [
 <p>I miei romanzi vivono in spagnolo e in russo, e così anche il Gran Compositor: tutta l'applicazione è nelle due lingue.</p>
 
 <h3>Provalo</h3>
-<p>Costruire il mio strumento mi ha dato qualcosa che non trovavo: la libertà di sbagliare in fretta e di far suonare ogni idea, fin dal primo minuto, come il mondo del romanzo a cui appartiene. Se ti va di provarlo, è aperto a tutti: <a href="https://luisfader.github.io/Compositor/" target="_blank" rel="noopener">apri il Gran Compositor</a>. Il codice è su <a href="https://github.com/luisfader/Compositor" target="_blank" rel="noopener">GitHub</a>.</p>
+<p>Costruire il mio strumento mi ha dato qualcosa che non trovavo: la libertà di sbagliare in fretta e di far suonare ogni idea, fin dal primo minuto, come il mondo del romanzo a cui appartiene. Se ti va di provarlo, è aperto a tutti: <a href="https://luisfader.github.io/Compositor/" target="_blank" rel="noopener">apri il Gran Compositor</a>.</p>
 <p>— Luis</p>
 `
     }
