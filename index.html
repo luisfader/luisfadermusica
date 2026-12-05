@@ -31,6 +31,7 @@
   <a class="brand" href="#"><b data-i18n="name">Luis Fader</b> <span data-i18n="tagline">bandas sonoras de sus novelas</span></a>
   <div class="top-right">
     <nav data-i18n-aria="navSections" aria-label="Secciones">
+      <a href="#ultimos" id="nav-last" data-i18n="navLast" hidden>Últimos</a>
       <a href="#canal" id="nav-canal" data-i18n="navCanal" hidden>Canal</a>
       <a href="#mezclas" data-i18n="navMixes">Mezclas</a>
       <a href="#bandas" data-i18n="navSoundtracks">Bandas sonoras</a>
@@ -72,6 +73,14 @@
 
 <main>
   <section class="estreno" id="estreno" aria-label="Nuevo álbum" data-i18n-aria="newH" hidden></section>
+
+  <section class="block ultimos" id="ultimos" aria-labelledby="ultimos-t" hidden>
+    <div class="block-head">
+      <h2 id="ultimos-t" data-i18n="lastH">Últimos</h2>
+      <p data-i18n="lastP">Las dos pistas más recientes que se subieron al portal.</p>
+    </div>
+    <div class="last" id="last"></div>
+  </section>
 
   <section class="block canal" id="canal" aria-labelledby="canal-t" hidden>
     <div class="block-head">
@@ -183,8 +192,8 @@
   <audio id="audio" preload="none"></audio>
 </div>
 
-<script src="canal/posts.js"></script>
-<script src="data.js?v=20261204b"></script>
+<script src="canal/posts.js?v=20261205"></script>
+<script src="data.js?v=20261205"></script>
 <script src="app.js?v=20261129c"></script>
 </body>
 </html>

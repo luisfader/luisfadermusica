@@ -76,6 +76,10 @@ Cada disco tiene un botón «Compartir» (en su página y en el aviso de álbum 
 
 Esas páginas las hace `tools/compartir.js` a partir de `data.js` y `canal/posts.js`. No hace falta correrlo a mano: GitHub Actions (`.github/workflows/compartir.yml`) lo corre solo cada vez que cambian esos archivos y sube las páginas en un commit aparte. Si Telegram muestra una vista previa vieja de un enlace, se actualiza mandándole el enlace a @WebpageBot.
 
+## Últimos
+
+Arriba, antes de «Música nueva», la sección «Últimos» muestra las dos pistas que se subieron más recientemente, con su portada, de qué disco son, la fecha de subida, el botón para escucharlas y otro para abrir su disco (o su publicación, si son del canal). Se arma sola: toma la fecha de `"up"` de cada pista en `data.js` (fecha y hora ISO, por ejemplo `"up": "2026-12-04T05:27:28Z"`), la `fecha` de las publicaciones del canal y, si una pista no tiene `up`, la fecha `released` de su disco. **Al sumar una pista a un disco, ponele `"up"` con el momento de la subida** para que aparezca ahí. Las publicaciones del canal no necesitan nada: entran solas.
+
 ## Música nueva (el canal)
 
 Arriba de todo está «Música nueva»: un feed como el de un canal de Telegram, con publicaciones sueltas (una imagen, un texto y una canción o un instrumental), sean o no de una novela. La más nueva va primero; se ven cinco y el resto con «Ver publicaciones anteriores». Cada una tiene su dirección (`#post-<id>`) y un botón «Compartir». Las canciones suenan en el mismo reproductor, con su imagen como portada, y entran en «Todo al azar», en el ranking y, si se les elige un ánimo, en esa mezcla. Mientras no haya ninguna publicación, la sección y su enlace («Canal») no aparecen.
