@@ -1482,13 +1482,16 @@
   const blogHash = id => id ? "#blog-" + encodeURIComponent(id) : "#blog";
   const blogFromHashStr = h => { if(h === "#blog") return ""; const m = /^#blog-(.+)$/.exec(h || ""); if(!m) return null;
     const id = decodeURIComponent(m[1]); return BLOG.some(p => p.id === id) ? id : ""; };
+  /* título, bajada y texto vienen por idioma ({es, ru, en, it}); si falta el elegido, castellano */
+  const blTx = v => v && typeof v === "object" ? (v[L] || v.es || "") : (v || "");
+  const blLang = p => p.title && typeof p.title === "object" ? (p.title[L] ? L : "es") : (p.lang || "es");
   const blogImg = p => p.img ? '<img src="'+esc(p.img)+'" alt="" loading="lazy" width="192" height="192">' : '';
   const blogCard = p =>
     '<a class="bl-card" href="'+blogHash(p.id)+'" data-blog="'+esc(p.id)+'">'+
       (p.img ? '<span class="bl-img">'+blogImg(p)+'</span>' : '')+
       '<span class="bl-text"><span class="bl-date">'+esc(fmtDate(p.date))+'</span>'+
-      '<span class="bl-title" lang="'+esc(p.lang || "es")+'">'+esc(p.title)+'</span>'+
-      '<span class="bl-lead" lang="'+esc(p.lang || "es")+'">'+esc(p.lead || "")+'</span>'+
+      '<span class="bl-title" lang="'+esc(blLang(p))+'">'+esc(blTx(p.title))+'</span>'+
+      '<span class="bl-lead" lang="'+esc(blLang(p))+'">'+esc(blTx(p.lead))+'</span>'+
       '<span class="bl-more">'+esc(T.blogRead)+' →</span></span>'+
     '</a>';
   function renderBlogTeaser(){
@@ -1503,19 +1506,21 @@
     renderBlogTeaser();
     if(blogOpen === null){ blogEl.innerHTML = ""; return; }
     const p = blogOpen ? BLOG.find(x => x.id === blogOpen) : null;
-    const back = '<div class="av-bar"><button type="button" class="av-back" id="bl-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>'+esc(p ? T.blogBackList : T.blogBack)+'</span></button></div>';
+    const back = '<div class="av-bar"><button type="button" class="av-back" id="bl-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>'+esc(p ? T.blogBackList : T.blogBack)+'</span></button>'+
+      '<div class="langs bl-langs" role="group" aria-label="'+esc(T.langPick)+'">'+[["es","ES"],["ru","RU"],["en","EN"],["it","IT"]].map(([k,n]) =>
+        '<button type="button" data-ui="'+k+'" lang="'+k+'" aria-pressed="'+(k === L)+'">'+n+'</button>').join("")+'</div></div>';
     if(!p){
       blogEl.innerHTML = back + '<div class="av-inner bl-inner"><p class="av-kicker">Luis Fader</p><h2 id="bl-title" class="bl-h">'+esc(T.blogH)+'</h2>'+
         '<p class="av-desc">'+esc(T.blogP)+'</p><div class="bl-list">'+BLOG.map(blogCard).join("")+'</div></div>';
     } else {
-      const lang = p.lang || "es";
+      const lang = blLang(p);
       blogEl.innerHTML = back + '<article class="av-inner bl-inner bl-post">'+
         '<header class="bl-head">'+(p.img ? '<span class="bl-img">'+blogImg(p)+'</span>' : '')+
           '<div><p class="av-kicker"><time datetime="'+esc(p.date)+'">'+esc(fmtDate(p.date))+'</time></p>'+
-          '<h2 id="bl-title" class="bl-h" lang="'+esc(lang)+'">'+esc(p.title)+'</h2>'+
-          (p.lead ? '<p class="bl-lead-big" lang="'+esc(lang)+'">'+esc(p.lead)+'</p>' : '')+'</div></header>'+
+          '<h2 id="bl-title" class="bl-h" lang="'+esc(lang)+'">'+esc(blTx(p.title))+'</h2>'+
+          (p.lead ? '<p class="bl-lead-big" lang="'+esc(lang)+'">'+esc(blTx(p.lead))+'</p>' : '')+'</div></header>'+
         (lang !== L && T.blogOnlyIn ? '<p class="bl-note">'+esc(T.blogOnlyIn)+'</p>' : '')+
-        '<div class="bl-body" lang="'+esc(lang)+'">'+p.body+'</div>'+
+        '<div class="bl-body" lang="'+esc(lang)+'">'+blTx(p.body)+'</div>'+
         (BLOG.length > 1 ? '<h3 class="av-more">'+esc(T.blogAll)+'</h3><div class="bl-list">'+BLOG.filter(x => x !== p).map(blogCard).join("")+'</div>' : '')+
       '</article>';
     }
@@ -1550,6 +1555,10 @@
   document.addEventListener("click", e => {
     const a = e.target.closest("[data-blog]"); if(!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault(); openBlog(a.dataset.blog);
+  });
+  blogEl.addEventListener("click", e => {
+    const b = e.target.closest(".bl-langs button[data-ui]"); if(!b || b.dataset.ui === L) return;
+    applyLang(b.dataset.ui, true);
   });
   function blogFromHash(){ const id = blogFromHashStr(location.hash); if(id !== null) openBlog(id, false); }
 
