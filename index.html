@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap&subset=cyrillic" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261129d">
+<link rel="stylesheet" href="style.css?v=20261205b">
 </head>
 <body>
 <a class="skip" href="#bandas" data-i18n="skip">Ir a las bandas sonoras</a>
@@ -35,6 +35,7 @@
       <a href="#canal" id="nav-canal" data-i18n="navCanal" hidden>Canal</a>
       <a href="#mezclas" data-i18n="navMixes">Mezclas</a>
       <a href="#bandas" data-i18n="navSoundtracks">Bandas sonoras</a>
+      <a href="#blog" id="nav-blog" data-blog="" data-i18n="navBlog" hidden>Blog</a>
       <a href="#donar" data-i18n="navDonate">Donar</a>
     </nav>
     <button type="button" class="install" id="install" hidden data-i18n="install">Instalar la app</button>
@@ -118,6 +119,8 @@
   </section>
 
 
+  <section class="block blog-teaser" id="blog-teaser" aria-labelledby="blog-teaser-t" hidden></section>
+
   <section class="block donate" id="donar" aria-labelledby="donar-t">
     <div class="dn-box">
       <h2 id="donar-t" data-i18n="donateH">Apoyá la música</h2>
@@ -129,6 +132,7 @@
 </main>
 
 <section class="album-view" id="album" hidden aria-labelledby="av-title"></section>
+<section class="album-view blog-view" id="blog" hidden aria-labelledby="bl-title"></section>
 
 <footer class="foot">
   <p data-i18n="footName">Luis Fader. Robert Fader en ruso, Roberto Fader en italiano.</p>
@@ -193,7 +197,8 @@
 </div>
 
 <script src="canal/posts.js?v=20261205"></script>
+<script src="blog/posts.js?v=20261205"></script>
 <script src="data.js?v=20261205c"></script>
-<script src="app.js?v=20261205d"></script>
+<script src="app.js?v=20261205e"></script>
 </body>
 </html>
