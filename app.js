@@ -1400,7 +1400,8 @@
     $("#feed").innerHTML = list.slice(0, canalShown).map((d, k) => {
       const p = d.post, t = d.tracks[0], it = {d, t: 0}, pl = esc(p.lang || "es"), txt = tx(p.texto);
       return '<article class="post" id="post-'+esc(p.id)+'">'+
-        (p.img ? '<img class="post-img world-cover" src="'+esc(p.img)+'" alt="'+esc(T.cover(p.titulo))+'" loading="lazy">' : '')+
+        /* "imgFeed": false en la publicación: la imagen queda como portada (Últimos, reproductor, enlace para compartir) pero no se muestra en este feed */
+        (p.img && p.imgFeed !== false ? '<img class="post-img world-cover" src="'+esc(p.img)+'" alt="'+esc(T.cover(p.titulo))+'" loading="lazy">' : '')+
         '<div class="post-body">'+
           '<p class="post-date"><time datetime="'+esc(p.fecha || "")+'">'+esc(fmtDate(p.fecha))+'</time></p>'+
           '<h3 lang="'+pl+'">'+esc(p.titulo)+'</h3>'+

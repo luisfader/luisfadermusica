@@ -6,6 +6,7 @@ window.CANAL = [
   "fecha": "2026-12-05T19:34:00.000Z",
   "titulo": "CONFLICTO",
   "texto": "",
+  "imgFeed": false,
   "lang": "es",
   "voz": true,
   "animo": "F",
