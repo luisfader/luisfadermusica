@@ -10,6 +10,7 @@ window.CANAL = [
   "voz": true,
   "animo": "F",
   "mp3": "canal/audio/2026-12-05-conflicto.mp3",
+  "img": "canal/img/2026-12-05-conflicto.jpg",
   "dur": "4:11",
   "letra": true
  }
