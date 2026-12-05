@@ -7,6 +7,8 @@
    varios discos que no esté en ninguna saga sale sola como grupo; las de un solo disco van juntas al final.
    «released» (AAAA-MM-DD): fecha de salida del disco; durante 21 días el portal lo anuncia
    arriba como «Nuevo álbum». Todo disco nuevo debería llevarla.
+   «up» (fecha y hora, ISO): cuándo se subió la pista; la sección «Últimos» muestra las dos más
+   recientes (junto con las publicaciones del canal). Cada pista nueva debería llevarla.
    «ly»: la pista tiene letra en letras/<novela>/<archivo>.txt; «lyt»: traducciones disponibles. */
 window.PORTAL={
  "worlds": [
@@ -967,12 +969,14 @@ window.PORTAL={
       {
        "t": "Беги",
        "src": "audio/volny-narisovannyj-mir/08-begi.mp3",
+       "up": "2026-12-03T05:08:30Z",
        "d": "3:23",
        "ly": 1
       },
       {
        "t": "Бури сердца",
        "src": "audio/volny-narisovannyj-mir/09-buri-serdca.mp3",
+       "up": "2026-12-04T05:27:28Z",
        "d": "2:49"
       }
      ],
@@ -2374,6 +2378,7 @@ window.PORTAL={
       {
        "t": "Duecento inverni e un'estate",
        "src": "audio/venecianskaya-maska/15-duecento-inverni-e-unestate.mp3",
+       "up": "2026-12-03T21:54:55Z",
        "d": "4:24",
        "ly": 1
       }
@@ -2424,6 +2429,7 @@ window.PORTAL={
       {
        "t": "Nessuno ci ha visto",
        "src": "audio/venecianskaya-maska/14-nessuno-ci-ha-visto.mp3",
+       "up": "2026-12-03T21:46:07Z",
        "d": "4:32",
        "ly": 1
       }
@@ -2556,30 +2562,35 @@ window.PORTAL={
       {
        "t": "Хладноћа на планини",
        "src": "audio/dikij-chas/04-hladnoca-na-planini.mp3",
+       "up": "2026-12-04T04:05:46Z",
        "d": "3:22",
        "ly": 1
       },
       {
        "t": "Ти си мој ветар",
        "src": "audio/dikij-chas/05-ti-si-moj-vetar.mp3",
+       "up": "2026-12-04T04:05:46Z",
        "d": "2:26",
        "ly": 1
       },
       {
        "t": "Kad me pogledaš",
        "src": "audio/dikij-chas/06-kad-me-pogledas.mp3",
+       "up": "2026-12-04T04:05:46Z",
        "d": "3:16",
        "ly": 1
       },
       {
        "t": "Кралица",
        "src": "audio/dikij-chas/07-kralica.mp3",
+       "up": "2026-12-04T04:05:46Z",
        "d": "2:42",
        "ly": 1
       },
       {
        "t": "Судбина моја",
        "src": "audio/dikij-chas/08-sudbina-moja.mp3",
+       "up": "2026-12-04T04:05:46Z",
        "d": "3:24",
        "ly": 1
       }

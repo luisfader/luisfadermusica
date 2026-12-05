@@ -27,7 +27,7 @@
     es:{
       newH:"Nuevo álbum", newOut:d=>"Salió el "+d, newSoon:"Ya está para escuchar", newClose:"Ocultar el anuncio", newBadge:"Nuevo",
       viewPick:"Cómo ver los discos", viewAll:"Todos", viewSaga:"Por saga", sagaInfo:(n,d)=>n+(n===1?" novela":" novelas")+" · "+d+(d===1?" disco":" discos"), sagaDiscs:d=>d+(d===1?" disco":" discos"), sagaPlay:"Escuchar la saga", sagaOthers:"Otras novelas", sagaOthersP:"Bandas sonoras de un solo disco",
-      navCanal:"Canal", chanH:"Música nueva", chanP:"Canciones e instrumentales que van saliendo de a una, de las novelas o de cualquier otra cosa.", chanFrom:"Canal de Luis Fader", chanMore:"Ver publicaciones anteriores", chanShare:"Compartir", chanCopied:"Enlace copiado", chanLyrics:"Ver la letra",
+      navLast:"Últimos", lastH:"Últimos", lastP:"Las dos pistas más recientes que se subieron al portal.", lastUp:d=>"Subida el "+d, lastOpen:"Abrir el disco", lastPost:"Ver la publicación", navCanal:"Canal", chanH:"Música nueva", chanP:"Canciones e instrumentales que van saliendo de a una, de las novelas o de cualquier otra cosa.", chanFrom:"Canal de Luis Fader", chanMore:"Ver publicaciones anteriores", chanShare:"Compartir", chanCopied:"Enlace copiado", chanLyrics:"Ver la letra",
       title:"Luis Fader — bandas sonoras de sus novelas",
       desc:"Las bandas sonoras de las novelas de Luis Fader en un solo lugar: Mendoza, la fortaleza turquesa, el horizonte después de la catástrofe, Verdegrado y Sinea.",
       skip:"Ir a las bandas sonoras", name:"Luis Fader", tagline:"bandas sonoras de sus novelas",
@@ -52,7 +52,7 @@
     ru:{
       newH:"Новый альбом", newOut:d=>"Вышел "+d, newSoon:"Уже можно слушать", newClose:"Скрыть объявление", newBadge:"Новинка",
       viewPick:"Как показывать альбомы", viewAll:"Все", viewSaga:"По сагам", sagaInfo:(n,d)=>ruPlural(n,"роман","романа","романов")+" · "+ruPlural(d,"альбом","альбома","альбомов"), sagaDiscs:d=>ruPlural(d,"альбом","альбома","альбомов"), sagaPlay:"Слушать сагу", sagaOthers:"Другие романы", sagaOthersP:"Саундтреки из одного альбома",
-      navCanal:"Канал", chanH:"Новая музыка", chanP:"Песни и инструментальные треки, которые выходят по одному: из романов и не только.", chanFrom:"Канал Луиса Фадера", chanMore:"Показать предыдущие публикации", chanShare:"Поделиться", chanCopied:"Ссылка скопирована", chanLyrics:"Показать текст",
+      navLast:"Новое", lastH:"Последние", lastP:"Два трека, которые появились на портале последними.", lastUp:d=>"Добавлен "+d, lastOpen:"Открыть альбом", lastPost:"Открыть публикацию", navCanal:"Канал", chanH:"Новая музыка", chanP:"Песни и инструментальные треки, которые выходят по одному: из романов и не только.", chanFrom:"Канал Луиса Фадера", chanMore:"Показать предыдущие публикации", chanShare:"Поделиться", chanCopied:"Ссылка скопирована", chanLyrics:"Показать текст",
       title:"Луис Фадер — саундтреки к его романам",
       desc:"Саундтреки к романам Луиса Фадера в одном месте: Мендоса, бирюзовая крепость, горизонт после катастрофы, Вердеград и Синея.",
       skip:"К саундтрекам", name:"Луис Фадер", tagline:"саундтреки к его романам",
@@ -77,7 +77,7 @@
     en:{
       newH:"New album", newOut:d=>"Out "+d, newSoon:"Out now", newClose:"Hide this announcement", newBadge:"New",
       viewPick:"How to show the albums", viewAll:"All", viewSaga:"By saga", sagaInfo:(n,d)=>n+(n===1?" novel":" novels")+" · "+d+(d===1?" album":" albums"), sagaDiscs:d=>d+(d===1?" album":" albums"), sagaPlay:"Play the saga", sagaOthers:"Other novels", sagaOthersP:"Single-album soundtracks",
-      navCanal:"Channel", chanH:"New music", chanP:"Songs and instrumentals released one at a time, from the novels or from anywhere else.", chanFrom:"Luis Fader's channel", chanMore:"Show earlier posts", chanShare:"Share", chanCopied:"Link copied", chanLyrics:"Show the lyrics",
+      navLast:"Latest", lastH:"Latest", lastP:"The two most recent tracks uploaded to the portal.", lastUp:d=>"Uploaded "+d, lastOpen:"Open the album", lastPost:"See the post", navCanal:"Channel", chanH:"New music", chanP:"Songs and instrumentals released one at a time, from the novels or from anywhere else.", chanFrom:"Luis Fader's channel", chanMore:"Show earlier posts", chanShare:"Share", chanCopied:"Link copied", chanLyrics:"Show the lyrics",
       title:"Luis Fader — soundtracks to his novels",
       desc:"The soundtracks to Luis Fader's novels in one place: Mendoza, the turquoise fortress, the horizon after the catastrophe, Verdegrad and Sinea.",
       skip:"Skip to the soundtracks", name:"Luis Fader", tagline:"soundtracks to his novels",
@@ -102,7 +102,7 @@
     it:{
       newH:"Nuovo album", newOut:d=>"Uscito il "+d, newSoon:"Già da ascoltare", newClose:"Nascondi l'annuncio", newBadge:"Nuovo",
       viewPick:"Come mostrare gli album", viewAll:"Tutti", viewSaga:"Per saga", sagaInfo:(n,d)=>n+(n===1?" romanzo":" romanzi")+" · "+d+(d===1?" album":" album"), sagaDiscs:d=>d+" album", sagaPlay:"Ascolta la saga", sagaOthers:"Altri romanzi", sagaOthersP:"Colonne sonore di un solo album",
-      navCanal:"Canale", chanH:"Musica nuova", chanP:"Canzoni e brani strumentali che escono uno alla volta, dai romanzi o da qualsiasi altra cosa.", chanFrom:"Il canale di Luis Fader", chanMore:"Mostra i post precedenti", chanShare:"Condividi", chanCopied:"Link copiato", chanLyrics:"Mostra il testo",
+      navLast:"Ultimi", lastH:"Ultimi", lastP:"Gli ultimi due brani caricati sul portale.", lastUp:d=>"Caricato il "+d, lastOpen:"Apri l'album", lastPost:"Vedi il post", navCanal:"Canale", chanH:"Musica nuova", chanP:"Canzoni e brani strumentali che escono uno alla volta, dai romanzi o da qualsiasi altra cosa.", chanFrom:"Il canale di Luis Fader", chanMore:"Mostra i post precedenti", chanShare:"Condividi", chanCopied:"Link copiato", chanLyrics:"Mostra il testo",
       title:"Luis Fader — le colonne sonore dei suoi romanzi",
       desc:"Le colonne sonore dei romanzi di Luis Fader in un solo posto: Mendoza, la fortezza turchese, l'orizzonte dopo la catastrofe, Verdegrado e Sinea.",
       skip:"Vai alle colonne sonore", name:"Luis Fader", tagline:"le colonne sonore dei suoi romanzi",
@@ -155,6 +155,7 @@
   const countTracks = w => w.discs.reduce((a,d)=>a+d.tracks.length,0);
 
 
+  function allItemsRaw(){ return discs.flatMap(d => d.tracks.map((_,t) => ({d, t}))); }
   /* Todos los discos en una sola lista, para el reproductor */
   const discs = [];
   D.worlds.forEach(w => w.discs.forEach(d => { d.world = w; d.accent = w.accent; discs.push(d); }));
@@ -187,6 +188,16 @@
   const queues = {};
   discs.forEach((d,k) => queues["d"+k] = d.tracks.map((_,t) => ({d, t})));
   queues.canal = CANAL_W.discs.map(d => ({d, t: 0}));
+  /* «Últimos»: las dos pistas subidas más recientemente. La fecha sale de «up» en cada pista
+     de data.js, de «fecha» en las publicaciones del canal o, si no hay, de «released» del disco. */
+  const LAST_N = 2;
+  const upTime = it => { const tr = it.d.tracks[it.t];
+    const s = tr.up || (it.d.post && it.d.post.fecha) || it.d.released || "";
+    return Date.parse(s.length <= 10 && s ? s + "T00:00:00" : s) || 0; };
+  queues.ultimos = allItemsRaw().map((it, n) => ({it, n, u: upTime(it)}))
+    .filter(x => x.u && x.u <= Date.now())
+    .sort((a, b) => b.u - a.u || b.n - a.n)
+    .slice(0, LAST_N).map(x => x.it);
   function interleave(items, random){
     const groups = new Map();
     items.forEach(it => { const id = it.d.world.id; if(!groups.has(id)) groups.set(id, []); groups.get(id).push(it); });
@@ -202,7 +213,7 @@
     }
     return out;
   }
-  const allItems = () => discs.flatMap(d => d.tracks.map((_,t) => ({d, t})));
+  const allItems = allItemsRaw;
   const mixItems = {};
   D.mixes.forEach(m => { mixItems["m:"+m.id] = allItems().filter(it => it.d.mood[it.t] === m.code); });
   /* La lista que suena, ya filtrada; las mezclas se intercalan después de filtrar */
@@ -1252,8 +1263,8 @@
   function qRender(){
     qBtn.title = T.queueOpen; $("#p-cover").title = T.coverOpen; $("#p-cover").setAttribute("aria-label", T.coverOpen);
     if(!qOpen || !current.q) return;
-    const d = current.d, m = mixOfKey(current.qk), multi = !!m || current.qk === "azar" || current.qk === "top";
-    $("#q-title").textContent = m ? tx(m.name) : current.qk === "azar" ? T.shuffleAll : current.qk === "top" ? T.topH : current.qk === "canal" ? T.chanH : tx(d.name);
+    const d = current.d, m = mixOfKey(current.qk), multi = !!m || current.qk === "azar" || current.qk === "top" || current.qk === "ultimos";
+    $("#q-title").textContent = m ? tx(m.name) : current.qk === "azar" ? T.shuffleAll : current.qk === "top" ? T.topH : current.qk === "canal" ? T.chanH : current.qk === "ultimos" ? T.lastH : tx(d.name);
     $("#q-sub").textContent = multi || current.qk === "canal" ? "" : d.world.title;
     qPanel.style.setProperty("--pa", d.accent);
     qBody.innerHTML = current.q.map((it,k) => { const t = it.d.tracks[it.t], w = it.d.world;
@@ -1345,6 +1356,33 @@
     const target = p * max;
     lyBody.scrollTop += (target - lyBody.scrollTop) * (reduceMotion ? 1 : 0.25);
   });
+
+  /* ---------- Últimos ----------
+     Las dos pistas más recientes, cada una con su portada, de dónde es y cuándo se subió. */
+  function renderLast(){
+    const list = queues.ultimos, sec = $("#ultimos");
+    sec.hidden = !list.length; $("#nav-last").hidden = !list.length;
+    if(!list.length) return;
+    $("#last").innerHTML = list.map((it, k) => {
+      const d = it.d, w = d.world, tr = d.tracks[it.t], di = discs.indexOf(d);
+      const lang = esc(w.canal ? (d.post.lang || "es") : w.lang);
+      const when = fmtDate(tr.up || (d.post && d.post.fecha) || d.released);
+      const from = w.canal ? T.chanFrom : (tx(d.name) !== w.title ? tx(d.name) + " · " + w.title : w.title);
+      const link = w.canal ? '<a class="btn" href="#post-'+esc(d.post.id)+'">'+esc(T.lastPost)+'</a>'
+        : '<a class="btn" href="'+albumHash(d)+'" data-album="'+di+'">'+esc(T.lastOpen)+'</a>';
+      return '<article class="last-it" style="--w:'+w.accent+'">'+
+        '<img class="last-cover" src="'+esc(d.cover)+'" alt="'+esc(T.cover(tx(d.name)))+'" loading="lazy" width="560" height="560">'+
+        '<div class="last-body">'+
+          (when ? '<p class="last-when">'+esc(T.lastUp(when))+'</p>' : '')+
+          '<button type="button" class="track post-play last-play" data-q="ultimos" data-i="'+k+'" data-d="'+di+'" data-t="'+it.t+'" aria-label="'+esc(T.playN(tr.t))+'">'+
+            '<span class="pp">'+PP_SVG+'</span>'+
+            '<span class="tt"><span lang="'+lang+'">'+esc(tr.t)+'</span><small class="from" lang="'+lang+'">'+esc(from)+'</small>'+tag(it)+'</span>'+
+            '<span class="du">'+esc(tr.d || "")+'</span></button>'+
+          '<div class="last-actions">'+link+'</div>'+
+        '</div></article>';
+    }).join("");
+    markCurrent();
+  }
 
   /* ---------- Canal: el feed ----------
      Como un canal de Telegram: la más nueva arriba, con su imagen, el texto y la canción.
@@ -1444,7 +1482,7 @@
       if(b.getAttribute("role") === "radio") b.setAttribute("aria-label", w.title + (w.tr && w.tr[L] ? " ("+w.tr[L]+")" : ""));
     });
     if(cur >= 0) tune(cur, false);
-    renderWorlds(); renderNew(); renderMixes(); renderTop(); renderCanal(); playerText(); specLabel(); lyLoad(); qRender();
+    renderWorlds(); renderNew(); renderLast(); renderMixes(); renderTop(); renderCanal(); playerText(); specLabel(); lyLoad(); qRender();
     if(audioFailed) $("#p-error").textContent = T.error;
     if(save){
       try{ localStorage.setItem("fader-lang", L); }catch(e){}
