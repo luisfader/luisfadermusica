@@ -6,12 +6,12 @@ window.CANAL = [
   "fecha": "2026-12-05T19:34:00.000Z",
   "titulo": "CONFLICTO",
   "texto": "",
-  "img": "canal/img/2026-12-05-conflicto.jpg",
   "imgFeed": false,
   "lang": "es",
   "voz": true,
   "animo": "F",
   "mp3": "canal/audio/2026-12-05-conflicto.mp3",
+  "img": "canal/img/2026-12-05-conflicto.jpg",
   "dur": "4:11",
   "letra": true
  }
