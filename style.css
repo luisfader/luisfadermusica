@@ -504,3 +504,29 @@ html.blog-open{overflow:hidden}
 .bl-langs{display:flex;gap:.25rem;font-family:var(--sans);font-size:.85rem;background:rgba(25,21,39,.6);backdrop-filter:blur(6px);border:1px solid var(--rule);border-radius:999px;padding:.2rem}
 .bl-langs button{border:0;background:none;padding:.3rem .55rem;border-radius:999px;cursor:pointer;color:var(--muted)}
 .bl-langs button[aria-pressed="true"]{background:var(--paper);color:var(--night)}
+
+/* Radio Fader: botón fijo en la esquina, encima del reproductor y de las ventanas (discos, blog) */
+.radio-fab{position:fixed;right:clamp(.75rem,2.5vw,1.5rem);bottom:calc(var(--player-h) + clamp(.75rem,2.5vw,1.25rem));z-index:21;display:flex;align-items:center;gap:.6rem;padding:.4rem 1rem .4rem .4rem;border:1px solid rgba(241,235,223,.18);border-radius:999px;background:rgba(34,29,53,.94);backdrop-filter:blur(10px);color:var(--paper);font-family:var(--sans);cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:border-color .2s,transform .2s}
+.radio-fab:hover{border-color:rgba(241,235,223,.45);transform:translateY(-1px)}
+.rf-dot{flex:none;display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--accent);color:var(--night)}
+.rf-dot svg{width:1.15rem;height:1.15rem;fill:currentColor;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rf-pause{display:none}
+.radio-fab.on .rf-play{display:none}
+.radio-fab.on .rf-pause{display:block;fill:none}
+.rf-text{display:flex;flex-direction:column;line-height:1.15;text-align:left}
+.rf-text b{font-size:.95rem;letter-spacing:.02em}
+.rf-text small{font-size:.72rem;color:var(--muted)}
+.radio-fab.on .rf-text small{color:var(--accent)}
+.rf-waves{display:none;align-items:flex-end;gap:2px;height:1rem}
+.rf-waves i{width:3px;height:30%;border-radius:2px;background:var(--accent);animation:rfw 1s ease-in-out infinite}
+.rf-waves i:nth-child(2){animation-delay:-.3s}.rf-waves i:nth-child(3){animation-delay:-.6s}.rf-waves i:nth-child(4){animation-delay:-.15s}
+.radio-fab.on .rf-waves{display:flex}
+@keyframes rfw{0%,100%{height:30%}50%{height:100%}}
+/* con la letra o la lista abiertas no tapa su contenido */
+.lyrics:not([hidden]) ~ .radio-fab,.queue:not([hidden]) ~ .radio-fab{display:none}
+@media (max-width:600px){
+  .radio-fab{padding:.3rem .8rem .3rem .3rem;gap:.45rem}
+  .rf-dot{width:2.1rem;height:2.1rem}
+  .rf-text small{display:none}
+}
+@media (prefers-reduced-motion:reduce){ .rf-waves i{animation:none;height:70%} }
