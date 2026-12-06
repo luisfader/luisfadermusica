@@ -34,7 +34,7 @@
       navSections:"Secciones", navSoundtracks:"Bandas sonoras", langPick:"Idioma del sitio",
       listen:"Escuchar", seeTracks:"Abrir el disco", navMixes:"Mezclas",
       mixesH:"Mezclas por ánimo", mixList:(n,i)=>"Canciones de «"+n+"»: "+i, mixesP:"Canciones de distintas novelas, juntas según lo que te hacen sentir. Las novelas se van alternando siempre que se puede.",
-      shuffleAll:"Todo al azar", radioName:"Radio Fader", radioPlay:"Escuchar Radio Fader", radioPause:"Pausar Radio Fader", radioOn:"Al aire", radioOff:"Tocá para escuchar", topH:"Lo más escuchado ahora", topP:"Las canciones que más están sonando en el sitio. Tocá una para escucharla.", topWeek:"Esta semana", topAll:"De siempre", topPick:"Período del ranking", topNone:"Todavía no hay escuchas en este período.", plays:n=>n+(n===1?" escucha":" escuchas"),  specStyle:"Cambiar el estilo del espectro", specModes:["Barras","Ondas","Osciloscopio","Aurora"], vfLabel:"Qué escuchar", vfAll:"Todo", vfSong:"Canciones", vfInst:"Instrumental", vfNone:"No hay pistas de este tipo en este disco.", sung:"Con voz", tagSong:"Canción", tagInst:"Instrumental", playMix:n=>"Escuchar la mezcla «"+n+"»", novels:n=>n+(n===1?" novela":" novelas"), mixOf:(m,w)=>m+", de "+w,
+      shuffleAll:"Todo al azar", radioName:"Radio Fader", radioPlay:"Escuchar Radio Fader", radioPause:"Pausar Radio Fader", radioOn:"Al aire", radioOff:"Tocá para escuchar", radioOpen:"Abrir Radio Fader en otra pestaña", radioLoading:"Sintonizando…", radioError:"Sin señal, reintentando…", topH:"Lo más escuchado ahora", topP:"Las canciones que más están sonando en el sitio. Tocá una para escucharla.", topWeek:"Esta semana", topAll:"De siempre", topPick:"Período del ranking", topNone:"Todavía no hay escuchas en este período.", plays:n=>n+(n===1?" escucha":" escuchas"),  specStyle:"Cambiar el estilo del espectro", specModes:["Barras","Ondas","Osciloscopio","Aurora"], vfLabel:"Qué escuchar", vfAll:"Todo", vfSong:"Canciones", vfInst:"Instrumental", vfNone:"No hay pistas de este tipo en este disco.", sung:"Con voz", tagSong:"Canción", tagInst:"Instrumental", playMix:n=>"Escuchar la mezcla «"+n+"»", novels:n=>n+(n===1?" novela":" novelas"), mixOf:(m,w)=>m+", de "+w,
       back:"Volver a los discos", albumOf:n=>"Banda sonora de «"+n+"»", moreDiscs:"Otros discos de esta novela", openAlbum:n=>"Abrir «"+n+"»", playN:n=>"Escuchar «"+n+"»",
       tune:"Girá el dial para sintonizar una novela",
       soundtracksH:"Las bandas sonoras",
@@ -60,7 +60,7 @@
       navSections:"Разделы", navSoundtracks:"Саундтреки", langPick:"Язык сайта",
       listen:"Слушать", seeTracks:"Открыть альбом", navMixes:"Миксы",
       mixesH:"Миксы по настроению", mixList:(n,i)=>"Песни микса «"+n+"»: "+i, mixesP:"Песни из разных романов, собранные по настроению. Романы по возможности чередуются.",
-      shuffleAll:"Всё вперемешку", radioName:"Radio Fader", radioPlay:"Слушать Radio Fader", radioPause:"Поставить Radio Fader на паузу", radioOn:"В эфире", radioOff:"Нажмите, чтобы слушать", topH:"Сейчас слушают", topP:"Песни, которые чаще всего звучат на сайте. Нажмите на любую, чтобы послушать.", topWeek:"За неделю", topAll:"За всё время", topPick:"Период рейтинга", topNone:"За этот период прослушиваний пока нет.", plays:n=>ruPlural(n,"прослушивание","прослушивания","прослушиваний"),  specStyle:"Сменить стиль спектра", specModes:["Полосы","Волны","Осциллограф","Сияние"], vfLabel:"Что слушать", vfAll:"Всё", vfSong:"Песни", vfInst:"Инструментал", vfNone:"В этом альбоме нет таких треков.", sung:"С вокалом", tagSong:"Песня", tagInst:"Инструментал", playMix:n=>"Слушать микс «"+n+"»", novels:n=>ruPlural(n,"роман","романа","романов"), mixOf:(m,w)=>m+": «"+w+"»",
+      shuffleAll:"Всё вперемешку", radioName:"Radio Fader", radioPlay:"Слушать Radio Fader", radioPause:"Поставить Radio Fader на паузу", radioOn:"В эфире", radioOff:"Нажмите, чтобы слушать", radioOpen:"Открыть Radio Fader в новой вкладке", radioLoading:"Настраиваемся…", radioError:"Нет сигнала, пробуем снова…", topH:"Сейчас слушают", topP:"Песни, которые чаще всего звучат на сайте. Нажмите на любую, чтобы послушать.", topWeek:"За неделю", topAll:"За всё время", topPick:"Период рейтинга", topNone:"За этот период прослушиваний пока нет.", plays:n=>ruPlural(n,"прослушивание","прослушивания","прослушиваний"),  specStyle:"Сменить стиль спектра", specModes:["Полосы","Волны","Осциллограф","Сияние"], vfLabel:"Что слушать", vfAll:"Всё", vfSong:"Песни", vfInst:"Инструментал", vfNone:"В этом альбоме нет таких треков.", sung:"С вокалом", tagSong:"Песня", tagInst:"Инструментал", playMix:n=>"Слушать микс «"+n+"»", novels:n=>ruPlural(n,"роман","романа","романов"), mixOf:(m,w)=>m+": «"+w+"»",
       back:"Назад к альбомам", albumOf:n=>"Саундтрек к роману «"+n+"»", moreDiscs:"Другие альбомы этого романа", openAlbum:n=>"Открыть «"+n+"»", playN:n=>"Слушать «"+n+"»",
       tune:"Покрутите шкалу, чтобы настроиться на роман",
       soundtracksH:"Саундтреки",
@@ -86,7 +86,7 @@
       navSections:"Sections", navSoundtracks:"Soundtracks", langPick:"Site language",
       listen:"Listen", seeTracks:"Open the album", navMixes:"Mixes",
       mixesH:"Mood mixes", mixList:(n,i)=>"Songs in «"+n+"»: "+i, mixesP:"Songs from different novels, grouped by how they feel. The novels take turns whenever possible.",
-      shuffleAll:"Shuffle everything", radioName:"Radio Fader", radioPlay:"Listen to Radio Fader", radioPause:"Pause Radio Fader", radioOn:"On air", radioOff:"Tap to listen", topH:"Most played right now", topP:"The songs playing most on the site. Tap one to listen.", topWeek:"This week", topAll:"All time", topPick:"Ranking period", topNone:"No plays in this period yet.", plays:n=>n+(n===1?" play":" plays"),  specStyle:"Change the visualizer style", specModes:["Bars","Ripples","Oscilloscope","Aurora"], vfLabel:"What to play", vfAll:"Everything", vfSong:"Songs", vfInst:"Instrumental", vfNone:"No tracks of this kind on this album.", sung:"With vocals", tagSong:"Song", tagInst:"Instrumental", playMix:n=>"Play the "+n+" mix", novels:n=>n+(n===1?" novel":" novels"), mixOf:(m,w)=>m+", from "+w,
+      shuffleAll:"Shuffle everything", radioName:"Radio Fader", radioPlay:"Listen to Radio Fader", radioPause:"Pause Radio Fader", radioOn:"On air", radioOff:"Tap to listen", radioOpen:"Open Radio Fader in a new tab", radioLoading:"Tuning in…", radioError:"No signal, retrying…", topH:"Most played right now", topP:"The songs playing most on the site. Tap one to listen.", topWeek:"This week", topAll:"All time", topPick:"Ranking period", topNone:"No plays in this period yet.", plays:n=>n+(n===1?" play":" plays"),  specStyle:"Change the visualizer style", specModes:["Bars","Ripples","Oscilloscope","Aurora"], vfLabel:"What to play", vfAll:"Everything", vfSong:"Songs", vfInst:"Instrumental", vfNone:"No tracks of this kind on this album.", sung:"With vocals", tagSong:"Song", tagInst:"Instrumental", playMix:n=>"Play the "+n+" mix", novels:n=>n+(n===1?" novel":" novels"), mixOf:(m,w)=>m+", from "+w,
       back:"Back to the albums", albumOf:n=>"Soundtrack to «"+n+"»", moreDiscs:"More albums from this novel", openAlbum:n=>"Open «"+n+"»", playN:n=>"Play «"+n+"»",
       tune:"Spin the dial to tune in to a novel",
       soundtracksH:"The soundtracks",
@@ -112,7 +112,7 @@
       navSections:"Sezioni", navSoundtracks:"Colonne sonore", langPick:"Lingua del sito",
       listen:"Ascolta", seeTracks:"Apri l'album", navMixes:"Mix",
       mixesH:"Mix per stato d'animo", mixList:(n,i)=>"Canzoni di «"+n+"»: "+i, mixesP:"Canzoni di romanzi diversi, riunite in base a quello che ti fanno provare. I romanzi si alternano ogni volta che si può.",
-      shuffleAll:"Tutto in ordine casuale", radioName:"Radio Fader", radioPlay:"Ascolta Radio Fader", radioPause:"Metti in pausa Radio Fader", radioOn:"In onda", radioOff:"Tocca per ascoltare", topH:"I più ascoltati del momento", topP:"Le canzoni che si ascoltano di più sul sito. Toccane una per ascoltarla.", topWeek:"Questa settimana", topAll:"Di sempre", topPick:"Periodo della classifica", topNone:"Ancora nessun ascolto in questo periodo.", plays:n=>n+(n===1?" ascolto":" ascolti"),  specStyle:"Cambia lo stile dello spettro", specModes:["Barre","Onde","Oscilloscopio","Aurora"], vfLabel:"Cosa ascoltare", vfAll:"Tutto", vfSong:"Canzoni", vfInst:"Strumentali", vfNone:"In questo album non ci sono brani di questo tipo.", sung:"Con la voce", tagSong:"Canzone", tagInst:"Strumentale", playMix:n=>"Ascolta il mix «"+n+"»", novels:n=>n+(n===1?" romanzo":" romanzi"), mixOf:(m,w)=>m+", da "+w,
+      shuffleAll:"Tutto in ordine casuale", radioName:"Radio Fader", radioPlay:"Ascolta Radio Fader", radioPause:"Metti in pausa Radio Fader", radioOn:"In onda", radioOff:"Tocca per ascoltare", radioOpen:"Apri Radio Fader in un'altra scheda", radioLoading:"Sintonizzazione…", radioError:"Nessun segnale, riprovo…", topH:"I più ascoltati del momento", topP:"Le canzoni che si ascoltano di più sul sito. Toccane una per ascoltarla.", topWeek:"Questa settimana", topAll:"Di sempre", topPick:"Periodo della classifica", topNone:"Ancora nessun ascolto in questo periodo.", plays:n=>n+(n===1?" ascolto":" ascolti"),  specStyle:"Cambia lo stile dello spettro", specModes:["Barre","Onde","Oscilloscopio","Aurora"], vfLabel:"Cosa ascoltare", vfAll:"Tutto", vfSong:"Canzoni", vfInst:"Strumentali", vfNone:"In questo album non ci sono brani di questo tipo.", sung:"Con la voce", tagSong:"Canzone", tagInst:"Strumentale", playMix:n=>"Ascolta il mix «"+n+"»", novels:n=>n+(n===1?" romanzo":" romanzi"), mixOf:(m,w)=>m+", da "+w,
       back:"Torna agli album", albumOf:n=>"Colonna sonora di «"+n+"»", moreDiscs:"Altri album di questo romanzo", openAlbum:n=>"Apri «"+n+"»", playN:n=>"Ascolta «"+n+"»",
       tune:"Gira la manopola per sintonizzarti su un romanzo",
       soundtracksH:"Le colonne sonore",
@@ -225,7 +225,6 @@
   const MOBILE = window.matchMedia("(pointer: coarse)").matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
   function getQueue(key){
     if(key === "top") return topQ.slice();
-    if(key === "radio") return shuffled();
     if(mixItems[key]) return interleave(mixItems[key].filter(keep), false);
     return (queues[key] || []).filter(keep);
   }
@@ -750,7 +749,6 @@
     const d = current.d, name = tx(d.name), m = mixOfKey(current.qk);
     $("#p-sub").textContent = m ? T.mixOf(tx(m.name), d.world.title)
       : current.qk === "azar" ? T.mixOf(T.shuffleAll, d.world.title)
-      : current.qk === "radio" ? T.mixOf(T.radioName, d.world.title)
       : d.world.canal ? T.chanFrom + (d.post.fecha ? " · " + fmtDate(d.post.fecha) : "")
       : name + (name !== d.world.title ? ", " + d.world.title : "");
     $("#p-toggle").setAttribute("aria-label", audio.paused ? T.play : T.pause);
@@ -787,7 +785,7 @@
     qRender();
     if("mediaSession" in navigator){
       try{
-        navigator.mediaSession.metadata = new MediaMetadata({title:tr.t, artist:"Luis Fader", album:(mixOfKey(current.qk) ? tx(mixOfKey(current.qk).name) : current.qk === "radio" ? T.radioName : d.world.canal ? T.chanFrom : tx(d.name)),
+        navigator.mediaSession.metadata = new MediaMetadata({title:tr.t, artist:"Luis Fader", album:(mixOfKey(current.qk) ? tx(mixOfKey(current.qk).name) : d.world.canal ? T.chanFrom : tx(d.name)),
           artwork:[{src:new URL(d.cover, location.href).href, sizes:"560x560", type:"image/jpeg"}]});
         navigator.mediaSession.setActionHandler("previoustrack", prev);
         navigator.mediaSession.setActionHandler("nexttrack", next);
@@ -795,37 +793,94 @@
     }
   }
   function toggle(){ if(!current.d) return; audio.paused ? audio.play().catch(()=>{}) : audio.pause(); }
-  function next(){
-    if(!current.q || !current.q.length) return;
-    /* Radio Fader no se termina nunca: al llegar al final se suma otra vuelta al azar,
-       sin repetir enseguida la pista que acaba de sonar */
-    if(current.qk === "radio" && current.i === current.q.length - 1){
-      const more = shuffled(), last = current.q[current.i];
-      if(more.length > 1 && more[0].d === last.d && more[0].t === last.t) more.push(more.shift());
-      current.q = current.q.slice(-50).concat(more); current.i = Math.min(50, current.q.length - more.length) - 1;
-    }
-    current.i = (current.i+1) % current.q.length; play();
-  }
+  function next(){ if(!current.q || !current.q.length) return; current.i = (current.i+1) % current.q.length; play(); }
   function prev(){ if(!current.q || !current.q.length) return; if(audio.currentTime > 4){ audio.currentTime = 0; return; } current.i = (current.i-1+current.q.length) % current.q.length; play(); }
 
   $("#p-toggle").addEventListener("click", toggle);
 
   /* ---------- Radio Fader ----------
-     Botón fijo en una esquina: toca todo el portal al azar, sin fin (bandas sonoras y canal),
-     con las novelas alternándose. Usa el mismo reproductor, así sigue sonando al abrir
-     discos, el blog o cualquier otra ventana. */
-  const radioBtn = $("#radio-fab");
+     La radio de verdad (repo luisfader/radiofader): una programación fija por estación, así todos
+     escuchan lo mismo en el mismo momento. Acá se lee esa programación y se sintoniza «en vivo»,
+     con su propio audio, sin tocar el reproductor del portal; al abrir discos, el blog u otras
+     ventanas sigue sonando porque la página nunca se recarga. La estación sale del idioma del
+     sitio (en inglés suena la estación principal, la rusa). Si suena el reproductor, la radio se
+     calla, y al revés. */
+  const RADIO = "https://luisfader.github.io/radiofader/";
+  const RADIO_ST = {es:"es", it:"it", ru:"ru", en:"ru"};
+  const radioBtn = $("#rf-toggle"), radioLink = $("#rf-open"), rAudio = new Audio(), rPre = new Audio();
+  rAudio.preload = "auto"; rPre.preload = "auto";
+  const R = {on:false, st:null, S:null, G:null, fmt:null, cur:null, retry:null, msg:"", x:null};
+  const rCache = {};
+  function rLoad(st){
+    if(!rCache[st]) rCache[st] = Promise.all(["station.json","schedule.json"].map(f =>
+      fetch(RADIO + "stations/" + st + "/" + f, {cache:"no-cache"}).then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })))
+      .catch(e => { delete rCache[st]; throw e; });
+    return rCache[st];
+  }
+  const RWD = {Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6};
+  function rNow(){
+    const p = Object.fromEntries(R.fmt.formatToParts(new Date()).map(x => [x.type, x.value]));
+    return {wd: RWD[p.weekday], s: +p.hour*3600 + +p.minute*60 + +p.second + (Date.now() % 1000)/1000};
+  }
+  const rDay = wd => R.G.days.find(d => d.weekday === wd).items;
+  function rLocate(n){
+    const items = rDay(n.wd); let lo = 0, hi = items.length - 1;
+    while(lo < hi){ const mid = (lo + hi + 1) >> 1; if(items[mid][0] <= n.s) lo = mid; else hi = mid - 1; }
+    return {wd: n.wd, i: lo, item: items[lo]};
+  }
+  function rTune(auto){
+    clearTimeout(R.retry);
+    if(!R.on) return;
+    const Lc = rLocate(rNow()), x = R.G.library[Lc.item[1]], items = rDay(Lc.wd), nx = items[Lc.i + 1];
+    if(rNow().s - Lc.item[0] > x.duration - 1){   // silencio entre pistas: esperar la siguiente
+      R.retry = setTimeout(() => rTune(true), Math.max(300, ((nx ? nx[0] : 86400) - rNow().s) * 1000));
+      return;
+    }
+    R.cur = Lc; R.x = x; R.msg = T.radioLoading;
+    rAudio.src = x.src;
+    rAudio.addEventListener("loadedmetadata", () => { const off = rNow().s - Lc.item[0]; if(off > (auto ? 12 : 1.5) && off < x.duration) try{ rAudio.currentTime = off; }catch(e){} }, {once:true});
+    rAudio.play().catch(() => {});
+    if(nx) rPre.src = R.G.library[nx[1]].src;
+    if(MS){ try{ MS.metadata = new MediaMetadata({title: x.title, artist: x.voice ? (x.artist || x.from || "Luis Fader") : x.from, album: R.S.name,
+      artwork:[{src:new URL("img/app/icon-512.png", location.href).href, sizes:"512x512", type:"image/png"}]}); }catch(e){} }
+    radioState();
+  }
+  async function radioStart(){
+    R.on = true; R.msg = T.radioLoading; radioState();
+    if(!audio.paused) audio.pause();
+    const st = RADIO_ST[L] || "ru";
+    try{
+      const [S, G] = await rLoad(st);
+      if(!R.on) return;
+      if(R.st !== st){ R.st = st; R.S = S; R.G = G; R.fmt = new Intl.DateTimeFormat("en-GB", {timeZone: S.timezone, weekday:"short", hour:"2-digit", minute:"2-digit", second:"2-digit", hourCycle:"h23"}); }
+      rTune(false);   // al volver de una pausa, siempre al «en vivo»
+    }catch(e){ R.msg = T.radioError; radioState(); clearTimeout(R.retry); R.retry = setTimeout(() => { if(R.on) radioStart(); }, 8000); }
+  }
+  function radioStop(){ R.on = false; clearTimeout(R.retry); rAudio.pause(); radioState(); }
+  function radioToggle(){ R.on ? radioStop() : radioStart(); }
   function radioState(){
-    const on = current.qk === "radio", playing = on && !audio.paused;
-    radioBtn.classList.toggle("on", playing);
+    const playing = R.on;
+    const wrap = $("#radio-fab");
+    wrap.classList.toggle("on", playing);
     radioBtn.setAttribute("aria-pressed", playing ? "true" : "false");
     radioBtn.setAttribute("aria-label", playing ? T.radioPause : T.radioPlay);
     radioBtn.title = playing ? T.radioPause : T.radioPlay;
-    $("#rf-name").textContent = T.radioName;
-    $("#rf-sub").textContent = playing ? T.radioOn : T.radioOff;
+    $("#rf-name").textContent = R.S && playing ? R.S.name : T.radioName;
+    $("#rf-sub").textContent = !playing ? T.radioOff : R.msg ? R.msg : R.x ? T.radioOn + " · " + R.x.title : T.radioOn;
+    radioLink.href = RADIO + (RADIO_ST[L] || "ru") + "/";
+    radioLink.setAttribute("aria-label", T.radioOpen); radioLink.title = T.radioOpen;
   }
-  radioBtn.addEventListener("click", () => { if(current.qk === "radio"){ toggle(); return; } start("radio", 0); });
-  ["play","pause","loadstart"].forEach(ev => audio.addEventListener(ev, radioState));
+  radioBtn.addEventListener("click", radioToggle);
+  rAudio.addEventListener("playing", () => { R.msg = ""; radioState(); if(MS) MS.playbackState = "playing"; });
+  rAudio.addEventListener("ended", () => rTune(true));
+  rAudio.addEventListener("error", () => {
+    if(!R.on || !R.cur) return;
+    R.msg = T.radioError; radioState();
+    const nx = rDay(R.cur.wd)[R.cur.i + 1];
+    R.retry = setTimeout(() => rTune(true), Math.min(15000, Math.max(1000, ((nx ? nx[0] : 86400) - rNow().s) * 1000)));
+  });
+  // si el reproductor del portal arranca, la radio se apaga
+  audio.addEventListener("play", () => { if(R.on) radioStop(); });
   $("#p-next").addEventListener("click", next);
   $("#p-prev").addEventListener("click", prev);
 
@@ -991,9 +1046,9 @@
   const MS = "mediaSession" in navigator ? navigator.mediaSession : null;
   if(MS){
     const h = (a, f) => { try{ MS.setActionHandler(a, f); }catch(e){} };
-    h("play", () => { if(current.d) audio.play().catch(()=>{}); });
-    h("pause", () => audio.pause());
-    h("stop", () => audio.pause());
+    h("play", () => { if(R.st && !current.d) radioStart(); else if(current.d) audio.play().catch(()=>{}); });
+    h("pause", () => { if(R.on) radioStop(); audio.pause(); });
+    h("stop", () => { if(R.on) radioStop(); audio.pause(); });
     h("previoustrack", () => prev());
     h("nexttrack", () => next());
     h("seekto", e => { if(e.seekTime != null && isFinite(e.seekTime)) audio.currentTime = e.seekTime; posState(); });
@@ -1296,8 +1351,8 @@
   function qRender(){
     qBtn.title = T.queueOpen; $("#p-cover").title = T.coverOpen; $("#p-cover").setAttribute("aria-label", T.coverOpen);
     if(!qOpen || !current.q) return;
-    const d = current.d, m = mixOfKey(current.qk), multi = !!m || current.qk === "azar" || current.qk === "radio" || current.qk === "top" || current.qk === "ultimos";
-    $("#q-title").textContent = m ? tx(m.name) : current.qk === "azar" ? T.shuffleAll : current.qk === "radio" ? T.radioName : current.qk === "top" ? T.topH : current.qk === "canal" ? T.chanH : current.qk === "ultimos" ? T.lastH : tx(d.name);
+    const d = current.d, m = mixOfKey(current.qk), multi = !!m || current.qk === "azar" || current.qk === "top" || current.qk === "ultimos";
+    $("#q-title").textContent = m ? tx(m.name) : current.qk === "azar" ? T.shuffleAll : current.qk === "top" ? T.topH : current.qk === "canal" ? T.chanH : current.qk === "ultimos" ? T.lastH : tx(d.name);
     $("#q-sub").textContent = multi || current.qk === "canal" ? "" : d.world.title;
     qPanel.style.setProperty("--pa", d.accent);
     qBody.innerHTML = current.q.map((it,k) => { const t = it.d.tracks[it.t], w = it.d.world;

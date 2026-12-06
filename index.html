@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap&subset=cyrillic" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261206r">
+<link rel="stylesheet" href="style.css?v=20261206s">
 </head>
 <body>
 <a class="skip" href="#bandas" data-i18n="skip">Ir a las bandas sonoras</a>
@@ -196,15 +196,18 @@
   <audio id="audio" preload="none"></audio>
 </div>
 
-<button type="button" class="radio-fab" id="radio-fab" aria-pressed="false" aria-label="Escuchar Radio Fader">
-  <span class="rf-dot" aria-hidden="true"><svg viewBox="0 0 24 24" class="rf-play"><path d="M8 5.5 18 12 8 18.5z"/></svg><svg viewBox="0 0 24 24" class="rf-pause"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg></span>
-  <span class="rf-text"><b id="rf-name">Radio Fader</b><small id="rf-sub">Tocá para escuchar</small></span>
-  <span class="rf-waves" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-</button>
+<div class="radio-fab" id="radio-fab">
+  <button type="button" class="rf-toggle" id="rf-toggle" aria-pressed="false" aria-label="Escuchar Radio Fader">
+    <span class="rf-dot" aria-hidden="true"><svg viewBox="0 0 24 24" class="rf-play"><path d="M8 5.5 18 12 8 18.5z"/></svg><svg viewBox="0 0 24 24" class="rf-pause"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg></span>
+    <span class="rf-text"><b id="rf-name">Radio Fader</b><small id="rf-sub">Tocá para escuchar</small></span>
+    <span class="rf-waves" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <a class="rf-open" id="rf-open" href="https://luisfader.github.io/radiofader/" target="_blank" rel="noopener" aria-label="Abrir Radio Fader en otra pestaña"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+</div>
 
 <script src="canal/posts.js?v=20261205"></script>
 <script src="blog/posts.js?v=20261205c"></script>
 <script src="data.js?v=20261205c"></script>
-<script src="app.js?v=20261206r"></script>
+<script src="app.js?v=20261206s"></script>
 </body>
 </html>
