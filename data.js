@@ -1085,11 +1085,17 @@ window.PORTAL={
        "src": "audio/volny-pautina-razocharovaniya/02-zov.mp3",
        "d": "2:34",
        "nolast": 1
+      },
+      {
+       "t": "Я стану утром",
+       "src": "audio/volny-pautina-razocharovaniya/03-ya-stanu-utrom.mp3",
+       "d": "3:47",
+       "up": "2026-12-06T18:45:00Z"
       }
      ],
      "pending": 0,
-     "mood": "MM",
-     "voice": "Si",
+     "mood": "MME",
+     "voice": "SiS",
      "released": "2026-12-05"
     }
    ],
