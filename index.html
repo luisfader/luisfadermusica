@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap&subset=cyrillic" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261205c">
+<link rel="stylesheet" href="style.css?v=20261206r">
 </head>
 <body>
 <a class="skip" href="#bandas" data-i18n="skip">Ir a las bandas sonoras</a>
@@ -196,9 +196,15 @@
   <audio id="audio" preload="none"></audio>
 </div>
 
+<button type="button" class="radio-fab" id="radio-fab" aria-pressed="false" aria-label="Escuchar Radio Fader">
+  <span class="rf-dot" aria-hidden="true"><svg viewBox="0 0 24 24" class="rf-play"><path d="M8 5.5 18 12 8 18.5z"/></svg><svg viewBox="0 0 24 24" class="rf-pause"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg></span>
+  <span class="rf-text"><b id="rf-name">Radio Fader</b><small id="rf-sub">Tocá para escuchar</small></span>
+  <span class="rf-waves" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+</button>
+
 <script src="canal/posts.js?v=20261205"></script>
 <script src="blog/posts.js?v=20261205c"></script>
 <script src="data.js?v=20261205c"></script>
-<script src="app.js?v=20261205f"></script>
+<script src="app.js?v=20261206r"></script>
 </body>
 </html>
