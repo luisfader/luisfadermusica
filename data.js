@@ -1091,11 +1091,18 @@ window.PORTAL={
        "src": "audio/volny-pautina-razocharovaniya/03-ya-stanu-utrom.mp3",
        "d": "3:47",
        "up": "2026-12-06T18:45:00Z"
+      },
+      {
+       "t": "Город на паузе",
+       "src": "audio/volny-pautina-razocharovaniya/04-gorod-na-pauze.mp3",
+       "d": "4:02",
+       "ly": 1,
+       "up": "2026-12-07T18:45:00Z"
       }
      ],
      "pending": 0,
-     "mood": "MME",
-     "voice": "SiS",
+     "mood": "MMEM",
+     "voice": "SiSS",
      "released": "2026-12-05"
     }
    ],
