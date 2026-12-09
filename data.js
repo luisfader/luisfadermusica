@@ -979,11 +979,18 @@ window.PORTAL={
        "src": "audio/volny-narisovannyj-mir/09-buri-serdca.mp3",
        "up": "2026-12-04T05:27:28Z",
        "d": "2:49"
+      },
+      {
+       "t": "Спасибо, друзья!",
+       "src": "audio/volny-narisovannyj-mir/10-spasibo-druzya.mp3",
+       "up": "2026-12-09T03:37:48Z",
+       "d": "4:23",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "ELAMLELFF",
-     "voice": "SSSiSSSSi"
+     "mood": "ELAMLELFFE",
+     "voice": "SSSiSSSSiS"
     },
     {
      "name": {
