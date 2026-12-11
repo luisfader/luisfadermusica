@@ -1091,11 +1091,25 @@ window.PORTAL={
        "src": "audio/volny-pautina-razocharovaniya/03-ya-stanu-utrom.mp3",
        "d": "3:47",
        "up": "2026-12-06T18:45:00Z"
+      },
+      {
+       "t": "Львы на холмах",
+       "src": "audio/volny-pautina-razocharovaniya/04-lvy-na-holmah.mp3",
+       "d": "2:33",
+       "ly": 1,
+       "up": "2026-12-11T04:55:00Z"
+      },
+      {
+       "t": "За что я люблю тебя",
+       "src": "audio/volny-pautina-razocharovaniya/05-za-chto-ya-lyublyu-tebya.mp3",
+       "d": "3:00",
+       "ly": 1,
+       "up": "2026-12-11T04:55:00Z"
       }
      ],
      "pending": 0,
-     "mood": "MME",
-     "voice": "SiS",
+     "mood": "MMEFA",
+     "voice": "SiSSS",
      "released": "2026-12-05"
     }
    ],
