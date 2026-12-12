@@ -2672,6 +2672,132 @@ window.PORTAL={
    ]
   },
   {
+   "id": "duhi",
+   "repo": "dikij-chas-duhi-gor",
+   "title": "Дикий час: Духи гор",
+   "lang": "ru",
+   "author": "Роберт Фадер",
+   "accent": "#e8a83e",
+   "place": {
+    "es": "Mendoza y la cordillera de los Andes",
+    "ru": "Мендоса и Анды",
+    "en": "Mendoza and the Andes",
+    "it": "Mendoza e le Ande"
+   },
+   "tr": {
+    "es": "La hora salvaje: Los espíritus de las montañas",
+    "en": "The Wild Hour: Spirits of the Mountains",
+    "it": "L'ora selvaggia: Gli spiriti delle montagne"
+   },
+   "blurb": {
+    "es": "Mendoza siempre fue tierra de sol y de buen vino. Pero ahora ahí se habla un idioma extraño, ruso mezclado con castellano, los viñedos antiguos guardan rituales nuevos y las tradiciones locales se entrelazan con la cultura rusa como si siempre hubiera sido así. Luis y Natasha llegan a Mendoza sin sospechar que la realidad ya se agrietó. Algo despierta en las montañas, en lo profundo de los Andes se prepara un acontecimiento esperado demasiado tiempo, y cuando los espíritus de las montañas hablen, nadie va a poder hacerse el que no escucha.",
+    "ru": "Мендоса — земля солнца и хорошего вина. Так было всегда. Но теперь здесь говорят на странном языке — русском, вперемешку с испанским. Старинные виноградники хранят новые ритуалы, а местные традиции переплетаются с русской культурой, словно так было испокон веков. Луис и Наташа приезжают в Мендосу, не подозревая, что реальность уже дала трещину. В горах что-то пробуждается, в глубине Анд зреет событие, которого ждали слишком долго. И когда духи гор заговорят, никто не сможет сделать вид, что не слышит.",
+    "en": "Mendoza has always been a land of sun and good wine. But now people there speak a strange language, Russian mixed with Spanish; the old vineyards keep new rituals, and local traditions are woven together with Russian culture as if it had always been so. Luis and Natasha arrive in Mendoza without suspecting that reality has already cracked. Something is waking in the mountains, deep in the Andes an event long awaited is coming, and when the spirits of the mountains speak, no one will be able to pretend not to hear.",
+    "it": "Mendoza è sempre stata terra di sole e di buon vino. Ma ora vi si parla una lingua strana, il russo mescolato allo spagnolo; i vecchi vigneti custodiscono nuovi rituali e le tradizioni locali si intrecciano con la cultura russa come se fosse sempre stato così. Luis e Natasha arrivano a Mendoza senza sospettare che la realtà si è già incrinata. Qualcosa si risveglia tra le montagne, nel cuore delle Ande matura un evento atteso troppo a lungo, e quando gli spiriti delle montagne parleranno nessuno potrà fingere di non sentire."
+   },
+   "kind": {
+    "es": "Música de la novela",
+    "ru": "Музыка к роману",
+    "en": "Music from the novel",
+    "it": "Musica del romanzo"
+   },
+   "discs": [
+    {
+     "name": {
+      "es": "Дикий час: Духи гор",
+      "ru": "Дикий час: Духи гор",
+      "en": "Дикий час: Духи гор",
+      "it": "Дикий час: Духи гор"
+     },
+     "cover": "img/mundos/dikij-chas-duhi-gor.jpg",
+     "tracks": [
+      {
+       "t": "Духи гор",
+       "src": "audio/dikij-chas-duhi-gor/01-duhi-gor.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "3:24"
+      },
+      {
+       "t": "Розовое небо",
+       "src": "audio/dikij-chas-duhi-gor/02-rozovoe-nebo.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "2:17"
+      },
+      {
+       "t": "Виноградники",
+       "src": "audio/dikij-chas-duhi-gor/03-vinogradniki.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "2:11"
+      },
+      {
+       "t": "Acequias",
+       "src": "audio/dikij-chas-duhi-gor/04-acequias.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "2:45"
+      },
+      {
+       "t": "В горах",
+       "src": "audio/dikij-chas-duhi-gor/05-v-gorah.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "2:42"
+      },
+      {
+       "t": "Красивое пробуждение",
+       "src": "audio/dikij-chas-duhi-gor/06-krasivoe-probuzhdenie.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "3:08"
+      },
+      {
+       "t": "Кралица",
+       "src": "audio/dikij-chas-duhi-gor/07-kralica.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "2:54"
+      },
+      {
+       "t": "La reina",
+       "src": "audio/dikij-chas-duhi-gor/08-la-reina.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "3:15"
+      },
+      {
+       "t": "Ветар и љубав",
+       "src": "audio/dikij-chas-duhi-gor/09-vetar-i-ljubav.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "3:22"
+      },
+      {
+       "t": "Шта је љубав",
+       "src": "audio/dikij-chas-duhi-gor/10-shta-je-ljubav.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "2:52",
+       "v": "Наташа"
+      },
+      {
+       "t": "Duelo de amor",
+       "src": "audio/dikij-chas-duhi-gor/11-duelo-de-amor.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "3:37"
+      },
+      {
+       "t": "La cumbia de combate",
+       "src": "audio/dikij-chas-duhi-gor/12-la-cumbia-de-combate.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "3:05"
+      },
+      {
+       "t": "Furia en Los Andes",
+       "src": "audio/dikij-chas-duhi-gor/13-furia-en-los-andes.mp3",
+       "up": "2026-12-12T18:45:00Z",
+       "d": "2:45"
+      }
+     ],
+     "pending": 0,
+     "mood": "-------------",
+     "voice": "SSSSSSSSSSSSS"
+    }
+   ]
+  },
+  {
    "id": "piramidy",
    "repo": "dikij-chas-tajna-piramid",
    "title": "Дикий час: Тайна пирамид",
@@ -2801,13 +2927,14 @@ window.PORTAL={
     "it": "L'ora selvaggia"
    },
    "note": {
-    "es": "Luis y Natasha, de Belgrado a las pirámides de Visoko",
-    "ru": "Луис и Наташа: от Белграда до пирамид Високо",
-    "en": "Luis and Natasha, from Belgrade to the pyramids of Visoko",
-    "it": "Luis e Natasha, da Belgrado alle piramidi di Visoko"
+    "es": "Luis y Natasha, de Belgrado a Mendoza y a las pirámides de Visoko",
+    "ru": "Луис и Наташа: от Белграда до Мендосы и пирамид Високо",
+    "en": "Luis and Natasha, from Belgrade to Mendoza and the pyramids of Visoko",
+    "it": "Luis e Natasha, da Belgrado a Mendoza e alle piramidi di Visoko"
    },
    "worlds": [
     "dikij",
+    "duhi",
     "piramidy"
    ]
   },
