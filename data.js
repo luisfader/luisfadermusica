@@ -2915,6 +2915,61 @@ window.PORTAL={
      "voice": "i"
     }
    ]
+  },
+  {
+   "id": "mashina",
+   "repo": "mashina-snov",
+   "title": "Машина снов",
+   "lang": "ru",
+   "author": "Роберт Фадер",
+   "accent": "#8fa6d6",
+   "place": {
+    "es": "Sinea, una ciudad junto al mar",
+    "ru": "Синея, город у моря",
+    "en": "Sinea, a town by the sea",
+    "it": "Sinea, una città sul mare"
+   },
+   "tr": {
+    "es": "La máquina de los sueños",
+    "en": "The Dream Machine",
+    "it": "La macchina dei sogni"
+   },
+   "blurb": {
+    "es": "Irina es psicóloga en Sinea. Está harta de la gente y cuenta los días que faltan para unas vacaciones lo más lejos posible de todos. Pero un día un paciente le cuenta que sueña con el fin del mundo: el mar se retira de la costa y, por el fondo desnudo, cuatro jinetes avanzan hacia la ciudad. Al día siguiente otra mujer describe el mismo sueño, hasta el último detalle. Y después los jinetes llegan también a los sueños de Irina. ¿Autosugestión, o algo que ningún manual de psicología puede explicar?",
+    "ru": "Ирина — психолог из Синеи. Она смертельно устала от людей и считает дни до отпуска, который хочет провести как можно дальше от всех. Но однажды клиент рассказывает ей, что ему снится конец света: море уходит от берега, и по обнажённому дну к городу едут четыре всадника. На следующий день другая женщина описывает тот же сон, до мельчайших деталей. А потом всадники приходят и к самой Ирине. Самовнушение? Или что-то, чего не объяснит ни один учебник психологии?",
+    "en": "Irina is a psychologist in Sinea. She is sick to death of people and counts the days until a holiday as far away from everyone as possible. But one day a client tells her that he dreams of the end of the world: the sea pulls back from the shore, and four horsemen ride toward the town across the bared seabed. The next day another woman describes the same dream, down to the smallest detail. And then the horsemen come to Irina herself. Self-suggestion? Or something no psychology textbook can explain?",
+    "it": "Irina è una psicologa di Sinea. È stanca morta della gente e conta i giorni che mancano a una vacanza il più lontano possibile da tutti. Ma un giorno un paziente le racconta di sognare la fine del mondo: il mare si ritira dalla riva e, sul fondale scoperto, quattro cavalieri avanzano verso la città. Il giorno dopo un'altra donna descrive lo stesso sogno, fin nei minimi dettagli. E poi i cavalieri arrivano anche nei sogni di Irina. Autosuggestione? O qualcosa che nessun manuale di psicologia può spiegare?"
+   },
+   "kind": {
+    "es": "Música de la novela",
+    "ru": "Музыка к роману",
+    "en": "Music from the novel",
+    "it": "Musica del romanzo"
+   },
+   "discs": [
+    {
+     "name": {
+      "es": "Машина снов",
+      "ru": "Машина снов",
+      "en": "Машина снов",
+      "it": "Машина снов"
+     },
+     "cover": "img/mundos/mashina-snov.jpg",
+     "released": "2026-12-13",
+     "tracks": [
+      {
+       "t": "Я вижу тебя во сне",
+       "src": "audio/mashina-snov/01-ya-vizhu-tebya-vo-sne.mp3",
+       "up": "2026-12-13T18:52:00Z",
+       "d": "3:18",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "M",
+     "voice": "S"
+    }
+   ]
   }
  ],
  "sagas": [
