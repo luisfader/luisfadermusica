@@ -5,7 +5,7 @@
    pedidos por partes (Range), que es lo que permite adelantar y seguir sonando en segundo plano.
    La excepción son las canciones ya guardadas en el teléfono (caché «fader-audio»): la página
    las pide con «?fc=1» y acá se sirven desde lo guardado, también por partes. */
-const VERSION = "fader-app-2026-12-14a";
+const VERSION = "fader-app-2026-12-14b";
 const AUDIO = "fader-audio";
 const SHELL = ["./", "index.html", "style.css", "app.js", "data.js", "manifest.webmanifest",
   "img/app/icon-192.png", "img/app/icon-512.png", "img/app/apple-touch-icon.png"];
@@ -34,7 +34,8 @@ self.addEventListener("fetch", e => {
 
   if(isShell){
     /* primero la red (para recibir los cambios), y si no hay conexión, lo guardado */
-    e.respondWith(fetch(req).then(res => {
+    /* «no-cache»: siempre pregunta al servidor, así la app no se queda con una copia vieja de la caché del navegador */
+    e.respondWith(fetch(req, {cache: "no-cache"}).then(res => {
       if(res.ok){ const copy = res.clone(); caches.open(VERSION).then(c => c.put(req, copy)); }
       return res;
     }).catch(() => caches.match(req, {ignoreSearch: true}).then(r => r || caches.match("index.html"))));
