@@ -2970,6 +2970,1393 @@ window.PORTAL={
      "voice": "S"
     }
    ]
+  },
+  {
+   "id": "radio-ru",
+   "repo": "radio-fader-ru",
+   "title": "Radio Fader",
+   "lang": "ru",
+   "author": "Luis Fader",
+   "accent": "#c9a45c",
+   "place": {
+    "es": "Radio Fader, la radio rusa · hora de Moscú",
+    "ru": "Radio Fader · московское время",
+    "en": "Radio Fader, the Russian station · Moscow time",
+    "it": "Radio Fader, la radio russa · ora di Mosca"
+   },
+   "blurb": {
+    "es": "Lo que suena en Radio Fader y no es de ninguna novela: canciones e instrumentales en ruso, de Luis Fader y de sus bandas, tal como pasan por la radio.",
+    "ru": "То, что звучит на Radio Fader и не относится ни к одному роману: песни и инструменталы на русском Луиса Фадера и его групп — как в эфире.",
+    "en": "What plays on Radio Fader outside the novels: songs and instrumentals in Russian by Luis Fader and his bands, just as they go out on air.",
+    "it": "Quello che suona su Radio Fader fuori dai romanzi: canzoni e brani strumentali in russo di Luis Fader e delle sue band, così come vanno in onda."
+   },
+   "kind": {
+    "es": "Música de la radio",
+    "ru": "Музыка радио",
+    "en": "Music from the radio",
+    "it": "Musica della radio"
+   },
+   "radio": "ru",
+   "discs": [
+    {
+     "name": {
+      "es": "Radio Fader: в эфире",
+      "ru": "Radio Fader: в эфире",
+      "en": "Radio Fader: в эфире",
+      "it": "Radio Fader: в эфире"
+     },
+     "cover": "img/mundos/radio-fader-ru.jpg",
+     "released": "2026-12-14",
+     "tracks": [
+      {
+       "t": "L'Ombre de toi",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/l-ombre-de-toi.mp3",
+       "d": "4:37",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "Lune dorée",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/lune-doree.mp3",
+       "d": "3:28",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "Kötü sultan",
+       "src": "https://luisfader.github.io/radiofader/audio/music/tr/kotu-sultan.mp3",
+       "d": "3:13",
+       "s": "Yanan Gül",
+       "nolast": 1
+      },
+      {
+       "t": "L'amour n'est pas une utopie",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/l-amour-n-est-pas-une-utopie.mp3",
+       "d": "3:52",
+       "s": "Camille",
+       "nolast": 1
+      },
+      {
+       "t": "Tu es mon étoile",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/tu-es-mon-etoile.mp3",
+       "d": "3:38",
+       "nolast": 1
+      },
+      {
+       "t": "Снежное сердце",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/snezhnoe-serdce.mp3",
+       "d": "2:50",
+       "nolast": 1
+      },
+      {
+       "t": "Спящая красавица",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/spyashchaya-krasavica.mp3",
+       "d": "3:30",
+       "nolast": 1
+      },
+      {
+       "t": "Écoute la voix",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/ecoute-la-voix.mp3",
+       "d": "3:22",
+       "nolast": 1
+      },
+      {
+       "t": "Sen Benim Kalemsin",
+       "src": "https://luisfader.github.io/radiofader/audio/music/tr/sen-benim-kalemsin.mp3",
+       "d": "4:08",
+       "nolast": 1
+      },
+      {
+       "t": "Рассвет",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/rassvet.mp3",
+       "d": "2:19",
+       "nolast": 1
+      },
+      {
+       "t": "Небесные слёзы",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/nebesnye-slezy.mp3",
+       "d": "3:31",
+       "nolast": 1
+      },
+      {
+       "t": "Стремление",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/stremlenie.mp3",
+       "d": "3:19",
+       "nolast": 1
+      },
+      {
+       "t": "Идёт снег",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/idyot-sneg.mp3",
+       "d": "7:39",
+       "nolast": 1
+      },
+      {
+       "t": "Утро",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/utro.mp3",
+       "d": "3:20",
+       "nolast": 1
+      },
+      {
+       "t": "Рядом с тобой",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/ryadom-s-toboj.mp3",
+       "d": "3:29",
+       "nolast": 1
+      },
+      {
+       "t": "Let me dream",
+       "src": "https://luisfader.github.io/radiofader/audio/music/en/let-me-dream.mp3",
+       "d": "2:58",
+       "s": "The Robert Project",
+       "nolast": 1
+      },
+      {
+       "t": "In the moonlight",
+       "src": "https://luisfader.github.io/radiofader/audio/music/en/in-the-moonlight.mp3",
+       "d": "3:50",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "Космический снегопад",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/kosmicheskij-snegopad.mp3",
+       "d": "4:28",
+       "nolast": 1
+      },
+      {
+       "t": "Сила скрипки",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/sila-skripki.mp3",
+       "d": "4:25",
+       "nolast": 1
+      },
+      {
+       "t": "Город на паузе",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/gorod-na-pauze.mp3",
+       "d": "4:02",
+       "nolast": 1
+      },
+      {
+       "t": "Caricias misteriosas (Таинственные ласки)",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/caricias-misteriosas.mp3",
+       "d": "2:50",
+       "nolast": 1
+      },
+      {
+       "t": "Brillos (Блики)",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/brillos.mp3",
+       "d": "3:22",
+       "nolast": 1
+      },
+      {
+       "t": "Прекрасная женщина",
+       "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-prekrasnaya-zhenshchina.mp3",
+       "d": "3:01",
+       "nolast": 1
+      },
+      {
+       "t": "Противостояние I",
+       "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-protivostoyanie-i.mp3",
+       "d": "2:28",
+       "nolast": 1
+      },
+      {
+       "t": "Противостояние II",
+       "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-protivostoyanie-ii.mp3",
+       "d": "2:13",
+       "nolast": 1
+      },
+      {
+       "t": "Падающая звезда",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/padayushchaya-zvezda.mp3",
+       "d": "4:21",
+       "nolast": 1
+      },
+      {
+       "t": "Ледяной замок",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/ledyanoj-zamok.mp3",
+       "d": "2:48",
+       "nolast": 1
+      },
+      {
+       "t": "Страсти (на рояле)",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/strasti-na-royale.mp3",
+       "d": "3:42",
+       "nolast": 1
+      },
+      {
+       "t": "Плач с севера (на рояле)",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/plach-s-severa-na-royale.mp3",
+       "d": "6:29",
+       "nolast": 1
+      },
+      {
+       "t": "Pasiones dramáticas (Драматические страсти)",
+       "src": "https://luisfader.github.io/radiofader/audio/music/ru/pasiones-dramaticas.mp3",
+       "d": "3:20",
+       "nolast": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "AAFAAAMAF****EAAAMEM**LLL*****",
+     "voice": "SSSSSSSSSiiiiSSSSSiSiiSSSiiiii"
+    }
+   ]
+  },
+  {
+   "id": "radio-es",
+   "repo": "radio-fader-es",
+   "title": "Radio Fader en español",
+   "lang": "es",
+   "author": "Luis Fader",
+   "accent": "#e07b4f",
+   "place": {
+    "es": "Radio Fader en español · hora de Mendoza",
+    "ru": "Radio Fader на испанском · время Мендосы",
+    "en": "Radio Fader in Spanish · Mendoza time",
+    "it": "Radio Fader in spagnolo · ora di Mendoza"
+   },
+   "blurb": {
+    "es": "Lo que suena en Radio Fader en español y no es de ninguna novela: canciones e instrumentales en castellano, de Luis Fader y de sus bandas, tal como pasan por la radio.",
+    "ru": "То, что звучит на Radio Fader en español и не относится ни к одному роману: песни и инструменталы на испанском Луиса Фадера и его групп — как в эфире.",
+    "en": "What plays on Radio Fader en español outside the novels: songs and instrumentals in Spanish by Luis Fader and his bands, just as they go out on air.",
+    "it": "Quello che suona su Radio Fader en español fuori dai romanzi: canzoni e brani strumentali in spagnolo di Luis Fader e delle sue band, così come vanno in onda."
+   },
+   "kind": {
+    "es": "Música de la radio",
+    "ru": "Музыка радио",
+    "en": "Music from the radio",
+    "it": "Musica della radio"
+   },
+   "radio": "es",
+   "discs": [
+    {
+     "name": {
+      "es": "Radio Fader: al aire",
+      "ru": "Radio Fader: al aire",
+      "en": "Radio Fader: al aire",
+      "it": "Radio Fader: al aire"
+     },
+     "cover": "img/mundos/radio-fader-es.jpg",
+     "released": "2026-12-14",
+     "tracks": [
+      {
+       "t": "Te espero",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/te-espero.mp3",
+       "d": "3:26",
+       "s": "La Luna Roja",
+       "nolast": 1
+      },
+      {
+       "t": "Amor sin límites",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/amor-sin-limites.mp3",
+       "d": "3:03",
+       "nolast": 1
+      },
+      {
+       "t": "Te amaré",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/te-amare.mp3",
+       "d": "4:49",
+       "nolast": 1
+      },
+      {
+       "t": "Lucecita (Огонёк)",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/lucecita.mp3",
+       "d": "3:28",
+       "nolast": 1
+      },
+      {
+       "t": "Madrugada de ensueño",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/madrugada-de-ensueno.mp3",
+       "d": "3:36",
+       "nolast": 1
+      },
+      {
+       "t": "Besos secretos",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/besos-secretos.mp3",
+       "d": "3:14",
+       "nolast": 1
+      },
+      {
+       "t": "La encantadora",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/la-encantadora.mp3",
+       "d": "2:31",
+       "nolast": 1
+      },
+      {
+       "t": "Amanecer de invierno",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/amanecer-de-invierno.mp3",
+       "d": "5:11",
+       "nolast": 1
+      },
+      {
+       "t": "Abrazos nocturnos II",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/abrazos-nocturnos-ii.mp3",
+       "d": "3:07",
+       "nolast": 1
+      },
+      {
+       "t": "Las manos y las cartas",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/las-manos-y-las-cartas.mp3",
+       "d": "3:13",
+       "nolast": 1
+      },
+      {
+       "t": "La provocadora",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/la-provocadora.mp3",
+       "d": "2:37",
+       "nolast": 1
+      },
+      {
+       "t": "Locos de amor",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/locos-de-amor.mp3",
+       "d": "2:47",
+       "nolast": 1
+      },
+      {
+       "t": "Pálpitos",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/palpitos.mp3",
+       "d": "2:42",
+       "nolast": 1
+      },
+      {
+       "t": "Danza del amor",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/danza-del-amor.mp3",
+       "d": "3:05",
+       "nolast": 1
+      },
+      {
+       "t": "Tiernos sentimientos",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/tiernos-sentimientos.mp3",
+       "d": "3:37",
+       "s": "Luis Fader y Natalia de Arte",
+       "nolast": 1
+      },
+      {
+       "t": "Ecos",
+       "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-ecos.mp3",
+       "d": "2:49",
+       "nolast": 1
+      },
+      {
+       "t": "Mañana de invierno",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/manana-de-invierno.mp3",
+       "d": "3:02",
+       "s": "Frío diciembre",
+       "nolast": 1
+      },
+      {
+       "t": "Eterno",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/eterno.mp3",
+       "d": "3:10",
+       "nolast": 1
+      },
+      {
+       "t": "Enero de 2022",
+       "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-enero-de-2022.mp3",
+       "d": "2:12",
+       "nolast": 1
+      },
+      {
+       "t": "Lágrimas de princesa",
+       "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-lagrimas-de-princesa.mp3",
+       "d": "3:07",
+       "nolast": 1
+      },
+      {
+       "t": "Natalia",
+       "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-natalia.mp3",
+       "d": "3:15",
+       "nolast": 1
+      },
+      {
+       "t": "Sonrisitas",
+       "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-sonrisitas.mp3",
+       "d": "2:45",
+       "nolast": 1
+      },
+      {
+       "t": "Tu esencia",
+       "src": "https://luisfader.github.io/radiofader/audio/music/programs/nostalgia-tu-esencia.mp3",
+       "d": "3:03",
+       "nolast": 1
+      },
+      {
+       "t": "Horizonte",
+       "src": "https://luisfader.github.io/radiofader/audio/music/programs/horizonte.mp3",
+       "d": "2:31",
+       "nolast": 1
+      },
+      {
+       "t": "Enamorada",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/enamorada-natalia.mp3",
+       "d": "2:18",
+       "s": "Natalia de Arte",
+       "nolast": 1
+      },
+      {
+       "t": "Tu silencio",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/tu-silencio.mp3",
+       "d": "2:59",
+       "s": "Natalia de Arte",
+       "nolast": 1
+      },
+      {
+       "t": "Líneas finas",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/lineas-finas.mp3",
+       "d": "2:27",
+       "s": "Natalia de Arte",
+       "nolast": 1
+      },
+      {
+       "t": "Cuando no estás",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/cuando-no-estas.mp3",
+       "d": "3:28",
+       "s": "Natalia de Arte",
+       "nolast": 1
+      },
+      {
+       "t": "Llantos apagados (Приглушённый плач)",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/llantos-apagados.mp3",
+       "d": "3:15",
+       "nolast": 1
+      },
+      {
+       "t": "Fuegos artificiales",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/fuegos-artificiales.mp3",
+       "d": "2:57",
+       "s": "Elisa",
+       "nolast": 1
+      },
+      {
+       "t": "Ingrata y traicionera",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/ingrata-y-traicionera.mp3",
+       "d": "3:08",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "El misterio del retrato",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/el-misterio-del-retrato.mp3",
+       "d": "3:07",
+       "s": "Los Desertores",
+       "nolast": 1
+      },
+      {
+       "t": "Epidemia de rechazos",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/epidemia-de-rechazos.mp3",
+       "d": "3:05",
+       "s": "Los Desertores",
+       "nolast": 1
+      },
+      {
+       "t": "Explorarte",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/explorarte.mp3",
+       "d": "2:10",
+       "nolast": 1
+      },
+      {
+       "t": "El tren de los pobres pecadores",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/el-tren-de-los-pobres-pecadores.mp3",
+       "d": "2:59",
+       "s": "El Tren Fantasma",
+       "nolast": 1
+      },
+      {
+       "t": "Los cisnes enamorados",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/los-cisnes-enamorados.mp3",
+       "d": "4:00",
+       "s": "La Corazonada",
+       "nolast": 1
+      },
+      {
+       "t": "Idioma inexistente",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/idioma-inexistente.mp3",
+       "d": "3:27",
+       "s": "Proyecto R",
+       "nolast": 1
+      },
+      {
+       "t": "Princesa del encanto",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/princesa-del-encanto.mp3",
+       "d": "2:49",
+       "s": "Buena Onda",
+       "nolast": 1
+      },
+      {
+       "t": "Greda y cardón",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/greda-y-cardon.mp3",
+       "d": "4:03",
+       "s": "Martín Hierro",
+       "nolast": 1
+      },
+      {
+       "t": "El malón",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/el-malon.mp3",
+       "d": "2:31",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Mi inspiración",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/mi-inspiracion.mp3",
+       "d": "4:22",
+       "nolast": 1
+      },
+      {
+       "t": "Alba solitaria",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/alba-solitaria.mp3",
+       "d": "3:11",
+       "s": "Proyecto R",
+       "nolast": 1
+      },
+      {
+       "t": "Mañana siempre es mejor (versión para Oxana)",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/manana-siempre-es-mejor-version-para-oxana.mp3",
+       "d": "3:34",
+       "s": "La Corazonada",
+       "nolast": 1
+      },
+      {
+       "t": "En tu corazón",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/en-tu-corazon.mp3",
+       "d": "4:22",
+       "s": "Los Enamorados",
+       "nolast": 1
+      },
+      {
+       "t": "Disuelto en tu alma",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/disuelto-en-tu-alma.mp3",
+       "d": "2:44",
+       "s": "Proyecto R",
+       "nolast": 1
+      },
+      {
+       "t": "Luna mentirosa",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/luna-mentirosa.mp3",
+       "d": "3:10",
+       "s": "El Llorón",
+       "nolast": 1
+      },
+      {
+       "t": "Sirena de hielo",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/sirena-de-hielo.mp3",
+       "d": "3:04",
+       "nolast": 1
+      },
+      {
+       "t": "Las almas de la Tierra",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/las-almas-de-la-tierra.mp3",
+       "d": "3:12",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "Eres mi luz",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/eres-mi-luz.mp3",
+       "d": "2:56",
+       "s": "La Enamorada",
+       "nolast": 1
+      },
+      {
+       "t": "Canto al encanto",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/canto-al-encanto.mp3",
+       "d": "2:45",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Un rinconcito en tu corazón",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/un-rinconcito-en-tu-corazon.mp3",
+       "d": "2:58",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Dame tu fantasía",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/dame-tu-fantasia.mp3",
+       "d": "3:19",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Amanecer cruel",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/amanecer-cruel.mp3",
+       "d": "2:34",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Despertame por la noche",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/despertame-por-la-noche.mp3",
+       "d": "3:37",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Una noche con vos",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/una-noche-con-vos.mp3",
+       "d": "2:33",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "La tragedia de amarte",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/la-tragedia-de-amarte.mp3",
+       "d": "3:05",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "El tren fantasma y Alicia",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/el-tren-fantasma-y-alicia.mp3",
+       "d": "3:15",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Canción criogénica",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/cancion-criogenica.mp3",
+       "d": "3:23",
+       "s": "Proyecto R",
+       "nolast": 1
+      },
+      {
+       "t": "Hay todo un mundo por descubrir",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/hay-todo-un-mundo-por-descubrir.mp3",
+       "d": "3:27",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "Labios de poesía",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/labios-de-poesia.mp3",
+       "d": "3:09",
+       "s": "Proyecto R",
+       "nolast": 1
+      },
+      {
+       "t": "Explosión de amor",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/explosion-de-amor.mp3",
+       "d": "2:55",
+       "s": "Elisa",
+       "nolast": 1
+      },
+      {
+       "t": "Máscara de Venecia",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/mascara-de-venecia.mp3",
+       "d": "2:42",
+       "s": "Gallina Blanca",
+       "nolast": 1
+      },
+      {
+       "t": "La línea del horizonte",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/la-linea-del-horizonte.mp3",
+       "d": "3:12",
+       "s": "N Immortal",
+       "nolast": 1
+      },
+      {
+       "t": "Mañana va a llover",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/manana-va-a-llover.mp3",
+       "d": "3:34",
+       "s": "Proyecto R",
+       "nolast": 1
+      },
+      {
+       "t": "El lienzo de dolor",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/el-lienzo-de-dolor.mp3",
+       "d": "3:31",
+       "s": "Proyecto R",
+       "nolast": 1
+      },
+      {
+       "t": "La mujer de mi vida",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/la-mujer-de-mi-vida.mp3",
+       "d": "3:20",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Tu recuerdo en la mañana",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/tu-recuerdo-en-la-manana.mp3",
+       "d": "3:17",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Sos mi felicidad",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/sos-mi-felicidad.mp3",
+       "d": "2:35",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "¿De dónde saliste?",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/de-donde-saliste.mp3",
+       "d": "3:28",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "El castigo",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/el-castigo.mp3",
+       "d": "2:14",
+       "s": "Amorosa",
+       "nolast": 1
+      },
+      {
+       "t": "Prisionero de tu alma",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/prisionero-de-tu-alma.mp3",
+       "d": "3:14",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Te amo una vez más",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/te-amo-una-vez-mas.mp3",
+       "d": "3:14",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Canción del amor inexistente",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/cancion-del-amor-inexistente.mp3",
+       "d": "2:34",
+       "s": "Elisa",
+       "nolast": 1
+      },
+      {
+       "t": "Vuelves en primavera",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/vuelves-en-primavera.mp3",
+       "d": "4:18",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "Tempestad amorosa",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/tempestad-amorosa.mp3",
+       "d": "2:38",
+       "s": "Elisa",
+       "nolast": 1
+      },
+      {
+       "t": "Lamento de un dragón olvidado",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/lamento-de-un-dragon-olvidado.mp3",
+       "d": "2:46",
+       "s": "Proyecto R",
+       "nolast": 1
+      },
+      {
+       "t": "La aurora",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/la-aurora.mp3",
+       "d": "2:41",
+       "s": "Proyecto R",
+       "nolast": 1
+      },
+      {
+       "t": "Soy tuya",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/soy-tuya.mp3",
+       "d": "2:34",
+       "s": "Enamorada",
+       "nolast": 1
+      },
+      {
+       "t": "Kötü sultan",
+       "src": "https://luisfader.github.io/radiofader/audio/music/tr/kotu-sultan.mp3",
+       "d": "3:13",
+       "s": "Yanan Gül",
+       "nolast": 1
+      },
+      {
+       "t": "Pasión para dos",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/pasion-para-dos.mp3",
+       "d": "3:06",
+       "nolast": 1
+      },
+      {
+       "t": "Danza con las estrellas",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/danza-con-las-estrellas.mp3",
+       "d": "3:32",
+       "nolast": 1
+      },
+      {
+       "t": "Danza con las estrellas (versión 2)",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/danza-con-las-estrellas-version-2.mp3",
+       "d": "3:36",
+       "nolast": 1
+      },
+      {
+       "t": "Besos sigilosos",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/besos-sigilosos.mp3",
+       "d": "3:21",
+       "nolast": 1
+      },
+      {
+       "t": "Corazón de invierno",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/corazon-de-invierno.mp3",
+       "d": "2:44",
+       "nolast": 1
+      },
+      {
+       "t": "Estás",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/estas.mp3",
+       "d": "2:54",
+       "nolast": 1
+      },
+      {
+       "t": "Niebla esperanzadora",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/niebla-esperanzadora.mp3",
+       "d": "2:36",
+       "nolast": 1
+      },
+      {
+       "t": "Juego peligroso",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/juego-peligroso.mp3",
+       "d": "2:21",
+       "nolast": 1
+      },
+      {
+       "t": "Nevada justiciera",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/nevada-justiciera.mp3",
+       "d": "2:52",
+       "nolast": 1
+      },
+      {
+       "t": "Perdóname",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/perdoname.mp3",
+       "d": "2:28",
+       "nolast": 1
+      },
+      {
+       "t": "Estrellas de julio",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/estrellas-de-julio.mp3",
+       "d": "3:25",
+       "nolast": 1
+      },
+      {
+       "t": "Mi locura te inventó",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/mi-locura-te-invento.mp3",
+       "d": "3:34",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Dos minutos",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/dos-minutos.mp3",
+       "d": "2:36",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "El tango de la confusión (diciembre 2026)",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/el-tango-de-la-confusion-diciembre-2026.mp3",
+       "d": "3:28",
+       "s": "Radio Tango",
+       "nolast": 1
+      },
+      {
+       "t": "Castillo color turquesa",
+       "src": "https://luisfader.github.io/radiofader/audio/music/es/castillo-color-turquesa.mp3",
+       "d": "3:02",
+       "s": "Marisa",
+       "nolast": 1
+      },
+      {
+       "t": "L'Ombre de toi",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/l-ombre-de-toi.mp3",
+       "d": "4:37",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "Lune dorée",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/lune-doree.mp3",
+       "d": "3:28",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "L'amour n'est pas une utopie",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/l-amour-n-est-pas-une-utopie.mp3",
+       "d": "3:52",
+       "s": "Camille",
+       "nolast": 1
+      },
+      {
+       "t": "Tu es mon étoile",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/tu-es-mon-etoile.mp3",
+       "d": "3:38",
+       "nolast": 1
+      },
+      {
+       "t": "Écoute la voix",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/ecoute-la-voix.mp3",
+       "d": "3:22",
+       "nolast": 1
+      },
+      {
+       "t": "Let me dream",
+       "src": "https://luisfader.github.io/radiofader/audio/music/en/let-me-dream.mp3",
+       "d": "2:58",
+       "s": "The Robert Project",
+       "nolast": 1
+      },
+      {
+       "t": "In the moonlight",
+       "src": "https://luisfader.github.io/radiofader/audio/music/en/in-the-moonlight.mp3",
+       "d": "3:50",
+       "s": "Jennifer",
+       "nolast": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "AAA*EAAAAMAAAAALAALLLLLLALML*FLMFFFAFAEFALEAALMEAAAALAALMFEAAMELLAAAFFAALAFLEAFAAAALAEFFLALMM*AAAAAAA",
+     "voice": "SiiSSSSSSSSSSiSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+    }
+   ]
+  },
+  {
+   "id": "radio-it",
+   "repo": "radio-fader-it",
+   "title": "Onda alla Fader",
+   "lang": "it",
+   "author": "Luis Fader",
+   "accent": "#5f9fb8",
+   "place": {
+    "es": "Onda alla Fader, desde Venecia · hora de Moscú",
+    "ru": "Onda alla Fader, из Венеции · московское время",
+    "en": "Onda alla Fader, from Venice · Moscow time",
+    "it": "In onda da Venezia · ora di Mosca"
+   },
+   "blurb": {
+    "es": "Lo que suena en Onda alla Fader y no es de ninguna novela: canciones e instrumentales en italiano, de Luis Fader y de sus bandas, tal como pasan por la radio.",
+    "ru": "То, что звучит на Onda alla Fader и не относится ни к одному роману: песни и инструменталы на итальянском Луиса Фадера и его групп — как в эфире.",
+    "en": "What plays on Onda alla Fader outside the novels: songs and instrumentals in Italian by Luis Fader and his bands, just as they go out on air.",
+    "it": "Quello che suona su Onda alla Fader fuori dai romanzi: canzoni e brani strumentali in italiano di Luis Fader e delle sue band, così come vanno in onda."
+   },
+   "kind": {
+    "es": "Música de la radio",
+    "ru": "Музыка радио",
+    "en": "Music from the radio",
+    "it": "Musica della radio"
+   },
+   "radio": "it",
+   "discs": [
+    {
+     "name": {
+      "es": "Onda alla Fader: in onda",
+      "ru": "Onda alla Fader: in onda",
+      "en": "Onda alla Fader: in onda",
+      "it": "Onda alla Fader: in onda"
+     },
+     "cover": "img/mundos/radio-fader-it.jpg",
+     "released": "2026-12-14",
+     "tracks": [
+      {
+       "t": "Il sorriso proibito",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/il-sorriso-proibito.mp3",
+       "d": "3:40",
+       "s": "La Città Triste",
+       "nolast": 1
+      },
+      {
+       "t": "Il mondo senza te",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/il-mondo-senza-te.mp3",
+       "d": "3:05",
+       "s": "Antitango",
+       "nolast": 1
+      },
+      {
+       "t": "Il castigo",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/il-castigo.mp3",
+       "d": "4:04",
+       "s": "Итальянское настроение",
+       "nolast": 1
+      },
+      {
+       "t": "Prigioniera del Deserto",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/prigioniera-del-deserto.mp3",
+       "d": "3:12",
+       "s": "La Donna in Rosa",
+       "nolast": 1
+      },
+      {
+       "t": "Il nome che non dirò mai",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/il-nome-che-non-diro-mai.mp3",
+       "d": "3:52",
+       "nolast": 1
+      },
+      {
+       "t": "Dare passione",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/dare-passione.mp3",
+       "d": "3:11",
+       "s": "Итальянское настроение",
+       "nolast": 1
+      },
+      {
+       "t": "Amore d'inverno",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/amore-d-inverno.mp3",
+       "d": "3:07",
+       "nolast": 1
+      },
+      {
+       "t": "Il violoncello nella fortezza",
+       "src": "https://luisfader.github.io/animaitaliana/assets/audio/violoncello-fortezza.mp3",
+       "d": "2:50",
+       "nolast": 1
+      },
+      {
+       "t": "Onde d'amore",
+       "src": "https://luisfader.github.io/animaitaliana/assets/audio/onde-amore.mp3",
+       "d": "3:08",
+       "nolast": 1
+      },
+      {
+       "t": "Donna misteriosa",
+       "src": "https://luisfader.github.io/animaitaliana/assets/audio/donna-misteriosa.mp3",
+       "d": "2:40",
+       "nolast": 1
+      },
+      {
+       "t": "Primavera",
+       "src": "https://luisfader.github.io/animaitaliana/assets/audio/primavera.mp3",
+       "d": "3:27",
+       "nolast": 1
+      },
+      {
+       "t": "Sei la mia ispirazione",
+       "src": "https://luisfader.github.io/animaitaliana/assets/audio/sei-mia-ispirazione.mp3",
+       "d": "3:59",
+       "nolast": 1
+      },
+      {
+       "t": "Tu sei il mio segreto",
+       "src": "https://luisfader.github.io/animaitaliana/assets/audio/tu-sei-mio-segreto.mp3",
+       "d": "2:25",
+       "nolast": 1
+      },
+      {
+       "t": "Sotto la pioggia",
+       "src": "https://luisfader.github.io/animaitaliana/assets/audio/sotto-la-pioggia.mp3",
+       "d": "2:27",
+       "nolast": 1
+      },
+      {
+       "t": "Amore mio",
+       "src": "https://luisfader.github.io/animaitaliana/assets/audio/amoremio.mp3",
+       "d": "2:53",
+       "nolast": 1
+      },
+      {
+       "t": "Comincia il bene",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/comincia-il-bene.mp3",
+       "d": "3:11",
+       "s": "Anna e Lisa",
+       "nolast": 1
+      },
+      {
+       "t": "Sì, sono una strega",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/si-sono-una-strega.mp3",
+       "d": "3:16",
+       "s": "Il Treno Fantasma",
+       "nolast": 1
+      },
+      {
+       "t": "Il fuoco dell'anima",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/il-fuoco-dell-anima.mp3",
+       "d": "3:29",
+       "s": "Presentimento",
+       "nolast": 1
+      },
+      {
+       "t": "Nella nebbia",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/nella-nebbia.mp3",
+       "d": "3:27",
+       "s": "La Rosa Rossa",
+       "nolast": 1
+      },
+      {
+       "t": "Il mistero del nostro amore",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/il-mistero-del-nostro-amore.mp3",
+       "d": "4:00",
+       "s": "Marco",
+       "nolast": 1
+      },
+      {
+       "t": "Un dramma non scritto",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/un-dramma-non-scritto.mp3",
+       "d": "4:07",
+       "s": "La Nevicata Rosa",
+       "nolast": 1
+      },
+      {
+       "t": "Il re del mare",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/il-re-del-mare.mp3",
+       "d": "3:05",
+       "s": "Итальянское настроение",
+       "nolast": 1
+      },
+      {
+       "t": "Innamoramento",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/innamoramento.mp3",
+       "d": "4:48",
+       "s": "Marco",
+       "nolast": 1
+      },
+      {
+       "t": "Contro il muro",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/contro-il-muro.mp3",
+       "d": "3:35",
+       "s": "Итальянское настроение",
+       "nolast": 1
+      },
+      {
+       "t": "Treno dell'illusione",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/treno-dell-illusione.mp3",
+       "d": "2:52",
+       "s": "Итальянское настроение",
+       "nolast": 1
+      },
+      {
+       "t": "Addio con le lacrime negli occhi",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/addio-con-le-lacrime-negli-occhi.mp3",
+       "d": "3:30",
+       "s": "Итальянское настроение",
+       "nolast": 1
+      },
+      {
+       "t": "Aspettavo te",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/aspettavo-te.mp3",
+       "d": "2:51",
+       "s": "Итальянское настроение",
+       "nolast": 1
+      },
+      {
+       "t": "Città segreta",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/citta-segreta.mp3",
+       "d": "3:11",
+       "s": "Итальянское настроение",
+       "nolast": 1
+      },
+      {
+       "t": "L'unica",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/l-unica.mp3",
+       "d": "3:04",
+       "s": "La Donna in Rosa",
+       "nolast": 1
+      },
+      {
+       "t": "Non credere a Hollywood",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/non-credere-a-hollywood.mp3",
+       "d": "4:00",
+       "s": "La Donna in Rosa",
+       "nolast": 1
+      },
+      {
+       "t": "Quasi amore",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/quasi-amore.mp3",
+       "d": "3:11",
+       "s": "Итальянское настроение",
+       "nolast": 1
+      },
+      {
+       "t": "Il tuo nome magico II",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/il-tuo-nome-magico-ii.mp3",
+       "d": "4:16",
+       "s": "Marco",
+       "nolast": 1
+      },
+      {
+       "t": "Il gioco inumano",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/il-gioco-inumano.mp3",
+       "d": "2:35",
+       "s": "Donna Crudele",
+       "nolast": 1
+      },
+      {
+       "t": "Perché ti amo",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/perche-ti-amo.mp3",
+       "d": "3:44",
+       "s": "Il Lupo",
+       "nolast": 1
+      },
+      {
+       "t": "Sotto le stelle",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/sotto-le-stelle.mp3",
+       "d": "2:54",
+       "s": "Luciano Pauroso",
+       "nolast": 1
+      },
+      {
+       "t": "Il volo del mio bacio",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/il-volo-del-mio-bacio.mp3",
+       "d": "2:33",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "L'estate nel tuo cuore",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/l-estate-nel-tuo-cuore.mp3",
+       "d": "3:00",
+       "s": "Marco",
+       "nolast": 1
+      },
+      {
+       "t": "Pizza al salmone",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/pizza-al-salmone.mp3",
+       "d": "2:53",
+       "s": "Annapizza",
+       "nolast": 1
+      },
+      {
+       "t": "Non piangere!",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/non-piangere.mp3",
+       "d": "2:30",
+       "s": "Marco",
+       "nolast": 1
+      },
+      {
+       "t": "La donna delle piante",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/la-donna-delle-piante.mp3",
+       "d": "3:45",
+       "s": "Marco",
+       "nolast": 1
+      },
+      {
+       "t": "Mille baci",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/mille-baci.mp3",
+       "d": "3:43",
+       "s": "Donna da Paradiso",
+       "nolast": 1
+      },
+      {
+       "t": "Pioggia di felicità",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/pioggia-di-felicita.mp3",
+       "d": "3:20",
+       "s": "Presentimento",
+       "nolast": 1
+      },
+      {
+       "t": "Canzone di Francesca",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/canzone-di-francesca.mp3",
+       "d": "2:49",
+       "s": "Francesca",
+       "nolast": 1
+      },
+      {
+       "t": "Cuore di ladro",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/cuore-di-ladro.mp3",
+       "d": "4:00",
+       "s": "Laura",
+       "nolast": 1
+      },
+      {
+       "t": "La gioia vincerà",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/la-gioia-vincera.mp3",
+       "d": "2:40",
+       "s": "La Città Triste",
+       "nolast": 1
+      },
+      {
+       "t": "Penso a te",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/penso-a-te.mp3",
+       "d": "3:22",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "Una città per te",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/una-citta-per-te.mp3",
+       "d": "3:15",
+       "s": "Mio Fratello",
+       "nolast": 1
+      },
+      {
+       "t": "Dove sei, amore mio?",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/dove-sei-amore-mio.mp3",
+       "d": "2:43",
+       "s": "La donna in rosa",
+       "nolast": 1
+      },
+      {
+       "t": "Non capisco niente",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/non-capisco-niente.mp3",
+       "d": "3:17",
+       "s": "Progetto R",
+       "nolast": 1
+      },
+      {
+       "t": "Sogni di stella",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/sogni-di-stella.mp3",
+       "d": "2:49",
+       "s": "Marina",
+       "nolast": 1
+      },
+      {
+       "t": "L'Ombre de toi",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/l-ombre-de-toi.mp3",
+       "d": "4:37",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "Lune dorée",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/lune-doree.mp3",
+       "d": "3:28",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "Kötü sultan",
+       "src": "https://luisfader.github.io/radiofader/audio/music/tr/kotu-sultan.mp3",
+       "d": "3:13",
+       "s": "Yanan Gül",
+       "nolast": 1
+      },
+      {
+       "t": "L'amour n'est pas une utopie",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/l-amour-n-est-pas-une-utopie.mp3",
+       "d": "3:52",
+       "s": "Camille",
+       "nolast": 1
+      },
+      {
+       "t": "Tu es mon étoile",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/tu-es-mon-etoile.mp3",
+       "d": "3:38",
+       "nolast": 1
+      },
+      {
+       "t": "Écoute la voix",
+       "src": "https://luisfader.github.io/radiofader/audio/music/fr/ecoute-la-voix.mp3",
+       "d": "3:22",
+       "nolast": 1
+      },
+      {
+       "t": "Let me dream",
+       "src": "https://luisfader.github.io/radiofader/audio/music/en/let-me-dream.mp3",
+       "d": "2:58",
+       "s": "The Robert Project",
+       "nolast": 1
+      },
+      {
+       "t": "In the moonlight",
+       "src": "https://luisfader.github.io/radiofader/audio/music/en/in-the-moonlight.mp3",
+       "d": "3:50",
+       "s": "Jennifer",
+       "nolast": 1
+      },
+      {
+       "t": "I tuoi occhi",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/i-tuoi-occhi.mp3",
+       "d": "3:12",
+       "nolast": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "MLL****LAMEAALAEFFMALMAFMLAMAFAAFAEAEELEAEEFEAAA**AAFAAAAAE",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+    }
+   ]
   }
  ],
  "sagas": [
