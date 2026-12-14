@@ -1769,11 +1769,16 @@ window.PORTAL={
        "d": "2:33",
        "s": "L'alba della libertà",
        "o": "versione di Alessio"
+      },
+      {
+       "t": "I tuoi occhi",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/i-tuoi-occhi.mp3",
+       "d": "3:12"
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEF",
-     "voice": "SSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFE",
+     "voice": "SSSSSSSSSSSSSSSS"
     }
    ]
   },
@@ -4344,17 +4349,11 @@ window.PORTAL={
        "d": "3:50",
        "s": "Jennifer",
        "nolast": 1
-      },
-      {
-       "t": "I tuoi occhi",
-       "src": "https://luisfader.github.io/radiofader/audio/music/it/i-tuoi-occhi.mp3",
-       "d": "3:12",
-       "nolast": 1
       }
      ],
      "pending": 0,
-     "mood": "MLL****LAMEAALAEFFMALMAFMLAMAFAAFAEAEELEAEEFEAAA**AAFAAAAAE",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MLL****LAMEAALAEFFMALMAFMLAMAFAAFAEAEELEAEEFEAAA**AAFAAAAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   }
