@@ -42,6 +42,10 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 | Женщина из лепестков | ruso | en este mismo portal (`audio/zhenshchina-iz-lepestkov/`) |
 | Машина снов | ruso | en este mismo portal (`audio/mashina-snov/`) |
 
+## Álbumes de las radios
+
+Además de las novelas, el portal tiene un álbum por cada radio de [Radio Fader](https://luisfader.github.io/radiofader/) con la música que suena ahí y no es de ninguna banda sonora: **«Radio Fader: в эфире»** (la rusa, `#radio-ru`), **«Radio Fader: al aire»** (la española, `#radio-es`) y **«Onda alla Fader: in onda»** (la italiana, `#radio-it`). Cada canción va al álbum de su idioma original (castellano → española, italiano → italiana, ruso → rusa); las que están en francés, inglés o turco van en el álbum de cada radio donde suenan. Las pistas se reproducen desde `radiofader/audio/music/`, llevan `"nolast": 1` para no llenar «Últimos», y el mundo lleva `"radio"` para que el catálogo de la radio (`radiofader/tools/build-catalog.mjs`) no las cuente dos veces. Portadas: `img/mundos/radio-fader-<ru|es|it>.jpg`, tomadas del estudio de cada radio.
+
 ## Donaciones
 
 La única salida del portal es la de donaciones: «Donar» en el menú de arriba lleva a la sección `#donar`, al final de la página, con un botón a https://boosty.to/fader26/donate y el código QR (`img/app/donate-qr.png`). Los textos están en `app.js` (`navDonate`, `donateH`, `donateP`, `donateBtn`, `donateQr`) en los cuatro idiomas.

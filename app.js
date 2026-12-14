@@ -589,7 +589,7 @@
         '<div class="av-head">'+
           '<img class="world-cover av-cover" src="'+esc(d.cover)+'" alt="'+esc(T.cover(name))+'" width="560" height="840">'+
           '<div class="av-text">'+
-            '<p class="av-kicker">'+esc(T.albumOf(w.title))+'</p>'+
+            '<p class="av-kicker">'+esc(w.radio ? tx(w.kind)+" · "+w.title : T.albumOf(w.title))+'</p>'+
             '<h2 id="av-title" lang="'+esc(w.lang)+'">'+esc(name)+'</h2>'+
             (tr && name === w.title ? '<p class="av-tr">'+esc(tr)+'</p>' : '')+
             '<p class="av-meta"><b>'+esc(tx(w.place))+'</b>. '+esc(w.author)+', '+esc(inLang(w.lang))+'. '+esc(discInfo(d))+(d.note ? '. '+esc(tx(d.note)) : '')+'.</p>'+
