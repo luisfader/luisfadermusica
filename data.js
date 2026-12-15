@@ -1249,11 +1249,17 @@ window.PORTAL={
        "t": "Страсти (Versión de combate)",
        "src": "audio/predchuvstvie/strasti-version-de-combate.mp3",
        "d": "2:18"
+      },
+      {
+       "t": "Объятия душ",
+       "src": "audio/predchuvstvie/obyatiya-dush.mp3",
+       "up": "2026-12-15T07:20:00Z",
+       "d": "4:51"
       }
      ],
      "pending": 0,
-     "mood": "AMMEAMFAAAFFEAF",
-     "voice": "SiiiiiiSiiiiiii"
+     "mood": "AMMEAMFAAAFFEAFA",
+     "voice": "SiiiiiiSiiiiiiii"
     }
    ],
    "tr": {
