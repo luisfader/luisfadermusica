@@ -33,10 +33,10 @@ window.PORTAL={
     "it": "Luis porta finalmente Natalia da Mosca a Mendoza, e quella stessa notte lei viene incoronata regina della Vendimia, la festa della vendemmia. Una valigetta di idromele scivola lungo i canali d'irrigazione, una volpe la apre e l'uva comincia a brillare."
    },
    "kind": {
-    "es": "Música instrumental, en el orden en que suena en la novela, y dos tonadas cuyanas",
-    "ru": "Инструментальная музыка в том порядке, в каком она звучит в романе, и две тонады из Куйо",
-    "en": "Instrumental music, in the order it plays in the novel, plus two Cuyo tonadas",
-    "it": "Musica strumentale, nell'ordine in cui risuona nel romanzo, e due tonadas di Cuyo"
+    "es": "Música instrumental, en el orden en que suena en la novela, y cinco canciones cuyanas",
+    "ru": "Инструментальная музыка в том порядке, в каком она звучит в романе, и пять песен из Куйо",
+    "en": "Instrumental music, in the order it plays in the novel, plus five songs from Cuyo",
+    "it": "Musica strumentale, nell'ordine in cui risuona nel romanzo, e cinque canzoni di Cuyo"
    },
    "discs": [
     {
@@ -175,11 +175,35 @@ window.PORTAL={
        "s": "Tonada cuyana: la novela entera, en una canción",
        "ly": 1,
        "up": "2026-12-17T04:40:00Z"
+      },
+      {
+       "t": "Zorito, zorito",
+       "src": "audio/misterio/21-zorito-zorito.mp3",
+       "d": "2:47",
+       "s": "El zorro que abrió el maletín y encendió las uvas",
+       "ly": 1,
+       "up": "2026-12-17T05:35:00Z"
+      },
+      {
+       "t": "Las dos reinas",
+       "src": "audio/misterio/22-las-dos-reinas.mp3",
+       "d": "2:20",
+       "s": "La rusa y la rosa con espinas, en la Vendimia",
+       "ly": 1,
+       "up": "2026-12-17T05:35:00Z"
+      },
+      {
+       "t": "Corazón de hojalata",
+       "src": "audio/misterio/23-corazon-de-hojalata.mp3",
+       "d": "3:28",
+       "s": "La huida en el auto viejo, y Karl al final del camino",
+       "ly": 1,
+       "up": "2026-12-17T05:35:00Z"
       }
      ],
      "pending": 0,
-     "mood": "LLAEELEMEEAFAAAMAEEM",
-     "voice": "iiiiiiiiiiiiiiiiiiSS"
+     "mood": "LLAEELEMEEAFAAAMAEEMEAF",
+     "voice": "iiiiiiiiiiiiiiiiiiSSSSS"
     }
    ],
    "tr": {
