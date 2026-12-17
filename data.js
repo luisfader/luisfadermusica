@@ -33,10 +33,10 @@ window.PORTAL={
     "it": "Luis porta finalmente Natalia da Mosca a Mendoza, e quella stessa notte lei viene incoronata regina della Vendimia, la festa della vendemmia. Una valigetta di idromele scivola lungo i canali d'irrigazione, una volpe la apre e l'uva comincia a brillare."
    },
    "kind": {
-    "es": "Música instrumental, en el orden en que suena en la novela",
-    "ru": "Инструментальная музыка в том порядке, в каком она звучит в романе",
-    "en": "Instrumental music, in the order it plays in the novel",
-    "it": "Musica strumentale, nell'ordine in cui risuona nel romanzo"
+    "es": "Música instrumental, en el orden en que suena en la novela, y dos tonadas cuyanas",
+    "ru": "Инструментальная музыка в том порядке, в каком она звучит в романе, и две тонады из Куйо",
+    "en": "Instrumental music, in the order it plays in the novel, plus two Cuyo tonadas",
+    "it": "Musica strumentale, nell'ordine in cui risuona nel romanzo, e due tonadas di Cuyo"
    },
    "discs": [
     {
@@ -159,11 +159,27 @@ window.PORTAL={
        "d": "3:22",
        "o": "На следующий день",
        "s": "Malbec y empanadas en la finca"
+      },
+      {
+       "t": "Ay, Mendoza",
+       "src": "audio/misterio/19-ay-mendoza.mp3",
+       "d": "4:06",
+       "s": "Tonada cuyana: la tierra de los Fader, cantada",
+       "ly": 1,
+       "up": "2026-12-17T04:40:00Z"
+      },
+      {
+       "t": "La sangre tiene un río",
+       "src": "audio/misterio/20-la-sangre-tiene-un-rio.mp3",
+       "d": "4:30",
+       "s": "Tonada cuyana: la novela entera, en una canción",
+       "ly": 1,
+       "up": "2026-12-17T04:40:00Z"
       }
      ],
      "pending": 0,
-     "mood": "LLAEELEMEEAFAAAMAE",
-     "voice": "iiiiiiiiiiiiiiiiii"
+     "mood": "LLAEELEMEEAFAAAMAEEM",
+     "voice": "iiiiiiiiiiiiiiiiiiSS"
     }
    ],
    "tr": {
