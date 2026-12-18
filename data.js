@@ -2265,11 +2265,17 @@ window.PORTAL={
        "t": "Я по тебе скучаю",
        "src": "audio/rezonans/ya-po-tebe-skuchayu.mp3",
        "d": "3:52"
+      },
+      {
+       "t": "Эхо двух сердец",
+       "src": "audio/rezonans/ekho-dvukh-serdec.mp3",
+       "d": "2:52",
+       "up": "2026-12-18T18:30:00Z"
       }
      ],
      "pending": 0,
-     "mood": "AL",
-     "voice": "iS"
+     "mood": "ALA",
+     "voice": "iSS"
     }
    ]
   },
