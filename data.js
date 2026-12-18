@@ -1150,11 +1150,17 @@ window.PORTAL={
        "src": "audio/volny-pautina-razocharovaniya/06-v-tebe-celaya-vselennaya.mp3",
        "d": "3:28",
        "up": "2026-12-18T13:30:00Z"
+      },
+      {
+       "t": "Ты — моя волна",
+       "src": "audio/volny-pautina-razocharovaniya/07-ty-moya-volna.mp3",
+       "d": "2:42",
+       "up": "2026-12-18T14:30:00Z"
       }
      ],
      "pending": 0,
-     "mood": "MMEFAA",
-     "voice": "SiSSSS",
+     "mood": "MMEFAAF",
+     "voice": "SiSSSSS",
      "released": "2026-12-05"
     }
    ],
