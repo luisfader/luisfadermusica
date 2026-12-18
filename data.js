@@ -1145,11 +1145,17 @@ window.PORTAL={
        "d": "3:00",
        "ly": 1,
        "up": "2026-12-11T04:55:00Z"
+      },
+      {
+       "t": "В тебе целая вселенная",
+       "src": "audio/volny-pautina-razocharovaniya/06-v-tebe-celaya-vselennaya.mp3",
+       "d": "3:28",
+       "up": "2026-12-18T13:30:00Z"
       }
      ],
      "pending": 0,
-     "mood": "MMEFA",
-     "voice": "SiSSS",
+     "mood": "MMEFAA",
+     "voice": "SiSSSS",
      "released": "2026-12-05"
     }
    ],
