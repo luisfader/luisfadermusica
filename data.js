@@ -1032,7 +1032,6 @@ window.PORTAL={
       "en": "В четыре руки",
       "it": "В четыре руки"
      },
-     "released": "2026-11-28",
      "cover": "img/mundos/volny-v-chetyre-ruki.jpg",
      "tracks": [
       {
@@ -3063,7 +3062,6 @@ window.PORTAL={
       "it": "Radio Fader: в эфире"
      },
      "cover": "img/mundos/radio-fader-ru.jpg",
-     "released": "2026-12-14",
      "tracks": [
       {
        "t": "L'Ombre de toi",
@@ -3293,7 +3291,6 @@ window.PORTAL={
       "it": "Radio Fader: al aire"
      },
      "cover": "img/mundos/radio-fader-es.jpg",
-     "released": "2026-12-14",
      "tracks": [
       {
        "t": "Te espero",
@@ -4006,7 +4003,6 @@ window.PORTAL={
       "it": "Onda alla Fader: in onda"
      },
      "cover": "img/mundos/radio-fader-it.jpg",
-     "released": "2026-12-14",
      "tracks": [
       {
        "t": "Il sorriso proibito",
