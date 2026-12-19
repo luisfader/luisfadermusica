@@ -1156,11 +1156,18 @@ window.PORTAL={
        "src": "audio/volny-pautina-razocharovaniya/07-ty-moya-volna.mp3",
        "d": "2:42",
        "up": "2026-12-18T14:30:00Z"
+      },
+      {
+       "t": "Волны над Синеей",
+       "src": "audio/volny-pautina-razocharovaniya/08-volny-nad-sineej.mp3",
+       "d": "3:26",
+       "ly": 1,
+       "up": "2026-12-19T19:20:00Z"
       }
      ],
      "pending": 0,
-     "mood": "MMEFAAF",
-     "voice": "SiSSSSS",
+     "mood": "MMEFAAFM",
+     "voice": "SiSSSSSS",
      "released": "2026-12-05"
     }
    ],
