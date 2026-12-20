@@ -408,11 +408,16 @@ window.PORTAL={
        "d": "4:02",
        "s": "Una semilla en la ceniza",
        "ly": 1
+      },
+      {
+       "t": "Pasiones turquesas",
+       "src": "audio/corazonada/12-pasiones-turquesas.mp3",
+       "d": "3:36"
       }
      ],
      "pending": 0,
-     "mood": "AFFEEFFFALE",
-     "voice": "SSSSSSSSSSS"
+     "mood": "AFFEEFFFALEA",
+     "voice": "SSSSSSSSSSSi"
     },
     {
      "name": {
