@@ -1313,11 +1313,25 @@ window.PORTAL={
        "src": "audio/predchuvstvie/obyatiya-dush.mp3",
        "up": "2026-12-15T07:20:00Z",
        "d": "4:51"
+      },
+      {
+       "t": "Tu regreso",
+       "src": "audio/predchuvstvie/tu-regreso.mp3",
+       "up": "2026-12-20T12:00:00Z",
+       "d": "3:20",
+       "s": "Предчувствие 2.3"
+      },
+      {
+       "t": "Ausente y presente",
+       "src": "audio/predchuvstvie/ausente-y-presente.mp3",
+       "up": "2026-12-20T12:00:00Z",
+       "d": "3:55",
+       "s": "Предчувствие 2.3"
       }
      ],
      "pending": 0,
-     "mood": "AMMEAMFAAAFFEAFA",
-     "voice": "SiiiiiiSiiiiiiii"
+     "mood": "AMMEAMFAAAFFEAFALL",
+     "voice": "SiiiiiiSiiiiiiiiii"
     }
    ],
    "tr": {
