@@ -2842,6 +2842,16 @@ window.PORTAL={
        "d": "3:08"
       },
       {
+       "t": "Играм и ја",
+       "src": "audio/dikij-chas-duhi-gor/14-igram-i-ja.mp3",
+       "up": "2026-12-22T22:13:16Z",
+       "d": "5:03",
+       "ly": 1,
+       "lyt": [
+        "es"
+       ]
+      },
+      {
        "t": "Кралица",
        "src": "audio/dikij-chas-duhi-gor/07-kralica.mp3",
        "up": "2026-12-12T18:45:00Z",
@@ -2883,11 +2893,21 @@ window.PORTAL={
        "src": "audio/dikij-chas-duhi-gor/13-furia-en-los-andes.mp3",
        "up": "2026-12-12T18:45:00Z",
        "d": "2:45"
+      },
+      {
+       "t": "Играм и ја (II)",
+       "src": "audio/dikij-chas-duhi-gor/15-igram-i-ja-ii.mp3",
+       "up": "2026-12-22T22:13:16Z",
+       "d": "4:47",
+       "ly": 1,
+       "lyt": [
+        "es"
+       ]
       }
      ],
      "pending": 0,
-     "mood": "-------------",
-     "voice": "SSSSSSSSSSSSS"
+     "mood": "---------------",
+     "voice": "SSSSSSSSSSSSSSS"
     }
    ]
   },
