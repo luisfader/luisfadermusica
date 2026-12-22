@@ -3066,6 +3066,86 @@ window.PORTAL={
    ]
   },
   {
+   "id": "scrittore",
+   "repo": "lo-scrittore",
+   "title": "Lo scrittore",
+   "lang": "it",
+   "author": "Roberto Fader",
+   "accent": "#4fa3a0",
+   "place": {
+    "es": "Sinea, una ciudad junto al mar",
+    "ru": "Синея, город у моря",
+    "en": "Sinea, a town by the sea",
+    "it": "Sinea, una città sul mare"
+   },
+   "blurb": {
+    "es": "En Sinea todos ven criaturas imposibles: brujas en los hornos, dragones en los patios de las escuelas, bestias en los lagos. La periodista Carla Sabatini entrevista a los testigos, y cada uno le entrega un papelito con una sola palabra. Las palabras forman de a poco una frase, y la frase lleva a Ernesto Vadi, un escritor que ya no logra escribir historias lindas y que usó una magia antigua para darles vida a las palabras.",
+    "ru": "В Синее все видят невозможных существ: ведьм в печах, драконов во дворах школ, чудовищ в озёрах. Журналистка Карла Сабатини расспрашивает свидетелей, и каждый отдаёт ей записку с одним-единственным словом. Слова понемногу складываются во фразу, а фраза ведёт к Эрнесто Вади — писателю, который больше не может писать красивые истории и оживил слова с помощью древней магии.",
+    "en": "In Sinea everyone is seeing impossible creatures: witches in the ovens, dragons in the schoolyards, beasts in the lakes. Journalist Carla Sabatini interviews the witnesses, and each one hands her a note with a single word on it. Little by little the words form a sentence, and the sentence leads to Ernesto Vadi, a writer who can no longer write beautiful stories and has used an ancient magic to bring words to life.",
+    "it": "A Sinea tutti vedono creature impossibili: streghe nei forni, draghi nei cortili delle scuole, bestie nei laghi. La giornalista Carla Sabatini intervista i testimoni, e ognuno le consegna un biglietto con una sola parola. Le parole formano piano piano una frase, e la frase porta a Ernesto Vadi, uno scrittore che non riesce più a scrivere storie belle e ha usato una magia antica per dare vita alle parole."
+   },
+   "kind": {
+    "es": "Música de la novela",
+    "ru": "Музыка к роману",
+    "en": "Music from the novel",
+    "it": "Musica del romanzo"
+   },
+   "discs": [
+    {
+     "name": {
+      "es": "Lo scrittore",
+      "ru": "Lo scrittore",
+      "en": "Lo scrittore",
+      "it": "Lo scrittore"
+     },
+     "cover": "img/mundos/lo-scrittore.jpg",
+     "released": "2026-12-22",
+     "tracks": [
+      {
+       "t": "Sinea di notte",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/sinea-di-notte.mp3",
+       "up": "2026-12-22T10:18:00Z",
+       "d": "2:22",
+       "s": "Un biglietto, una parola, una porta azzurra",
+       "ly": 1
+      },
+      {
+       "t": "I lupi saltarini",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/i-lupi-saltarini.mp3",
+       "up": "2026-12-22T10:19:00Z",
+       "d": "2:30",
+       "s": "La strada nel bosco, di notte",
+       "ly": 1
+      },
+      {
+       "t": "Diecimila libri",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/diecimila-libri.mp3",
+       "up": "2026-12-22T10:20:00Z",
+       "d": "3:08",
+       "s": "Morwenna nella sua torre",
+       "ly": 1
+      },
+      {
+       "t": "La porta aperta",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/la-porta-aperta.mp3",
+       "up": "2026-12-22T10:21:00Z",
+       "d": "2:52",
+       "s": "Carla ed Ernesto",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "MMLA",
+     "voice": "SSSS"
+    }
+   ],
+   "tr": {
+    "es": "El escritor",
+    "ru": "Писатель",
+    "en": "The Writer"
+   }
+  },
+  {
    "id": "radio-ru",
    "repo": "radio-fader-ru",
    "title": "Radio Fader",
