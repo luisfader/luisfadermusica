@@ -2596,11 +2596,18 @@ window.PORTAL={
        "up": "2026-12-07T03:33:59Z",
        "d": "4:20",
        "ly": 1
+      },
+      {
+       "t": "Tu sai amare",
+       "src": "audio/venecianskaya-maska/18-tu-sai-amare.mp3",
+       "up": "2026-12-22T22:20:00Z",
+       "d": "2:58",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MAMFEMAA",
-     "voice": "SSSSSSSS"
+     "mood": "MAMFEMAAA",
+     "voice": "SSSSSSSSS"
     }
    ]
   },
