@@ -758,11 +758,18 @@ window.PORTAL={
        "t": "Abrazos de cristal",
        "src": "audio/volny-lyubvi/abrazos-de-cristal.mp3",
        "d": "2:50"
+      },
+      {
+       "t": "Шарф вместо шпаги",
+       "src": "audio/volny-lyubvi/sharf-vmesto-shpagi.mp3",
+       "d": "2:58",
+       "ly": 1,
+       "up": "2026-12-23T20:30:00Z"
       }
      ],
      "pending": 0,
-     "mood": "ALAMMLA",
-     "voice": "iiiSiii"
+     "mood": "ALAMMLAA",
+     "voice": "iiiSiiiS"
     },
     {
      "name": {
@@ -956,11 +963,18 @@ window.PORTAL={
        "src": "https://luisfader.github.io/volny/audio/17-stolko-lyubvi.mp3",
        "d": "3:58",
        "ly": 1
+      },
+      {
+       "t": "Немного — это много",
+       "src": "audio/volny-gorod-bez-ulybok/12-nemnogo-eto-mnogo.mp3",
+       "d": "2:41",
+       "ly": 1,
+       "up": "2026-12-23T20:31:00Z"
       }
      ],
      "pending": 0,
-     "mood": "LEELMELAEEAA",
-     "voice": "SSSSSSSiSSSS"
+     "mood": "LEELMELAEEAAE",
+     "voice": "SSSSSSSiSSSSS"
     },
     {
      "name": {
@@ -1024,11 +1038,25 @@ window.PORTAL={
        "src": "audio/volny-narisovannyj-mir/09-buri-serdca.mp3",
        "up": "2026-12-04T05:27:28Z",
        "d": "2:49"
+      },
+      {
+       "t": "Чашка с незабудками",
+       "src": "audio/volny-narisovannyj-mir/10-chashka-s-nezabudkami.mp3",
+       "d": "2:57",
+       "ly": 1,
+       "up": "2026-12-23T20:32:00Z"
+      },
+      {
+       "t": "Имя для звезды",
+       "src": "audio/volny-narisovannyj-mir/11-imya-dlya-zvezdy.mp3",
+       "d": "2:42",
+       "ly": 1,
+       "up": "2026-12-23T20:33:00Z"
       }
      ],
      "pending": 0,
-     "mood": "ELAMLELFF",
-     "voice": "SSSiSSSSi"
+     "mood": "ELAMLELFFLL",
+     "voice": "SSSiSSSSiSS"
     },
     {
      "name": {
@@ -1102,11 +1130,18 @@ window.PORTAL={
        "src": "audio/volny-v-chetyre-ruki/11-odna-stroka.mp3",
        "d": "4:22",
        "ly": 1
+      },
+      {
+       "t": "Перламутровая пуговица",
+       "src": "audio/volny-v-chetyre-ruki/12-perlamutrovaya-pugovitsa.mp3",
+       "d": "2:50",
+       "ly": 1,
+       "up": "2026-12-23T20:34:00Z"
       }
      ],
      "pending": 0,
-     "mood": "AAMEMALLAMA",
-     "voice": "SSSSSiSiSSS"
+     "mood": "AAMEMALLAMAA",
+     "voice": "SSSSSiSiSSSS"
     },
     {
      "name": {
@@ -1168,11 +1203,32 @@ window.PORTAL={
        "d": "3:26",
        "ly": 1,
        "up": "2026-12-19T19:20:00Z"
+      },
+      {
+       "t": "Четвёртая нить",
+       "src": "audio/volny-pautina-razocharovaniya/09-chetvyortaya-nit.mp3",
+       "d": "2:26",
+       "ly": 1,
+       "up": "2026-12-23T20:35:00Z"
+      },
+      {
+       "t": "Тишина на двоих",
+       "src": "audio/volny-pautina-razocharovaniya/10-tishina-na-dvoih.mp3",
+       "d": "3:17",
+       "ly": 1,
+       "up": "2026-12-23T20:36:00Z"
+      },
+      {
+       "t": "Третий этаж",
+       "src": "audio/volny-pautina-razocharovaniya/11-tretij-etazh.mp3",
+       "d": "3:05",
+       "ly": 1,
+       "up": "2026-12-23T20:37:00Z"
       }
      ],
      "pending": 0,
-     "mood": "MMEFAAFM",
-     "voice": "SiSSSSSS",
+     "mood": "MMEFAAFMFAE",
+     "voice": "SiSSSSSSSSS",
      "released": "2026-12-05"
     }
    ],
