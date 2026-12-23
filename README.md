@@ -23,7 +23,7 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 | Волны любви: В четыре руки | ruso | en este mismo portal (`audio/volny-v-chetyre-ruki/`) |
 | Волны любви: Паутина разочарования | ruso | en este mismo portal (`audio/volny-pautina-razocharovaniya/`) |
 | Волны любви: Лабиринт забвения | ruso | en este mismo portal (`audio/volny-labirint-zabveniya/`) |
-| Волны любви: canciones sin disco todavía | ruso | `audio/volny-novye-pesni/` (suenan en la radio «Волны любви», no están en `data.js`) |
+| Волны любви: Встреча с самой собой (novela por salir; título y portada provisorios) | ruso | en este mismo portal (`audio/volny-novye-pesni/`, y dos pistas en `audio/volny-pautina-razocharovaniya/`) |
 | Предчувствие (todas las temporadas) | ruso | [predchuvstvie](https://luisfader.github.io/predchuvstvie/); «Ты — моя крепость», las dos versiones de «Страсти» y la instrumental «Объятия душ» viven en este portal (`audio/predchuvstvie/`) |
 | Onde d'amore | italiano | [ondedamore](https://luisfader.github.io/ondedamore/) |
 | Ondas de amor | castellano | en este mismo portal (`audio/ondasdeamor/`) |
