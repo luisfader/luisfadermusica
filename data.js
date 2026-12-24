@@ -2033,11 +2033,18 @@ window.PORTAL={
        "up": "2026-12-24T20:35:00Z",
        "d": "3:03",
        "ly": 1
+      },
+      {
+       "t": "Maschera nera",
+       "src": "audio/mascheradivenezia/21-maschera-nera.mp3",
+       "up": "2026-12-24T20:50:00Z",
+       "d": "3:24",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAA",
-     "voice": "SSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAM",
+     "voice": "SSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
