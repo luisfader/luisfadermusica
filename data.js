@@ -1323,11 +1323,18 @@ window.PORTAL={
        "d": "2:59",
        "ly": 1,
        "up": "2026-12-24T22:58:41Z"
+      },
+      {
+       "t": "Буквы на стекле",
+       "src": "audio/volny-novye-pesni/bukvy-na-stekle.mp3",
+       "d": "3:16",
+       "ly": 1,
+       "up": "2026-12-24T23:23:22Z"
       }
      ],
      "pending": 0,
-     "mood": "MEFEAEME",
-     "voice": "SSSSSSSS",
+     "mood": "MEFEAEMEE",
+     "voice": "SSSSSSSSS",
      "released": "2026-12-23"
     }
    ],
