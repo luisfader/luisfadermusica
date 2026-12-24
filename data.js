@@ -2047,11 +2047,18 @@ window.PORTAL={
        "up": "2026-12-24T21:00:00Z",
        "d": "2:46",
        "ly": 1
+      },
+      {
+       "t": "Lume blu",
+       "src": "audio/mascheradivenezia/23-lume-blu.mp3",
+       "up": "2026-12-24T21:14:00Z",
+       "d": "3:10",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAMA",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAMAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
