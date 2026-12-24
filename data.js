@@ -2040,11 +2040,18 @@ window.PORTAL={
        "up": "2026-12-24T20:50:00Z",
        "d": "3:24",
        "ly": 1
+      },
+      {
+       "t": "Dell'amore parliamo dopo",
+       "src": "audio/mascheradivenezia/22-dell-amore-parliamo-dopo.mp3",
+       "up": "2026-12-24T21:00:00Z",
+       "d": "2:46",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAM",
-     "voice": "SSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAMA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
