@@ -2026,11 +2026,18 @@ window.PORTAL={
        "up": "2026-12-24T19:45:00Z",
        "d": "2:32",
        "ly": 1
+      },
+      {
+       "t": "Due metà",
+       "src": "audio/mascheradivenezia/20-due-meta.mp3",
+       "up": "2026-12-24T20:35:00Z",
+       "d": "3:03",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMA",
-     "voice": "SSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
