@@ -28,7 +28,7 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 | Onde d'amore | italiano | [ondedamore](https://luisfader.github.io/ondedamore/) |
 | Ondas de amor | castellano | en este mismo portal (`audio/ondasdeamor/`) |
 | La città triste (Momento musicale) | italiano | [momentomusicale](https://luisfader.github.io/momentomusicale/) |
-| Maschera di Venezia | italiano | [mascheradivenezia](https://luisfader.github.io/mascheradivenezia/); «I tuoi occhi» (pista 16) suena desde [radiofader](https://luisfader.github.io/radiofader/) (`audio/music/it/`), y las pistas 17–19 («Sale e gelsomino», «Moretta», «Indovina il mio nome») desde este portal (`audio/mascheradivenezia/`) |
+| Maschera di Venezia | italiano | [mascheradivenezia](https://luisfader.github.io/mascheradivenezia/); «I tuoi occhi» (pista 16) suena desde [radiofader](https://luisfader.github.io/radiofader/) (`audio/music/it/`), y las pistas 17–20 («Sale e gelsomino», «Moretta», «Indovina il mio nome», «Due metà») desde este portal (`audio/mascheradivenezia/`) |
 | A Man from the Future | inglés | en este mismo portal (`audio/amanfromthefuture/`) |
 | Ti amo in silenzio | italiano | en este mismo portal (`audio/tiamoinsilenzio/`) |
 | Северная любовь | ruso | [podcasts](https://luisfader.github.io/podcasts/) (`novels/severnaya-lyubov/music/`); «Уголок в твоём сердце» vive en este portal (`audio/severnaya-lyubov/`) |
