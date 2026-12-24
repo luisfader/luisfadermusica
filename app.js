@@ -562,7 +562,9 @@
   const PLAY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19 12 7 19.5z"/></svg>';
   const albumHash = d => "#disco-" + d.world.id + "-" + (d.world.discs.indexOf(d) + 1);
   const albumFromHash = h => { const m = /^#disco-(.+)-(\d+)$/.exec(h || ""); if(!m) return -1;
-    const w = D.worlds.find(x => x.id === m[1]); const d = w && w.discs[+m[2]-1]; return d ? discs.indexOf(d) : -1; };
+    const w = D.worlds.find(x => x.id === m[1]);
+    const legacyVolny = w && w.id === "volny" && +m[2] === 8 && w.discs.length === 7 && w.discs[6].cover === "img/mundos/volny-vstrecha.jpg";
+    const d = w && w.discs[legacyVolny ? 6 : +m[2]-1]; return d ? discs.indexOf(d) : -1; };
   const discInfo = d => { const tracks = getQueue("d"+discs.indexOf(d)).map(it => d.tracks[it.t]); return [T.tracks(tracks.length), minutes(tracks)].filter(Boolean).join(", "); };
   const card = d => {
     const di = discs.indexOf(d), w = d.world, name = tx(d.name);

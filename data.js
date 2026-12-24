@@ -698,10 +698,10 @@ window.PORTAL={
     "it": "Sinea e Verdegrado"
    },
    "blurb": {
-    "es": "Siete novelas y su música. En «Волны любви», todo empieza con un encuentro en un café de Sinea, y de un simple dibujo sale un zorro que vuelve el mundo un poco mágico. En «Крепость в полумраке», Luis viaja por primera vez a casa de Natalia, en la vieja Verdegrado, donde una fortaleza antigua despierta entre sombras. En «Город без улыбок», Natalia vuelve a Sinea y encuentra un pueblo donde está prohibido sonreír. En «Нарисованный мир», el zorro se va de vacaciones al mundo de los dibujos, y Natalia tiene que cruzar una puerta dibujada con tiza para salvar una ciudad donde los que están solos se vuelven de piedra. En «В четыре руки», durante el carnaval de Madrid, a las tres de la mañana un piano empieza a sonar a cuatro manos, y al lado de Natalia está sentado Luis, vivo, mientras ella lleve puesta la máscara. En «Паутина разочарования», una noche de luna llena aparecen frente a Sinea cuatro portaaviones sin luces ni banderas, y aunque ya son las ocho de la mañana, sobre la ciudad sigue siendo de noche. En «Лабиринт забвения», un olor a vainilla y hierro hace que en Verdegrado la gente empiece a olvidar, y Natalia y el zorro siguen su rastro hasta la Ciudad del Norte. Pronto aparecerá otra novela, «Встреча с самой собой»; su música ya suena acá.",
-    "ru": "Семь романов и их музыка. В «Волнах любви» всё начинается со встречи в маленьком кафе Синеи, а из простого рисунка появляется лис, и мир становится чуть волшебнее. В «Крепости в полумраке» Луис впервые едет к Наталье домой, в старинный Вердеград, где в тенях просыпается древняя крепость. В «Городе без улыбок» Наталья возвращается в Синею и находит город, в котором запрещено улыбаться. В «Нарисованном мире» лис уходит в отпуск в мир рисунков, а Наталье приходится пройти через дверь, нарисованную мелом, чтобы спасти город, где одинокие люди превращаются в камень. В «В четыре руки», в карнавальную ночь в Мадриде, в три часа рояль начинает звучать в четыре руки, и рядом с Натальей сидит Луис — живой, пока на ней маска. В «Паутине разочарования» в лунную ночь у Синеи появляются четыре авианосца без огней и флагов — и даже в восемь утра над городом всё ещё ночь. В «Лабиринте забвения» запах ванили и железа заставляет жителей Вердеграда забывать, и Наталья с лисом идут по его следу в Северный Город. Скоро выйдет ещё один роман, «Встреча с самой собой», а его музыка уже звучит здесь.",
-    "en": "Seven novels and their music. In «Волны любви» it all begins with a meeting in a small café in Sinea, and a fox steps out of a simple drawing and makes the world a little magical. In «Крепость в полумраке» Luis travels to Natalia's home for the first time, in old Verdegrad, where an ancient fortress wakes among the shadows. In «Город без улыбок» Natalia returns to Sinea and finds a town where smiling is forbidden. In «Нарисованный мир» the fox goes on holiday into the world of drawings, and Natalia must step through a door drawn in chalk to save a town where lonely people turn to stone. In «В четыре руки», on a carnival night in Madrid, at three in the morning a piano starts playing four-handed, and Luis is sitting beside Natalia, alive, for as long as she wears the mask. In «Паутина разочарования», on a full-moon night four aircraft carriers with no lights or flags appear off Sinea, and even at eight in the morning it is still night over the town. In «Лабиринт забвения» a smell of vanilla and iron makes the people of Verdegrad forget, and Natalia and the fox follow its trail to the Northern City. Another novel, «Встреча с самой собой», is coming soon; its music is already here.",
-    "it": "Sette romanzi e la loro musica. In «Волны любви» tutto comincia con un incontro in un piccolo caffè di Sinea, e da un semplice disegno esce una volpe che rende il mondo un po' magico. In «Крепость в полумраке» Luis va per la prima volta a casa di Natalia, nella vecchia Verdegrado, dove un'antica fortezza si risveglia tra le ombre. In «Город без улыбок» Natalia torna a Sinea e trova una città dove è vietato sorridere. In «Нарисованный мир» la volpe va in vacanza nel mondo dei disegni, e Natalia deve attraversare una porta disegnata col gesso per salvare una città dove chi è solo diventa di pietra. In «В четыре руки», in una notte di carnevale a Madrid, alle tre un pianoforte comincia a suonare a quattro mani, e accanto a Natalia siede Luis, vivo, finché lei porta la maschera. In «Паутина разочарования», in una notte di luna piena compaiono davanti a Sinea quattro portaerei senza luci né bandiere, e anche alle otto del mattino sulla città è ancora notte. In «Лабиринт забвения» un odore di vaniglia e ferro fa dimenticare gli abitanti di Verdegrado, e Natalia e la volpe ne seguono la traccia fino alla Città del Nord. Presto uscirà un altro romanzo, «Встреча с самой собой»; la sua musica è già qui."
+    "es": "Siete novelas y su música. En «Волны любви», todo empieza con un encuentro en un café de Sinea, y de un simple dibujo sale un zorro que vuelve el mundo un poco mágico. En «Крепость в полумраке», Luis viaja por primera vez a casa de Natalia, en la vieja Verdegrado, donde una fortaleza antigua despierta entre sombras. En «Город без улыбок», Natalia vuelve a Sinea y encuentra un pueblo donde está prohibido sonreír. En «Нарисованный мир», el zorro se va de vacaciones al mundo de los dibujos, y Natalia tiene que cruzar una puerta dibujada con tiza para salvar una ciudad donde los que están solos se vuelven de piedra. En «В четыре руки», durante el carnaval de Madrid, a las tres de la mañana un piano empieza a sonar a cuatro manos, y al lado de Natalia está sentado Luis, vivo, mientras ella lleve puesta la máscara. En «Паутина разочарования», una noche de luna llena aparecen frente a Sinea cuatro portaaviones sin luces ni banderas, y aunque ya son las ocho de la mañana, sobre la ciudad sigue siendo de noche. Pronto aparecerá otra novela, «Встреча с самой собой»; su música ya suena acá.",
+    "ru": "Семь романов и их музыка. В «Волнах любви» всё начинается со встречи в маленьком кафе Синеи, а из простого рисунка появляется лис, и мир становится чуть волшебнее. В «Крепости в полумраке» Луис впервые едет к Наталье домой, в старинный Вердеград, где в тенях просыпается древняя крепость. В «Городе без улыбок» Наталья возвращается в Синею и находит город, в котором запрещено улыбаться. В «Нарисованном мире» лис уходит в отпуск в мир рисунков, а Наталье приходится пройти через дверь, нарисованную мелом, чтобы спасти город, где одинокие люди превращаются в камень. В «В четыре руки», в карнавальную ночь в Мадриде, в три часа рояль начинает звучать в четыре руки, и рядом с Натальей сидит Луис — живой, пока на ней маска. В «Паутине разочарования» в лунную ночь у Синеи появляются четыре авианосца без огней и флагов — и даже в восемь утра над городом всё ещё ночь. Скоро выйдет ещё один роман, «Встреча с самой собой», а его музыка уже звучит здесь.",
+    "en": "Seven novels and their music. In «Волны любви» it all begins with a meeting in a small café in Sinea, and a fox steps out of a simple drawing and makes the world a little magical. In «Крепость в полумраке» Luis travels to Natalia's home for the first time, in old Verdegrad, where an ancient fortress wakes among the shadows. In «Город без улыбок» Natalia returns to Sinea and finds a town where smiling is forbidden. In «Нарисованный мир» the fox goes on holiday into the world of drawings, and Natalia must step through a door drawn in chalk to save a town where lonely people turn to stone. In «В четыре руки», on a carnival night in Madrid, at three in the morning a piano starts playing four-handed, and Luis is sitting beside Natalia, alive, for as long as she wears the mask. In «Паутина разочарования», on a full-moon night four aircraft carriers with no lights or flags appear off Sinea, and even at eight in the morning it is still night over the town. Another novel, «Встреча с самой собой», is coming soon; its music is already here.",
+    "it": "Sette romanzi e la loro musica. In «Волны любви» tutto comincia con un incontro in un piccolo caffè di Sinea, e da un semplice disegno esce una volpe che rende il mondo un po' magico. In «Крепость в полумраке» Luis va per la prima volta a casa di Natalia, nella vecchia Verdegrado, dove un'antica fortezza si risveglia tra le ombre. In «Город без улыбок» Natalia torna a Sinea e trova una città dove è vietato sorridere. In «Нарисованный мир» la volpe va in vacanza nel mondo dei disegni, e Natalia deve attraversare una porta disegnata col gesso per salvare una città dove chi è solo diventa di pietra. In «В четыре руки», in una notte di carnevale a Madrid, alle tre un pianoforte comincia a suonare a quattro mani, e accanto a Natalia siede Luis, vivo, finché lei porta la maschera. In «Паутина разочарования», in una notte di luna piena compaiono davanti a Sinea quattro portaerei senza luci né bandiere, e anche alle otto del mattino sulla città è ancora notte. Presto uscirà un altro romanzo, «Встреча с самой собой»; la sua musica è già qui."
    },
    "kind": {
     "es": "Música y canciones de las siete novelas",
@@ -1261,28 +1261,6 @@ window.PORTAL={
     },
     {
      "name": {
-      "es": "Лабиринт забвения",
-      "ru": "Лабиринт забвения",
-      "en": "Лабиринт забвения",
-      "it": "Лабиринт забвения"
-     },
-     "cover": "img/mundos/volny-labirint-zabveniya.jpg",
-     "tracks": [
-      {
-       "t": "Ваниль и железо",
-       "src": "audio/volny-labirint-zabveniya/01-vanil-i-zhelezo.mp3",
-       "d": "3:08",
-       "ly": 1,
-       "up": "2026-12-23T20:34:23Z"
-      }
-     ],
-     "pending": 0,
-     "mood": "M",
-     "voice": "S",
-     "released": "2026-12-23"
-    },
-    {
-     "name": {
       "es": "Встреча с самой собой",
       "ru": "Встреча с самой собой",
       "en": "Встреча с самой собой",
@@ -1331,11 +1309,18 @@ window.PORTAL={
        "d": "3:05",
        "ly": 1,
        "up": "2026-12-23T20:37:00Z"
+      },
+      {
+       "t": "Ваниль и железо",
+       "src": "audio/volny-labirint-zabveniya/01-vanil-i-zhelezo.mp3",
+       "d": "3:08",
+       "ly": 1,
+       "up": "2026-12-23T20:34:23Z"
       }
      ],
      "pending": 0,
-     "mood": "MEFEAE",
-     "voice": "SSSSSS",
+     "mood": "MEFEAEM",
+     "voice": "SSSSSSS",
      "released": "2026-12-23"
     }
    ],

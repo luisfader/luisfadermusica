@@ -78,6 +78,12 @@ D.worlds.forEach(w => w.discs.forEach((d, k) => {
   const [iw, ih] = /^https?:/.test(d.cover) ? [0, 0] : size(d.cover);
   page({dir, hash: "#disco-" + w.id + "-" + (k + 1), title, desc, img: abs(d.cover), imgW: iw, imgH: ih, lang: l});
   made.add(dir);
+  // Conserva los enlaces compartidos del disco que pasó de la posición 8 a la 7.
+  if(w.id === "volny" && k === 6 && w.discs.length === 7 && d.cover === "img/mundos/volny-vstrecha.jpg"){
+    const alias = "disco/volny-8";
+    page({dir: alias, hash: "#disco-volny-7", title, desc, img: abs(d.cover), imgW: iw, imgH: ih, lang: l});
+    made.add(alias);
+  }
 }));
 POSTS.filter(p => p && p.id && p.mp3).forEach(p => {
   const l = p.lang || "es", dir = "post/" + p.id;
