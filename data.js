@@ -2005,11 +2005,32 @@ window.PORTAL={
        "t": "I tuoi occhi",
        "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/i-tuoi-occhi.mp3",
        "d": "3:12"
+      },
+      {
+       "t": "Sale e gelsomino",
+       "src": "audio/mascheradivenezia/17-sale-e-gelsomino.mp3",
+       "up": "2026-12-24T19:45:00Z",
+       "d": "2:56",
+       "ly": 1
+      },
+      {
+       "t": "Moretta",
+       "src": "audio/mascheradivenezia/18-moretta.mp3",
+       "up": "2026-12-24T19:45:00Z",
+       "d": "2:30",
+       "ly": 1
+      },
+      {
+       "t": "Indovina il mio nome",
+       "src": "audio/mascheradivenezia/19-indovina-il-mio-nome.mp3",
+       "up": "2026-12-24T19:45:00Z",
+       "d": "2:32",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFE",
-     "voice": "SSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMA",
+     "voice": "SSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
