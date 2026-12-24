@@ -1316,11 +1316,18 @@ window.PORTAL={
        "d": "3:08",
        "ly": 1,
        "up": "2026-12-23T20:34:23Z"
+      },
+      {
+       "t": "Меня",
+       "src": "audio/volny-novye-pesni/menya.mp3",
+       "d": "2:59",
+       "ly": 1,
+       "up": "2026-12-24T22:58:41Z"
       }
      ],
      "pending": 0,
-     "mood": "MEFEAEM",
-     "voice": "SSSSSSS",
+     "mood": "MEFEAEME",
+     "voice": "SSSSSSSS",
      "released": "2026-12-23"
     }
    ],
