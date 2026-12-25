@@ -2068,11 +2068,18 @@ window.PORTAL={
        "up": "2026-12-24T21:14:00Z",
        "d": "3:10",
        "ly": 1
+      },
+      {
+       "t": "Tango in laguna",
+       "src": "audio/mascheradivenezia/24-tango-in-laguna.mp3",
+       "up": "2026-12-25T21:29:00Z",
+       "d": "3:42",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAMAA",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAMAAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
