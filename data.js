@@ -177,7 +177,7 @@ window.PORTAL={
        "up": "2026-12-17T04:40:00Z"
       },
       {
-       "t": "Zorito, zorito",
+       "t": "Zorrito, zorrito",
        "src": "audio/misterio/21-zorito-zorito.mp3",
        "d": "2:47",
        "s": "El zorro que abrió el maletín y encendió las uvas",
