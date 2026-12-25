@@ -14,7 +14,7 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 
 | Novela | Idioma | Sitio |
 |---|---|---|
-| El misterio de los Fader | castellano | [misteriofader](https://luisfader.github.io/misteriofader/); las canciones cuyanas («Ay, Mendoza», «La sangre tiene un río», «Zorito, zorito», «Las dos reinas» y «Corazón de hojalata») viven en este portal (`audio/misterio/`) |
+| El misterio de los Fader | castellano | [misteriofader](https://luisfader.github.io/misteriofader/); las canciones cuyanas («Ay, Mendoza», «La sangre tiene un río», «Zorrito, zorrito», «Las dos reinas» y «Corazón de hojalata») viven en este portal (`audio/misterio/`) |
 | La Corazonada (con Proyecto R y Antitango) | castellano | [corazonada](https://luisfader.github.io/corazonada/); «Los que sí sueñan» de Proyecto R vive en este portal (`audio/corazonada/`) |
 | Сияющий горизонт | ruso | [horizonte](https://luisfader.github.io/horizonte/) |
 | Волны любви (trilogía): 1. Волны любви | ruso | [volny](https://luisfader.github.io/volny/) («Глубина любви», «Дождь», «Волны любви», «Судьба»); «Misterio en tus lágrimas», «Noche profunda», «Abrazos de cristal», «Шарф вместо шпаги» y «Ложки не звенят» viven en este portal (`audio/volny-lyubvi/`) |
