@@ -2117,11 +2117,18 @@ window.PORTAL={
        "up": "2026-12-27T03:15:00Z",
        "d": "2:59",
        "ly": 1
+      },
+      {
+       "t": "Asso di coppe",
+       "src": "audio/mascheradivenezia/31-asso-di-coppe.mp3",
+       "up": "2026-12-27T15:58:39Z",
+       "d": "3:12",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAF",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
