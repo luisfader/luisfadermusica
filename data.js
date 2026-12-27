@@ -2124,11 +2124,18 @@ window.PORTAL={
        "up": "2026-12-27T15:58:39Z",
        "d": "3:12",
        "ly": 1
+      },
+      {
+       "t": "Straniero",
+       "src": "audio/mascheradivenezia/32-straniero.mp3",
+       "up": "2026-12-27T20:55:58Z",
+       "d": "3:18",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFA",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
