@@ -2145,11 +2145,18 @@ window.PORTAL={
        "up": "2026-12-27T21:09:38Z",
        "d": "3:07",
        "ly": 1
+      },
+      {
+       "t": "Sotto la cupola di vetro",
+       "src": "audio/mascheradivenezia/35-sotto-la-cupola-di-vetro.mp3",
+       "up": "2026-12-27T21:14:59Z",
+       "d": "3:36",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFAAAA",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFAAAAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
