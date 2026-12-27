@@ -2089,11 +2089,39 @@ window.PORTAL={
        "up": "2026-12-26T03:43:00Z",
        "d": "3:06",
        "ly": 1
+      },
+      {
+       "t": "Più dell'oro",
+       "src": "audio/mascheradivenezia/27-piu-dell-oro.mp3",
+       "up": "2026-12-27T03:15:00Z",
+       "d": "2:58",
+       "ly": 1
+      },
+      {
+       "t": "Mongolfiera",
+       "src": "audio/mascheradivenezia/28-mongolfiera.mp3",
+       "up": "2026-12-27T03:15:00Z",
+       "d": "3:29",
+       "ly": 1
+      },
+      {
+       "t": "Stretta a te",
+       "src": "audio/mascheradivenezia/29-stretta-a-te.mp3",
+       "up": "2026-12-27T03:15:00Z",
+       "d": "2:56",
+       "ly": 1
+      },
+      {
+       "t": "Il volo della principessa",
+       "src": "audio/mascheradivenezia/30-il-volo-della-principessa.mp3",
+       "up": "2026-12-27T03:15:00Z",
+       "d": "2:59",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAMAAALA",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAF",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
