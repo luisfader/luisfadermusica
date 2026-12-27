@@ -2138,11 +2138,18 @@ window.PORTAL={
        "up": "2026-12-27T21:01:16Z",
        "d": "2:40",
        "ly": 1
+      },
+      {
+       "t": "Carezza di luce",
+       "src": "audio/mascheradivenezia/34-carezza-di-luce.mp3",
+       "up": "2026-12-27T21:09:38Z",
+       "d": "3:07",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFAAA",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFAAAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
