@@ -2131,11 +2131,18 @@ window.PORTAL={
        "up": "2026-12-27T20:55:58Z",
        "d": "3:18",
        "ly": 1
+      },
+      {
+       "t": "Perché mi hai baciato?",
+       "src": "audio/mascheradivenezia/33-perche-mi-hai-baciato.mp3",
+       "up": "2026-12-27T21:01:16Z",
+       "d": "2:40",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFAA",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFAAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
