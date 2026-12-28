@@ -3494,6 +3494,62 @@ window.PORTAL={
    }
   },
   {
+   "id": "ladro",
+   "repo": "ladro-di-cuori",
+   "title": "Ladro di cuori",
+   "lang": "it",
+   "author": "Roberto Fader",
+   "accent": "#c8553d",
+   "place": {
+    "es": "Florencia, las villas de las colinas",
+    "ru": "Флоренция, виллы на холмах",
+    "en": "Florence, the villas in the hills",
+    "it": "Firenze, le ville sulle colline"
+   },
+   "blurb": {
+    "es": "Alessio vive en Florencia, ama el arte y siempre busca una aventura nueva. Una noche entra en la villa de Laura Bellini, una rica coleccionista, para robar un cuadro pequeño. Pero ella lo descubre, y le propone un trato: que robe para ella un Botticelli de la casa de una amiga.",
+    "ru": "Алессио живёт во Флоренции, любит искусство и всегда ищет новых приключений. Однажды ночью он пробирается на виллу богатой коллекционерки Лауры Беллини, чтобы украсть маленькую картину. Но Лаура застаёт его и предлагает сделку: украсть для неё Боттичелли из дома подруги.",
+    "en": "Alessio lives in Florence, loves art and is always looking for a new adventure. One night he slips into the villa of Laura Bellini, a wealthy collector, to steal a small painting. But she catches him and offers a deal: steal a Botticelli for her from a friend's house.",
+    "it": "Alessio vive a Firenze, ama l'arte e cerca sempre una nuova avventura. Una notte entra nella villa di Laura Bellini, una ricca collezionista, per rubare un piccolo quadro. Ma lei lo scopre e gli propone un patto: rubare per lei un Botticelli dalla casa di un'amica."
+   },
+   "kind": {
+    "es": "Música de la novela",
+    "ru": "Музыка к роману",
+    "en": "Music from the novel",
+    "it": "Musica del romanzo"
+   },
+   "discs": [
+    {
+     "name": {
+      "es": "Ladro di cuori",
+      "ru": "Ladro di cuori",
+      "en": "Ladro di cuori",
+      "it": "Ladro di cuori"
+     },
+     "cover": "img/mundos/ladro-di-cuori.jpg",
+     "released": "2026-12-28",
+     "tracks": [
+      {
+       "t": "Ora siamo amici",
+       "src": "audio/ladrodicuori/01-ora-siamo-amici.mp3",
+       "up": "2026-12-28T23:04:00Z",
+       "d": "3:33",
+       "s": "La proposta di Laura",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "M",
+     "voice": "S"
+    }
+   ],
+   "tr": {
+    "es": "Ladrón de corazones",
+    "ru": "Похититель сердец",
+    "en": "Thief of Hearts"
+   }
+  },
+  {
    "id": "radio-ru",
    "repo": "radio-fader-ru",
    "title": "Radio Fader",
