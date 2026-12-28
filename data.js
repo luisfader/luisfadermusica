@@ -2309,11 +2309,25 @@ window.PORTAL={
        "up": "2026-12-28T03:52:26Z",
        "d": "3:58",
        "ly": 1
+      },
+      {
+       "t": "Sottomarino",
+       "src": "audio/mascheradivenezia/37-sottomarino.mp3",
+       "up": "2026-12-28T05:13:04Z",
+       "d": "3:18",
+       "ly": 1
+      },
+      {
+       "t": "Guardavo te",
+       "src": "audio/mascheradivenezia/38-guardavo-te.mp3",
+       "up": "2026-12-28T05:14:04Z",
+       "d": "3:37",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AAMAAALAAAAFAAAAAA",
-     "voice": "SSSSSSSSSSSSSSSSSS"
+     "mood": "AAMAAALAAAAFAAAAAAAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSS"
     }
    ],
    "oldIds": [
