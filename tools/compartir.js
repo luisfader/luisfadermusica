@@ -73,11 +73,16 @@ D.worlds.forEach(w => w.discs.forEach((d, k) => {
   const l = w.lang in LISTEN ? w.lang : "es", name = pick(d.name, l);
   const dir = "disco/" + w.id + "-" + (k + 1);
   const n = d.tracks.length;
-  const title = name === w.title ? name + " — Luis Fader" : name + " · " + w.title + " — Luis Fader";
-  const desc = cut(LISTEN[l] + " (" + TRACKS[l](n) + "). " + pick(w.blurb, l), 200);
+  const title = name.replace(/ I{1,3}$/, "") === w.title ? name + " — Luis Fader" : name + " · " + w.title + " — Luis Fader";
+  const desc = cut(LISTEN[l] + " (" + TRACKS[l](n) + "). " + pick(d.blurb || w.blurb, l), 200);
   const [iw, ih] = /^https?:/.test(d.cover) ? [0, 0] : size(d.cover);
   page({dir, hash: "#disco-" + w.id + "-" + (k + 1), title, desc, img: abs(d.cover), imgW: iw, imgH: ih, lang: l});
   made.add(dir);
+  // «Венецианская маска» (dos discos) es ahora el disco II de Maschera di Venezia: sus enlaces siguen andando.
+  if(w.id === "maschera" && k === 1) ["disco/maska-1", "disco/maska-2"].forEach(alias => {
+    page({dir: alias, hash: "#disco-maschera-2", title, desc, img: abs(d.cover), imgW: iw, imgH: ih, lang: l});
+    made.add(alias);
+  });
   // Conserva los enlaces compartidos del disco que pasó de la posición 8 a la 7.
   if(w.id === "volny" && k === 6 && w.discs.length === 7 && d.cover === "img/mundos/volny-vstrecha.jpg"){
     const alias = "disco/volny-8";

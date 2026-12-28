@@ -10,6 +10,7 @@
    «up» (fecha y hora, ISO): cuándo se subió la pista; la sección «Últimos» muestra las dos más
    recientes (junto con las publicaciones del canal). Cada pista nueva debería llevarla.
    «nolast»: 1 en una pista la deja fuera de «Últimos» aunque sea nueva.
+   «letras» y «blurb» (opcionales, en un disco): carpeta de letras/ y descripción propias, si no son las de la novela.
    «ly»: la pista tiene letra en letras/<novela>/<archivo>.txt; «lyt»: traducciones disponibles. */
 window.PORTAL={
  "worlds": [
@@ -1883,7 +1884,7 @@ window.PORTAL={
   {
    "id": "maschera",
    "repo": "mascheradivenezia",
-   "title": "Maschera di Venezia",
+   "title": "Maschera di Venezia - Венецианская маска",
    "lang": "it",
    "author": "Roberto Fader",
    "accent": "#7f9cf5",
@@ -1900,25 +1901,24 @@ window.PORTAL={
     "it": "In pieno Carnevale, Roberto arriva a Venezia con una teoria: la città non è nata sull'acqua, è stata sommersa. Tra la folla vede una ragazza in blu notte che svanisce davanti a un portone antico. Si chiama Natalia, e la sua gondola si muove senza gondoliere."
    },
    "kind": {
-    "es": "Canciones en italiano, en el orden en que suenan en la novela",
-    "ru": "Песни на итальянском в том порядке, в каком они звучат в романе",
-    "en": "Songs in Italian, in the order they play in the novel",
-    "it": "Canzoni in italiano, nell'ordine in cui risuonano nel romanzo"
+    "es": "Canciones de la novela en tres discos, en italiano y en castellano",
+    "ru": "Песни к роману на трёх альбомах, на итальянском и испанском",
+    "en": "Songs from the novel on three albums, in Italian and Spanish",
+    "it": "Canzoni del romanzo in tre album, in italiano e in spagnolo"
    },
    "tr": {
     "es": "La máscara de Venecia",
-    "ru": "Венецианская маска",
     "en": "The Mask of Venice"
    },
    "discs": [
     {
      "name": {
-      "es": "Maschera di Venezia",
-      "ru": "Maschera di Venezia",
-      "en": "Maschera di Venezia",
-      "it": "Maschera di Venezia"
+      "es": "Maschera di Venezia - Венецианская маска I",
+      "ru": "Maschera di Venezia - Венецианская маска I",
+      "en": "Maschera di Venezia - Венецианская маска I",
+      "it": "Maschera di Venezia - Венецианская маска I"
      },
-     "cover": "img/mundos/mascheradivenezia.jpg",
+     "cover": "img/mundos/maschera-di-venezia-1.jpg",
      "tracks": [
       {
        "t": "Maschera di Venezia",
@@ -2033,7 +2033,157 @@ window.PORTAL={
        "up": "2026-12-24T19:45:00Z",
        "d": "2:30",
        "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "MMLAMAAEFAALLEFEAM",
+     "voice": "SSSSSSSSSSSSSSSSSS"
+    },
+    {
+     "name": {
+      "es": "Maschera di Venezia - Венецианская маска II",
+      "ru": "Maschera di Venezia - Венецианская маска II",
+      "en": "Maschera di Venezia - Венецианская маска II",
+      "it": "Maschera di Venezia - Венецианская маска II"
+     },
+     "cover": "img/mundos/maschera-di-venezia-2.jpg",
+     "letras": "maska",
+     "blurb": {
+      "es": "Venecia esconde su secreto más oscuro en sus propias aguas: una ciudad perdida y una máscara de poder sin límites. Mientras una verdad incómoda amenaza con salir a la superficie, fuerzas oscuras conspiran para enterrarla para siempre. Un arqueólogo, una mujer de intenciones misteriosas y un grupo de amigos imprevisibles quedan atrapados en una cacería peligrosa que enseguida se convierte en una lucha por sobrevivir.",
+      "ru": "Венеция скрывает свою самую тёмную тайну в собственных водах: затерянный город и маску с безграничной силой. Пока неудобная истина грозит всплыть на поверхность, тёмные силы плетут заговор, чтобы навсегда похоронить её. Археолог, женщина с загадочными намерениями и группа непредсказуемых друзей оказываются втянутыми в опасную охоту, которая быстро превращается в борьбу за выживание.",
+      "en": "Venice hides its darkest secret in its own waters: a lost city and a mask of limitless power. As an inconvenient truth threatens to surface, dark forces plot to bury it forever. An archaeologist, a woman with mysterious intentions and a group of unpredictable friends are drawn into a dangerous hunt that quickly becomes a fight for survival.",
+      "it": "Venezia nasconde il suo segreto più oscuro nelle proprie acque: una città perduta e una maschera dal potere sconfinato. Mentre una verità scomoda minaccia di riaffiorare, forze oscure tramano per seppellirla per sempre. Un archeologo, una donna dalle intenzioni misteriose e un gruppo di amici imprevedibili finiscono in una caccia pericolosa che si trasforma presto in una lotta per la sopravvivenza."
+     },
+     "tracks": [
+      {
+       "t": "Maschera di Venezia",
+       "src": "audio/venecianskaya-maska/01-maschera-di-venezia.mp3",
+       "d": "3:43",
+       "ly": 1
       },
+      {
+       "t": "Gondola senza gondoliere",
+       "src": "audio/venecianskaya-maska/02-gondola-senza-gondoliere.mp3",
+       "d": "3:56",
+       "ly": 1
+      },
+      {
+       "t": "Matevirus",
+       "src": "audio/venecianskaya-maska/03-matevirus.mp3",
+       "d": "3:51",
+       "ly": 1
+      },
+      {
+       "t": "Notte di mistero",
+       "src": "audio/venecianskaya-maska/04-notte-di-mistero.mp3",
+       "d": "4:50"
+      },
+      {
+       "t": "Maschera di Venezia (II)",
+       "src": "audio/venecianskaya-maska/05-maschera-di-venezia-2.mp3",
+       "d": "3:28"
+      },
+      {
+       "t": "Amore lunare",
+       "src": "audio/venecianskaya-maska/06-amore-lunare.mp3",
+       "d": "2:43"
+      },
+      {
+       "t": "Le donne di fuoco",
+       "src": "audio/venecianskaya-maska/07-le-donne-di-fuoco.mp3",
+       "d": "3:33"
+      },
+      {
+       "t": "Balla con me",
+       "src": "audio/venecianskaya-maska/08-balla-con-me.mp3",
+       "d": "4:10"
+      },
+      {
+       "t": "Duecento inverni e un'estate",
+       "src": "audio/venecianskaya-maska/15-duecento-inverni-e-unestate.mp3",
+       "up": "2026-12-03T21:54:55Z",
+       "d": "4:24",
+       "ly": 1
+      },
+      {
+       "t": "Duecento inverni",
+       "src": "audio/venecianskaya-maska/17-duecento-inverni.mp3",
+       "up": "2026-12-08T13:07:38Z",
+       "d": "2:36",
+       "ly": 1
+      },
+      {
+       "t": "Il canto delle sirene",
+       "src": "audio/venecianskaya-maska/09-il-canto-delle-sirene.mp3",
+       "d": "3:56",
+       "ly": 1
+      },
+      {
+       "t": "Ti ricordi?",
+       "src": "audio/venecianskaya-maska/10-ti-ricordi.mp3",
+       "d": "3:43",
+       "ly": 1
+      },
+      {
+       "t": "Non stanotte",
+       "src": "audio/venecianskaya-maska/11-non-stanotte.mp3",
+       "d": "4:09",
+       "ly": 1
+      },
+      {
+       "t": "Più veloce del vento",
+       "src": "audio/venecianskaya-maska/12-piu-veloce-del-vento.mp3",
+       "d": "3:11",
+       "ly": 1
+      },
+      {
+       "t": "Io, il sindaco",
+       "src": "audio/venecianskaya-maska/13-io-il-sindaco.mp3",
+       "d": "2:50",
+       "ly": 1
+      },
+      {
+       "t": "Nessuno ci ha visto",
+       "src": "audio/venecianskaya-maska/14-nessuno-ci-ha-visto.mp3",
+       "up": "2026-12-03T21:46:07Z",
+       "d": "4:32",
+       "ly": 1
+      },
+      {
+       "t": "Il mistero più grande",
+       "src": "audio/venecianskaya-maska/15-il-mistero-piu-grande.mp3",
+       "up": "2026-12-07T03:03:12Z",
+       "d": "4:20",
+       "ly": 1
+      },
+      {
+       "t": "Il mistero più grande (lei)",
+       "src": "audio/venecianskaya-maska/16-il-mistero-piu-grande-lei.mp3",
+       "up": "2026-12-07T03:33:59Z",
+       "d": "4:20",
+       "ly": 1
+      },
+      {
+       "t": "Tu sai amare",
+       "src": "audio/venecianskaya-maska/18-tu-sai-amare.mp3",
+       "up": "2026-12-22T22:20:00Z",
+       "d": "2:58",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "MAFMMAFAAAMAMFEMAAA",
+     "voice": "SSSSSSSSSSSSSSSSSSS"
+    },
+    {
+     "name": {
+      "es": "Maschera di Venezia - Венецианская маска III",
+      "ru": "Maschera di Venezia - Венецианская маска III",
+      "en": "Maschera di Venezia - Венецианская маска III",
+      "it": "Maschera di Venezia - Венецианская маска III"
+     },
+     "cover": "img/mundos/maschera-di-venezia-3.jpg",
+     "tracks": [
       {
        "t": "Indovina il mio nome",
        "src": "audio/mascheradivenezia/19-indovina-il-mio-nome.mp3",
@@ -2162,9 +2312,12 @@ window.PORTAL={
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFAAAAAA",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "AAMAAALAAAAFAAAAAA",
+     "voice": "SSSSSSSSSSSSSSSSSS"
     }
+   ],
+   "oldIds": [
+    "maska"
    ]
   },
   {
@@ -2734,182 +2887,6 @@ window.PORTAL={
      "pending": 0,
      "mood": "MEAAE",
      "voice": "iiiii"
-    }
-   ]
-  },
-  {
-   "id": "maska",
-   "repo": "venecianskaya-maska",
-   "title": "Венецианская маска",
-   "lang": "ru",
-   "author": "Роберт Фадер",
-   "accent": "#e0b456",
-   "place": {
-    "es": "Venecia y la ciudad hundida bajo sus aguas",
-    "ru": "Венеция и затерянный город под её водами",
-    "en": "Venice and the lost city beneath its waters",
-    "it": "Venezia e la città perduta sotto le sue acque"
-   },
-   "tr": {
-    "es": "La máscara veneciana",
-    "en": "The Venetian Mask",
-    "it": "La maschera veneziana"
-   },
-   "blurb": {
-    "es": "Venecia esconde su secreto más oscuro en sus propias aguas: una ciudad perdida y una máscara de poder sin límites. Mientras una verdad incómoda amenaza con salir a la superficie, fuerzas oscuras conspiran para enterrarla para siempre. Un arqueólogo, una mujer de intenciones misteriosas y un grupo de amigos imprevisibles quedan atrapados en una cacería peligrosa que enseguida se convierte en una lucha por sobrevivir.",
-    "ru": "Венеция скрывает свою самую тёмную тайну в собственных водах: затерянный город и маску с безграничной силой. Пока неудобная истина грозит всплыть на поверхность, тёмные силы плетут заговор, чтобы навсегда похоронить её. Археолог, женщина с загадочными намерениями и группа непредсказуемых друзей оказываются втянутыми в опасную охоту, которая быстро превращается в борьбу за выживание.",
-    "en": "Venice hides its darkest secret in its own waters: a lost city and a mask of limitless power. As an inconvenient truth threatens to surface, dark forces plot to bury it forever. An archaeologist, a woman with mysterious intentions and a group of unpredictable friends are drawn into a dangerous hunt that quickly becomes a fight for survival.",
-    "it": "Venezia nasconde il suo segreto più oscuro nelle proprie acque: una città perduta e una maschera dal potere sconfinato. Mentre una verità scomoda minaccia di riaffiorare, forze oscure tramano per seppellirla per sempre. Un archeologo, una donna dalle intenzioni misteriose e un gruppo di amici imprevedibili finiscono in una caccia pericolosa che si trasforma presto in una lotta per la sopravvivenza."
-   },
-   "kind": {
-    "es": "Canciones de la novela, en italiano y en castellano",
-    "ru": "Песни к роману на итальянском и испанском",
-    "en": "Songs from the novel, in Italian and Spanish",
-    "it": "Canzoni del romanzo, in italiano e in spagnolo"
-   },
-   "discs": [
-    {
-     "name": {
-      "es": "Венецианская маска",
-      "ru": "Венецианская маска",
-      "en": "Венецианская маска",
-      "it": "Венецианская маска"
-     },
-     "cover": "img/mundos/venecianskaya-maska.jpg",
-     "tracks": [
-      {
-       "t": "Maschera di Venezia",
-       "src": "audio/venecianskaya-maska/01-maschera-di-venezia.mp3",
-       "d": "3:43",
-       "ly": 1
-      },
-      {
-       "t": "Gondola senza gondoliere",
-       "src": "audio/venecianskaya-maska/02-gondola-senza-gondoliere.mp3",
-       "d": "3:56",
-       "ly": 1
-      },
-      {
-       "t": "Matevirus",
-       "src": "audio/venecianskaya-maska/03-matevirus.mp3",
-       "d": "3:51",
-       "ly": 1
-      },
-      {
-       "t": "Notte di mistero",
-       "src": "audio/venecianskaya-maska/04-notte-di-mistero.mp3",
-       "d": "4:50"
-      },
-      {
-       "t": "Maschera di Venezia (II)",
-       "src": "audio/venecianskaya-maska/05-maschera-di-venezia-2.mp3",
-       "d": "3:28"
-      },
-      {
-       "t": "Amore lunare",
-       "src": "audio/venecianskaya-maska/06-amore-lunare.mp3",
-       "d": "2:43"
-      },
-      {
-       "t": "Le donne di fuoco",
-       "src": "audio/venecianskaya-maska/07-le-donne-di-fuoco.mp3",
-       "d": "3:33"
-      },
-      {
-       "t": "Balla con me",
-       "src": "audio/venecianskaya-maska/08-balla-con-me.mp3",
-       "d": "4:10"
-      },
-      {
-       "t": "Duecento inverni e un'estate",
-       "src": "audio/venecianskaya-maska/15-duecento-inverni-e-unestate.mp3",
-       "up": "2026-12-03T21:54:55Z",
-       "d": "4:24",
-       "ly": 1
-      },
-      {
-       "t": "Duecento inverni",
-       "src": "audio/venecianskaya-maska/17-duecento-inverni.mp3",
-       "up": "2026-12-08T13:07:38Z",
-       "d": "2:36",
-       "ly": 1
-      }
-     ],
-     "pending": 0,
-     "mood": "MAFMMAFAAA",
-     "voice": "SSSSSSSSSS"
-    },
-    {
-     "name": {
-      "es": "Песнь сирен",
-      "ru": "Песнь сирен",
-      "en": "Песнь сирен",
-      "it": "Песнь сирен"
-     },
-     "cover": "img/mundos/venecianskaya-maska-2.jpg",
-     "tracks": [
-      {
-       "t": "Il canto delle sirene",
-       "src": "audio/venecianskaya-maska/09-il-canto-delle-sirene.mp3",
-       "d": "3:56",
-       "ly": 1
-      },
-      {
-       "t": "Ti ricordi?",
-       "src": "audio/venecianskaya-maska/10-ti-ricordi.mp3",
-       "d": "3:43",
-       "ly": 1
-      },
-      {
-       "t": "Non stanotte",
-       "src": "audio/venecianskaya-maska/11-non-stanotte.mp3",
-       "d": "4:09",
-       "ly": 1
-      },
-      {
-       "t": "Più veloce del vento",
-       "src": "audio/venecianskaya-maska/12-piu-veloce-del-vento.mp3",
-       "d": "3:11",
-       "ly": 1
-      },
-      {
-       "t": "Io, il sindaco",
-       "src": "audio/venecianskaya-maska/13-io-il-sindaco.mp3",
-       "d": "2:50",
-       "ly": 1
-      },
-      {
-       "t": "Nessuno ci ha visto",
-       "src": "audio/venecianskaya-maska/14-nessuno-ci-ha-visto.mp3",
-       "up": "2026-12-03T21:46:07Z",
-       "d": "4:32",
-       "ly": 1
-      },
-      {
-       "t": "Il mistero più grande",
-       "src": "audio/venecianskaya-maska/15-il-mistero-piu-grande.mp3",
-       "up": "2026-12-07T03:03:12Z",
-       "d": "4:20",
-       "ly": 1
-      },
-      {
-       "t": "Il mistero più grande (lei)",
-       "src": "audio/venecianskaya-maska/16-il-mistero-piu-grande-lei.mp3",
-       "up": "2026-12-07T03:33:59Z",
-       "d": "4:20",
-       "ly": 1
-      },
-      {
-       "t": "Tu sai amare",
-       "src": "audio/venecianskaya-maska/18-tu-sai-amare.mp3",
-       "up": "2026-12-22T22:20:00Z",
-       "d": "2:58",
-       "ly": 1
-      }
-     ],
-     "pending": 0,
-     "mood": "MAMFEMAAA",
-     "voice": "SSSSSSSSS"
     }
    ]
   },
