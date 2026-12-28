@@ -2344,11 +2344,18 @@ window.PORTAL={
        "up": "2026-12-28T15:23:58Z",
        "d": "3:14",
        "ly": 1
+      },
+      {
+       "t": "Dita di ghiaccio",
+       "src": "audio/mascheradivenezia/42-dita-di-ghiaccio.mp3",
+       "up": "2026-12-28T15:40:22Z",
+       "d": "3:12",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AAMAAALAAAAFAAAAAAAAAAA",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "AAMAAALAAAAFAAAAAAAAAAAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSS"
     }
    ],
    "oldIds": [
