@@ -6,7 +6,7 @@ Arriba hay un dial: cada estación es una novela, y al sintonizarla la página t
 
 El sitio está en castellano, ruso, inglés e italiano. El idioma se elige arriba a la derecha y queda guardado; también se puede abrir directo con `?lang=es`, `?lang=ru`, `?lang=en` o `?lang=it`. Sin elección previa, toma el idioma del navegador.
 
-Dirección: https://luisfader.github.io/luisfadermusica/ (se puede entrar directo a una novela con `#misterio`, `#corazonada`, `#horizonte`, `#volny`, `#predchuvstvie`, `#onde`, `#momento`, `#maschera`, `#future`, `#silenzio`, `#zvezdy`, `#severnaya`, `#rezonans`, `#retrato`, `#drakon`, `#maska`, `#golos`, `#dikij`, `#piramidy`, `#lepestki`, `#mashina` o `#scrittore`).
+Dirección: https://luisfader.github.io/luisfadermusica/ (se puede entrar directo a una novela con `#misterio`, `#corazonada`, `#horizonte`, `#volny`, `#predchuvstvie`, `#onde`, `#momento`, `#maschera`, `#future`, `#silenzio`, `#zvezdy`, `#severnaya`, `#rezonans`, `#retrato`, `#drakon`, `#golos`, `#dikij`, `#piramidy`, `#lepestki`, `#mashina` o `#scrittore`).
 
 ## De dónde sale la música
 
@@ -28,7 +28,7 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 | Onde d'amore | italiano | [ondedamore](https://luisfader.github.io/ondedamore/) |
 | Ondas de amor | castellano | en este mismo portal (`audio/ondasdeamor/`) |
 | La città triste (Momento musicale) | italiano | [momentomusicale](https://luisfader.github.io/momentomusicale/) |
-| Maschera di Venezia | italiano | [mascheradivenezia](https://luisfader.github.io/mascheradivenezia/); «I tuoi occhi» (pista 16) suena desde [radiofader](https://luisfader.github.io/radiofader/) (`audio/music/it/`), y las pistas 17–36 («Sale e gelsomino», «Moretta», «Indovina il mio nome», «Due metà», «Maschera nera», «Dell'amore parliamo dopo», «Lume blu», «Tango in laguna», «Se mi senti», «Benvenuto a casa mia», «Più dell'oro», «Mongolfiera», «Stretta a te», «Il volo della principessa», «Asso di coppe», «Straniero», «Perché mi hai baciato?», «Carezza di luce», «Sotto la cupola di vetro», «Credo in te») desde este portal (`audio/mascheradivenezia/`) |
+| Maschera di Venezia - Венецианская маска (tres discos: I, pistas 1–18 de la numeración original; II, las 19 canciones de «Венецианская маска» y «Песнь сирен», en `audio/venecianskaya-maska/`; III, desde la 19: las canciones nuevas van al final del III) | italiano | [mascheradivenezia](https://luisfader.github.io/mascheradivenezia/); «I tuoi occhi» (pista 16) suena desde [radiofader](https://luisfader.github.io/radiofader/) (`audio/music/it/`), y las pistas 17–36 («Sale e gelsomino», «Moretta», «Indovina il mio nome», «Due metà», «Maschera nera», «Dell'amore parliamo dopo», «Lume blu», «Tango in laguna», «Se mi senti», «Benvenuto a casa mia», «Più dell'oro», «Mongolfiera», «Stretta a te», «Il volo della principessa», «Asso di coppe», «Straniero», «Perché mi hai baciato?», «Carezza di luce», «Sotto la cupola di vetro», «Credo in te») desde este portal (`audio/mascheradivenezia/`) |
 | A Man from the Future | inglés | en este mismo portal (`audio/amanfromthefuture/`) |
 | Ti amo in silenzio | italiano | en este mismo portal (`audio/tiamoinsilenzio/`) |
 | Северная любовь | ruso | [podcasts](https://luisfader.github.io/podcasts/) (`novels/severnaya-lyubov/music/`); «Уголок в твоём сердце» vive en este portal (`audio/severnaya-lyubov/`) |
@@ -36,8 +36,6 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 | Резонанс любви | ruso | en este mismo portal (`audio/rezonans/`) |
 | La chica del retrato | castellano | [litmir](https://luisfader.github.io/litmir/) (`novels/la-chica-del-retrato/`) |
 | Сердце дракона (álbum «Corazón de dragón») | ruso | [podcasts](https://luisfader.github.io/podcasts/) (`novels/serdce-drakona/music/`) |
-| Венецианская маска (no confundir con *Maschera di Venezia*: son novelas distintas) | ruso | en este mismo portal (`audio/venecianskaya-maska/`) |
-| Венецианская маска: Песнь сирен | ruso | en este mismo portal (`audio/venecianskaya-maska/`) |
 | Голос | ruso | [litmir](https://luisfader.github.io/litmir/) (`novels/golos/music/`) |
 | Дикий час | serbio | en este mismo portal (`audio/dikij-chas/`) |
 | Дикий час: Тайна пирамид | ruso | en este mismo portal (`audio/dikij-chas-tajna-piramid/`) |

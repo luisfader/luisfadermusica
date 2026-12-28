@@ -536,3 +536,6 @@ html.blog-open{overflow:hidden}
   .radio-fab:not(.on) .rf-text small{display:none}
 }
 @media (prefers-reduced-motion:reduce){ .rf-waves i{animation:none;height:70%} }
+/* Maschera di Venezia: el título y el número van arriba, así el recorte cuadrado no los corta */
+img[src*="maschera-di-venezia-"]{object-position:50% 0 !important}
+#hero-title.largo{font-size:clamp(2.2rem,5vw,4.2rem)}

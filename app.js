@@ -5,7 +5,7 @@
   /* Ranking «Lo más escuchado»: dirección y clave pública (anon) del proyecto de Supabase.
      Vacío = la sección no aparece y no se cuenta nada. Ver supabase/ranking.sql */
   const RANKING = { url: "https://nvhzkbbjskibqotiwqee.supabase.co", key: "sb_publishable_kn8ScAq4TfpjyNsYh0gUdA_Wgp5LsOo" };
-  const SHORT = {misterio:"Misterio",corazonada:"Corazonada",horizonte:"Горизонт",volny:"Волны",predchuvstvie:"Предчувствие",onde:"Onde", ondas:"Ondas", zvezdy:"Звёзды", severnaya:"Север",momento:"Città", maschera:"Maschera", future:"Future", silenzio:"Silenzio", rezonans:"Резонанс", retrato:"Retrato", drakon:"Дракон", maska:"Маска", golos:"Голос", dikij:"Дикий час", piramidy:"Пирамиды", scrittore:"Scrittore"};
+  const SHORT = {misterio:"Misterio",corazonada:"Corazonada",horizonte:"Горизонт",volny:"Волны",predchuvstvie:"Предчувствие",onde:"Onde", ondas:"Ondas", zvezdy:"Звёзды", severnaya:"Север",momento:"Città", maschera:"Maschera", future:"Future", silenzio:"Silenzio", rezonans:"Резонанс", retrato:"Retrato", drakon:"Дракон", golos:"Голос", dikij:"Дикий час", piramidy:"Пирамиды", scrittore:"Scrittore"};
 
   /* Nombres de idiomas: [castellano, ruso, inglés, italiano] */
   const LN = {
@@ -383,7 +383,7 @@
       if(!fromDial) centerOn(i, fromUser);
     }
     $("#hero-place").textContent = tx(w.place);
-    const h = $("#hero-title"); h.textContent = w.title; h.lang = w.lang;
+    const h = $("#hero-title"); h.textContent = w.title; h.lang = w.lang; h.classList.toggle("largo", w.title.length > 34);
     $("#hero-tr").textContent = tx(w.tr && w.tr[L]);
     $("#hero-blurb").textContent = tx(w.blurb);
     $("#hero-tracks").href = albumHash(w.discs[0]);
@@ -417,6 +417,13 @@
   let aMeta = {};
   try{ aMeta = JSON.parse(localStorage.getItem("fader-audio-meta") || "{}") || {}; }catch(e){}
   const aSave = () => { try{ localStorage.setItem("fader-audio-meta", JSON.stringify(aMeta)); }catch(e){} };
+  /* Maschera di Venezia pasó a tres discos: lo ya guardado en el teléfono sigue a su disco nuevo */
+  { const [, m2, m3] = D.worlds.find(w => w.id === "maschera").discs, in3 = new Set(m3.tracks.map(t => absU(t.src)));
+    let ch = false;
+    Object.entries(aMeta).forEach(([u, m]) => { if(!m.k) return;
+      const k = [...new Set(m.k.map(x => /^maska\//.test(x) ? dkey(m2) : x === "maschera/0" && in3.has(u) ? dkey(m3) : x))];
+      if(k.join() !== m.k.join()){ m.k = k; ch = true; } });
+    if(ch) aSave(); }
   const isSaved = src => !!aMeta[absU(src)];
   const srcFor = src => canCache && navigator.serviceWorker.controller && isSaved(src) ? absU(src) + "?fc=1" : src;
   const touch = src => { const m = aMeta[absU(src)]; if(m){ m.t = Date.now(); aSave(); } };
@@ -544,7 +551,7 @@
         '<div class="new-text">'+
           '<p class="new-kicker"><span class="new-dot" aria-hidden="true"></span>'+esc(T.newH)+'<span class="new-when">'+esc(when)+'</span></p>'+
           '<h2 lang="'+esc(w.lang)+'"><a href="'+albumHash(d)+'" data-album="'+di+'">'+esc(name)+'</a></h2>'+
-          '<p class="new-sub">'+(name !== w.title ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : '')+esc(discInfo(d))+'</p>'+
+          '<p class="new-sub">'+(!sameName(name, w) ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : '')+esc(discInfo(d))+'</p>'+
           '<div class="new-actions"><button type="button" class="btn primary" data-playdisc="'+di+'">'+esc(T.listen)+'</button>'+
           '<a class="btn" href="'+albumHash(d)+'" data-album="'+di+'">'+esc(T.seeTracks)+'</a>'+
           '<button type="button" class="btn share-btn" data-sharedisc="'+di+'">'+SHARE_SVG+'<span>'+esc(T.chanShare)+'</span></button></div>'+
@@ -560,8 +567,11 @@
   });
 
   const PLAY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19 12 7 19.5z"/></svg>';
+  /* el disco se llama como la novela, con o sin número de volumen (I, II, III): no se repite el título */
+  const sameName = (name, w) => name.replace(/ I{1,3}$/, "") === w.title;
   const albumHash = d => "#disco-" + d.world.id + "-" + (d.world.discs.indexOf(d) + 1);
   const albumFromHash = h => { const m = /^#disco-(.+)-(\d+)$/.exec(h || ""); if(!m) return -1;
+    if(m[1] === "maska") return discs.indexOf(D.worlds.find(x => x.id === "maschera").discs[1]);   // «Венецианская маска» ahora es el disco II
     const w = D.worlds.find(x => x.id === m[1]);
     const legacyVolny = w && w.id === "volny" && +m[2] === 8 && w.discs.length === 7 && w.discs[6].cover === "img/mundos/volny-vstrecha.jpg";
     const d = w && w.discs[legacyVolny ? 6 : +m[2]-1]; return d ? discs.indexOf(d) : -1; };
@@ -572,7 +582,7 @@
       '<a class="al-link" href="'+albumHash(d)+'" data-album="'+di+'" aria-label="'+esc(T.openAlbum(name))+'">'+
         '<span class="al-img"><img src="'+esc(d.cover)+'" alt="" loading="lazy" width="560" height="560">'+(isNew(d) ? '<span class="al-new">'+esc(T.newBadge)+'</span>' : '')+'</span>'+
         '<span class="al-name" lang="'+esc(w.lang)+'">'+esc(name)+'</span>'+
-        '<span class="al-sub">'+(name !== w.title ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : '')+esc(T.tracks(d.tracks.length))+'</span>'+
+        '<span class="al-sub">'+(!sameName(name, w) ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : '')+esc(T.tracks(d.tracks.length))+'</span>'+
       '</a>'+
       '<span class="al-sq"><button type="button" class="al-play" data-playdisc="'+di+'" aria-label="'+esc(T.playN(name))+'">'+PLAY_ICON+'</button></span>'+
     '</div>';
@@ -593,9 +603,9 @@
           '<div class="av-text">'+
             '<p class="av-kicker">'+esc(w.radio ? tx(w.kind)+" · "+w.title : T.albumOf(w.title))+'</p>'+
             '<h2 id="av-title" lang="'+esc(w.lang)+'">'+esc(name)+'</h2>'+
-            (tr && name === w.title ? '<p class="av-tr">'+esc(tr)+'</p>' : '')+
+            (tr && sameName(name, w) ? '<p class="av-tr">'+esc(tr)+'</p>' : '')+
             '<p class="av-meta"><b>'+esc(tx(w.place))+'</b>. '+esc(w.author)+', '+esc(inLang(w.lang))+'. '+esc(discInfo(d))+(d.note ? '. '+esc(tx(d.note)) : '')+'.</p>'+
-            '<p class="av-desc">'+esc(tx(w.blurb))+'</p>'+
+            '<p class="av-desc">'+esc(tx(d.blurb || w.blurb))+'</p>'+
             '<div class="av-actions"><button type="button" class="btn primary" data-playdisc="'+di+'"'+(getQueue("d"+di).length ? '' : ' disabled')+'>'+esc(T.listen)+'</button><button type="button" class="btn share-btn" data-sharedisc="'+di+'">'+SHARE_SVG+'<span>'+esc(T.chanShare)+'</span></button></div>'+
           '</div>'+
         '</div>'+
@@ -1389,7 +1399,7 @@
   const lyPanel = $("#lyrics"), lyBody = $("#ly-body"), lyBtn = $("#p-ly"), lyTabs = $("#ly-tabs");
   const lyCache = {};
   let lyOpen = false, lyView = "orig", lySeq = 0, lyTouched = 0;
-  const lyPath = (d, t, l) => "letras/" + d.world.id + "/" + t.src.split("/").pop().replace(/\.mp3$/i, "") + (l ? "." + l : "") + ".txt";
+  const lyPath = (d, t, l) => "letras/" + (d.letras || d.world.id) + "/" + t.src.split("/").pop().replace(/\.mp3$/i, "") + (l ? "." + l : "") + ".txt";
   function lyMsg(text){ lyBody.innerHTML = '<p class="ly-msg">'+esc(text)+'</p>'; }
   function lyRender(text, lang){
     lyBody.lang = lang;
@@ -1677,7 +1687,7 @@
 
   /* Arranque: la estación del enlace, o la primera */
   const fromAlbum = albumFromHash(location.hash);
-  const fromHash = fromAlbum >= 0 ? D.worlds.indexOf(discs[fromAlbum].world) : D.worlds.findIndex(w => "#"+w.id === location.hash);
+  const fromHash = fromAlbum >= 0 ? D.worlds.indexOf(discs[fromAlbum].world) : D.worlds.findIndex(w => [w.id, ...(w.oldIds || [])].some(id => "#"+id === location.hash));
   cur = -1;
   tune(fromHash >= 0 ? fromHash : 0, false);
   applyLang(L, false);
