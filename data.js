@@ -3536,11 +3536,27 @@ window.PORTAL={
        "d": "3:33",
        "s": "La proposta di Laura",
        "ly": 1
+      },
+      {
+       "t": "Era solo un gatto",
+       "src": "audio/ladrodicuori/02-era-solo-un-gatto.mp3",
+       "up": "2026-12-28T23:23:00Z",
+       "d": "2:58",
+       "s": "Alessio nel giardino di Sofia",
+       "ly": 1
+      },
+      {
+       "t": "Nessuno me l'ha mai detto",
+       "src": "audio/ladrodicuori/03-nessuno-me-l-ha-mai-detto.mp3",
+       "up": "2026-12-28T23:24:00Z",
+       "d": "3:00",
+       "s": "Laura, la prima notte",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "M",
-     "voice": "S"
+     "mood": "MMA",
+     "voice": "SSS"
     }
    ],
    "tr": {
