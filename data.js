@@ -2152,11 +2152,18 @@ window.PORTAL={
        "up": "2026-12-27T21:14:59Z",
        "d": "3:36",
        "ly": 1
+      },
+      {
+       "t": "Credo in te",
+       "src": "audio/mascheradivenezia/36-credo-in-te.mp3",
+       "up": "2026-12-28T03:52:26Z",
+       "d": "3:58",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFAAAAA",
-     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+     "mood": "MMLAMAAEFAALLEFEAMAAMAAALAAAAFAAAAAA",
+     "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
     }
    ]
   },
