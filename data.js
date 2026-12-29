@@ -3566,11 +3566,17 @@ window.PORTAL={
        "d": "3:00",
        "s": "Laura, la prima notte",
        "ly": 1
+      },
+      {
+       "t": "Tu sei il mio segreto",
+       "src": "https://luisfader.github.io/animaitaliana/assets/audio/tu-sei-mio-segreto.mp3",
+       "d": "2:25",
+       "nolast": 1
       }
      ],
      "pending": 0,
-     "mood": "MMA",
-     "voice": "SSS"
+     "mood": "MMAA",
+     "voice": "SSSS"
     }
    ],
    "tr": {
