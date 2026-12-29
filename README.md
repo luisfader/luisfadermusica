@@ -42,7 +42,7 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 | Женщина из лепестков | ruso | en este mismo portal (`audio/zhenshchina-iz-lepestkov/`) |
 | Машина снов | ruso | en este mismo portal (`audio/mashina-snov/`) |
 | Lo scrittore | italiano | [radiofader-musica](https://robertfader4-pixel.github.io/radiofader-musica/) (`audio/music/it/`) |
-| Ladro di cuori | italiano | en este mismo portal (`audio/ladrodicuori/`) |
+| Ladro di cuori | italiano | en este mismo portal (`audio/ladrodicuori/`); «Tu sei il mio segreto» suena desde [animaitaliana](https://luisfader.github.io/animaitaliana/) y está también en «Onda alla Fader: in onda», con el mismo MP3 |
 
 ## Álbumes de las radios
 
