@@ -73,7 +73,7 @@ D.worlds.forEach(w => w.discs.forEach((d, k) => {
   const l = w.lang in LISTEN ? w.lang : "es", name = pick(d.name, l);
   const dir = "disco/" + w.id + "-" + (k + 1);
   const n = d.tracks.length;
-  const title = name.replace(/ I{1,3}$/, "") === w.title ? name + " — Luis Fader" : name + " · " + w.title + " — Luis Fader";
+  const title = name.replace(/ (I{1,3}|IV)$/, "") === w.title ? name + " — Luis Fader" : name + " · " + w.title + " — Luis Fader";
   const desc = cut(LISTEN[l] + " (" + TRACKS[l](n) + "). " + pick(d.blurb || w.blurb, l), 200);
   const [iw, ih] = /^https?:/.test(d.cover) ? [0, 0] : size(d.cover);
   page({dir, hash: "#disco-" + w.id + "-" + (k + 1), title, desc, img: abs(d.cover), imgW: iw, imgH: ih, lang: l});

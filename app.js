@@ -567,8 +567,8 @@
   });
 
   const PLAY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19 12 7 19.5z"/></svg>';
-  /* el disco se llama como la novela, con o sin número de volumen (I, II, III): no se repite el título */
-  const sameName = (name, w) => name.replace(/ I{1,3}$/, "") === w.title;
+  /* el disco se llama como la novela, con o sin número de volumen (I, II, III, IV): no se repite el título */
+  const sameName = (name, w) => name.replace(/ (I{1,3}|IV)$/, "") === w.title;
   const albumHash = d => "#disco-" + d.world.id + "-" + (d.world.discs.indexOf(d) + 1);
   const albumFromHash = h => { const m = /^#disco-(.+)-(\d+)$/.exec(h || ""); if(!m) return -1;
     if(m[1] === "maska") return discs.indexOf(D.worlds.find(x => x.id === "maschera").discs[1]);   // «Венецианская маска» ahora es el disco II

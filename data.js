@@ -1901,10 +1901,10 @@ window.PORTAL={
     "it": "In pieno Carnevale, Roberto arriva a Venezia con una teoria: la città non è nata sull'acqua, è stata sommersa. Tra la folla vede una ragazza in blu notte che svanisce davanti a un portone antico. Si chiama Natalia, e la sua gondola si muove senza gondoliere."
    },
    "kind": {
-    "es": "Canciones de la novela en tres discos, en italiano y en castellano",
-    "ru": "Песни к роману на трёх альбомах, на итальянском и испанском",
-    "en": "Songs from the novel on three albums, in Italian and Spanish",
-    "it": "Canzoni del romanzo in tre album, in italiano e in spagnolo"
+    "es": "Canciones de la novela en cuatro discos, en italiano y en castellano",
+    "ru": "Песни к роману на четырёх альбомах, на итальянском и испанском",
+    "en": "Songs from the novel on four albums, in Italian and Spanish",
+    "it": "Canzoni del romanzo in quattro album, in italiano e in spagnolo"
    },
    "tr": {
     "es": "La máscara de Venecia",
@@ -2370,6 +2370,34 @@ window.PORTAL={
      "pending": 0,
      "mood": "AAMAAALAAAAFAAAAAAAAAAAAAA",
      "voice": "SSSSSSSSSSSSSSSSSSSSSSSSSS"
+    },
+    {
+     "name": {
+      "es": "Maschera di Venezia - Венецианская маска IV",
+      "ru": "Maschera di Venezia - Венецианская маска IV",
+      "en": "Maschera di Venezia - Венецианская маска IV",
+      "it": "Maschera di Venezia - Венецианская маска IV"
+     },
+     "cover": "img/mundos/maschera-di-venezia-4.jpg",
+     "tracks": [
+      {
+       "t": "Richiamo argentino",
+       "src": "audio/mascheradivenezia/45-richiamo-argentino.mp3",
+       "up": "2026-12-31T06:43:14Z",
+       "d": "2:30",
+       "ly": 1
+      },
+      {
+       "t": "A febbraio torneremo",
+       "src": "audio/mascheradivenezia/46-a-febbraio-torneremo.mp3",
+       "up": "2026-12-31T06:43:14Z",
+       "d": "3:24",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "FA",
+     "voice": "SS"
     }
    ],
    "oldIds": [
