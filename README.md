@@ -6,7 +6,7 @@ Arriba hay un dial: cada estación es una novela, y al sintonizarla la página t
 
 El sitio está en castellano, ruso, inglés e italiano. El idioma se elige arriba a la derecha y queda guardado; también se puede abrir directo con `?lang=es`, `?lang=ru`, `?lang=en` o `?lang=it`. Sin elección previa, toma el idioma del navegador.
 
-Dirección: https://luisfader.github.io/luisfadermusica/ (se puede entrar directo a una novela con `#misterio`, `#corazonada`, `#horizonte`, `#volny`, `#predchuvstvie`, `#onde`, `#momento`, `#maschera`, `#future`, `#silenzio`, `#zvezdy`, `#severnaya`, `#rezonans`, `#retrato`, `#drakon`, `#golos`, `#dikij`, `#piramidy`, `#lepestki`, `#mashina`, `#scrittore` o `#ladro`).
+Dirección: https://luisfader.github.io/luisfadermusica/ (se puede entrar directo a una novela con `#misterio`, `#corazonada`, `#horizonte`, `#volny`, `#predchuvstvie`, `#onde`, `#momento`, `#maschera`, `#future`, `#silenzio`, `#zvezdy`, `#severnaya`, `#rezonans`, `#retrato`, `#drakon`, `#golos`, `#dikij`, `#piramidy`, `#tangotriste`, `#lepestki`, `#mashina`, `#scrittore` o `#ladro`).
 
 ## De dónde sale la música
 
@@ -39,6 +39,7 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 | Голос | ruso | [litmir](https://luisfader.github.io/litmir/) (`novels/golos/music/`) |
 | Дикий час | serbio | en este mismo portal (`audio/dikij-chas/`) |
 | Дикий час: Тайна пирамид | ruso | en este mismo portal (`audio/dikij-chas-tajna-piramid/`) |
+| La hora salvaje: El tango más triste | castellano | en este mismo portal (`audio/la-hora-salvaje-tango/`) |
 | Женщина из лепестков | ruso | en este mismo portal (`audio/zhenshchina-iz-lepestkov/`) |
 | Машина снов | ruso | en este mismo portal (`audio/mashina-snov/`) |
 | Lo scrittore | italiano | [radiofader-musica](https://robertfader4-pixel.github.io/radiofader-musica/) (`audio/music/it/`) |
