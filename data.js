@@ -1877,11 +1877,20 @@ window.PORTAL={
        "s": "Il primo incontro",
        "v": "Franco",
        "ly": 1
+      },
+      {
+       "t": "Risatomat",
+       "src": "audio/momentomusicale/09-risatomat.mp3",
+       "up": "2026-12-31T09:01:00Z",
+       "d": "3:26",
+       "s": "Il progetto «Risatomat»",
+       "v": "Chiara",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "EAEFFEFA",
-     "voice": "SSSSSSSS"
+     "mood": "EAEFFEFAE",
+     "voice": "SSSSSSSSS"
     }
    ],
    "tr": {
