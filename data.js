@@ -1868,11 +1868,20 @@ window.PORTAL={
        "s": "Piazza Grande",
        "v": "La città triste",
        "ly": 1
+      },
+      {
+       "t": "Ragazza della metro",
+       "src": "audio/momentomusicale/08-ragazza-della-metro.mp3",
+       "up": "2026-12-31T08:15:00Z",
+       "d": "3:24",
+       "s": "Il primo incontro",
+       "v": "Franco",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "EAEFFEF",
-     "voice": "SSSSSSS"
+     "mood": "EAEFFEFA",
+     "voice": "SSSSSSSS"
     }
    ],
    "tr": {
