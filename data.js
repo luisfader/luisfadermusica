@@ -3367,6 +3367,61 @@ window.PORTAL={
    ]
   },
   {
+   "id": "tangotriste",
+   "repo": "la-hora-salvaje-tango",
+   "title": "La hora salvaje: El tango más triste",
+   "lang": "es",
+   "author": "Luis Fader",
+   "accent": "#ea6f7c",
+   "place": {
+    "es": "Belgrado y Buenos Aires",
+    "ru": "Белград и Буэнос-Айрес",
+    "en": "Belgrade and Buenos Aires",
+    "it": "Belgrado e Buenos Aires"
+   },
+   "tr": {
+    "ru": "Дикий час: Самое грустное танго",
+    "en": "The Wild Hour: The Saddest Tango",
+    "it": "L'ora selvaggia: Il tango più triste"
+   },
+   "blurb": {
+    "es": "Una noche de septiembre en Belgrado, Luis y Nátasha reciben una llamada desde Buenos Aires: Sergio, el padre de Luis, no puede dejar de llorar. Y no es el único: hace dos semanas que los hombres de toda la Argentina lloran por cualquier cosa, mientras las mujeres se ríen. Alguien lo hizo a propósito. Para descubrir quién, la pareja vuela a Buenos Aires, donde los esperan un cetro misterioso, monstruos de leyenda, estatuas que se mueven… y el tango más triste, que Luis nunca se animó a bailar con Nátasha.",
+    "ru": "Сентябрьским вечером в Белграде Луису и Наташе звонят из Буэнос-Айреса: Серхио, отец Луиса, не может перестать плакать. И не он один: уже две недели мужчины по всей Аргентине плачут из-за любой мелочи, а женщины смеются. Кто-то сделал это нарочно. Чтобы узнать кто, пара летит в Буэнос-Айрес, где их ждут таинственный скипетр, чудовища из легенд, ожившие статуи… и самое грустное танго, которое Луис так и не решился станцевать с Наташей.",
+    "en": "One September night in Belgrade, Luis and Natasha get a call from Buenos Aires: Sergio, Luis's father, cannot stop crying. And he is not the only one: for two weeks men all over Argentina have been weeping over anything at all, while the women laugh. Someone did it on purpose. To find out who, the couple fly to Buenos Aires, where a mysterious sceptre, monsters of legend and statues that move await them… and the saddest tango, the one Luis never dared to dance with Natasha.",
+    "it": "Una notte di settembre a Belgrado, Luis e Natasha ricevono una telefonata da Buenos Aires: Sergio, il padre di Luis, non riesce a smettere di piangere. E non è il solo: da due settimane gli uomini di tutta l'Argentina piangono per qualsiasi cosa, mentre le donne ridono. Qualcuno l'ha fatto apposta. Per scoprire chi, la coppia vola a Buenos Aires, dove li aspettano uno scettro misterioso, mostri leggendari, statue che si muovono… e il tango più triste, che Luis non ha mai avuto il coraggio di ballare con Natasha."
+   },
+   "kind": {
+    "es": "Música de la novela",
+    "ru": "Музыка к роману",
+    "en": "Music from the novel",
+    "it": "Musica del romanzo"
+   },
+   "discs": [
+    {
+     "name": {
+      "es": "La hora salvaje: El tango más triste",
+      "ru": "La hora salvaje: El tango más triste",
+      "en": "La hora salvaje: El tango más triste",
+      "it": "La hora salvaje: El tango más triste"
+     },
+     "released": "2026-12-31",
+     "cover": "img/mundos/la-hora-salvaje-tango.jpg",
+     "tracks": [
+      {
+       "t": "Nunca me sacaste a bailar",
+       "src": "audio/la-hora-salvaje-tango/01-nunca-me-sacaste-a-bailar.mp3",
+       "up": "2026-12-31T12:50:32Z",
+       "d": "4:03",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "L",
+     "voice": "S"
+    }
+   ]
+  },
+  {
    "id": "lepestki",
    "repo": "zhenshchina-iz-lepestkov",
    "title": "Женщина из лепестков",
@@ -5020,15 +5075,16 @@ window.PORTAL={
     "it": "L'ora selvaggia"
    },
    "note": {
-    "es": "Luis y Natasha, de Belgrado a Mendoza y a las pirámides de Visoko",
-    "ru": "Луис и Наташа: от Белграда до Мендосы и пирамид Високо",
-    "en": "Luis and Natasha, from Belgrade to Mendoza and the pyramids of Visoko",
-    "it": "Luis e Natasha, da Belgrado a Mendoza e alle piramidi di Visoko"
+    "es": "Luis y Natasha, de Belgrado a Mendoza, a las pirámides de Visoko y a Buenos Aires",
+    "ru": "Луис и Наташа: от Белграда до Мендосы, пирамид Високо и Буэнос-Айреса",
+    "en": "Luis and Natasha, from Belgrade to Mendoza, the pyramids of Visoko and Buenos Aires",
+    "it": "Luis e Natasha, da Belgrado a Mendoza, alle piramidi di Visoko e a Buenos Aires"
    },
    "worlds": [
     "dikij",
     "duhi",
-    "piramidy"
+    "piramidy",
+    "tangotriste"
    ]
   },
   {
