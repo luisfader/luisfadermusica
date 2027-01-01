@@ -3700,6 +3700,62 @@ window.PORTAL={
    }
   },
   {
+   "id": "inverno",
+   "repo": "amore-d-inverno",
+   "title": "Amore d'inverno",
+   "lang": "it",
+   "author": "Roberto Fader",
+   "accent": "#6f9be0",
+   "place": {
+    "es": "El castillo de Valneve y el Bosque Blanco",
+    "ru": "Замок Вальневе и Белый лес",
+    "en": "Valneve Castle and the White Forest",
+    "it": "Il castello di Valneve e il Bosco Bianco"
+   },
+   "blurb": {
+    "es": "Murat tiene una misión: proteger a la princesa Nidia. Pero Nidia no quiere un guardia y tiene mil ideas para escaparse. Entre un té salado, un bosque peligroso y una gran sorpresa, los dos descubren que el coraje y el amor pueden cambiarlo todo.",
+    "ru": "У Мурата важное задание: охранять принцессу Нидию. Вот только Нидии телохранитель не нужен, зато у неё есть тысяча идей, как от него сбежать. Солёный чай, опасный лес и одна большая неожиданность — и оба узнают, что смелость и любовь могут изменить всё.",
+    "en": "Murat has a mission: to protect Princess Nidia. But Nidia doesn't want a guard, and she has a thousand ideas for getting away from him. Between a salty cup of tea, a dangerous forest and one big surprise, the two discover that courage and love can change everything.",
+    "it": "Murat ha una missione: proteggere la principessa Nidia. Ma Nidia non vuole una guardia e ha mille idee per scappare. Tra un tè salato, un bosco pericoloso e una grande sorpresa, i due scoprono che il coraggio e l'amore possono cambiare tutto."
+   },
+   "kind": {
+    "es": "Música de la novela",
+    "ru": "Музыка к роману",
+    "en": "Music from the novel",
+    "it": "Musica del romanzo"
+   },
+   "discs": [
+    {
+     "name": {
+      "es": "Amore d'inverno",
+      "ru": "Amore d'inverno",
+      "en": "Amore d'inverno",
+      "it": "Amore d'inverno"
+     },
+     "cover": "img/mundos/amore-d-inverno.jpg",
+     "released": "2027-01-01",
+     "tracks": [
+      {
+       "t": "Stella d'inverno",
+       "src": "https://luisfader.github.io/radiofader/audio/music/it/stella-d-inverno.mp3",
+       "up": "2027-01-01T23:50:00Z",
+       "d": "3:39",
+       "s": "Nidia cerca il fiore nel Bosco Bianco",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "A",
+     "voice": "S"
+    }
+   ],
+   "tr": {
+    "es": "Amor de invierno",
+    "ru": "Зимняя любовь",
+    "en": "Winter Love"
+   }
+  },
+  {
    "id": "zima",
    "repo": "zimnyaya-muzyka",
    "title": "Зимняя музыка",
