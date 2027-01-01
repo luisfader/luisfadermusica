@@ -531,7 +531,7 @@
      no se anuncia hasta ese día. Cada visitante puede ocultar un anuncio y no le vuelve a salir. */
   const NEW_DAYS = 21, DAY = 864e5;
   const relTime = d => d.released ? Date.parse(d.released + (d.released.length <= 10 ? "T00:00:00" : "")) : NaN;
-  const isNew = d => { const t = relTime(d), now = Date.now(); return t <= now && now - t < NEW_DAYS * DAY; };
+  const isNew = d => { if(d.nonew) return false; const t = relTime(d), now = Date.now(); return t <= now && now - t < NEW_DAYS * DAY; };
   const newKey = d => "fader-new-" + d.world.id + "-" + (d.world.discs.indexOf(d) + 1) + "-" + d.released;
   const newSeen = d => { try{ return localStorage.getItem(newKey(d)) === "1"; }catch(e){ return false; } };
   function renderNew(){
