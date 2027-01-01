@@ -11,6 +11,7 @@
    recientes (junto con las publicaciones del canal). Cada pista nueva debería llevarla.
    «nolast»: 1 en una pista la deja fuera de «Últimos» aunque sea nueva.
    «letras» y «blurb» (opcionales, en un disco): carpeta de letras/ y descripción propias, si no son las de la novela.
+   «indep» (en un mundo): 1 si es un álbum independiente, que no pertenece a ninguna novela.
    «ly»: la pista tiene letra en letras/<novela>/<archivo>.txt; «lyt»: traducciones disponibles. */
 window.PORTAL={
  "worlds": [
@@ -3692,6 +3693,121 @@ window.PORTAL={
     "ru": "Похититель сердец",
     "en": "Thief of Hearts"
    }
+  },
+  {
+   "id": "zima",
+   "repo": "zimnyaya-muzyka",
+   "title": "Зимняя музыка",
+   "lang": "ru",
+   "author": "Luis Fader",
+   "accent": "#7fa8e0",
+   "indep": 1,
+   "place": {
+    "es": "Fuera de las novelas",
+    "ru": "Вне романов",
+    "en": "Outside the novels",
+    "it": "Fuori dai romanzi"
+   },
+   "tr": {
+    "es": "Música de invierno",
+    "en": "Winter Music",
+    "it": "Musica d'inverno"
+   },
+   "blurb": {
+    "es": "Este álbum no es la banda sonora de ninguna novela: es música independiente de Luis Fader. Once instrumentales sobre el invierno, con nevadas nocturnas, ventiscas, un castillo de hielo y un beso en la nieve. Acá no hay personajes ni trama que seguir, así que la historia la pone quien escucha. Las piezas nacieron hacia 2023 y 2024 y salen reunidas en 2027, con el volumen emparejado para escucharlas de corrido.",
+    "ru": "Этот альбом — не саундтрек к роману, а самостоятельная музыка Луиса Фадера. Одиннадцать инструментальных пьес о зиме: ночной снегопад, метель, ледяной замок, поцелуй на снегу. Здесь нет ни героев, ни сюжета, и историю каждый слушатель придумывает сам. Пьесы появились примерно в 2023–2024 годах, а в 2027-м вышли вместе: громкость выровнена, чтобы альбом было приятно слушать целиком.",
+    "en": "This album is not the soundtrack to any novel: it is Luis Fader's independent music. Eleven instrumentals about winter, with snow falling at night, blizzards, an ice castle and a kiss in the snow. There are no characters or plot to follow here, so the story is up to the listener. The pieces date from around 2023 and 2024 and come out together in 2027, with their volume evened out so the album plays smoothly from start to finish.",
+    "it": "Questo album non è la colonna sonora di nessun romanzo: è musica indipendente di Luis Fader. Undici brani strumentali sull'inverno, tra nevicate notturne, bufere, un castello di ghiaccio e un bacio sulla neve. Qui non ci sono personaggi né una trama da seguire, quindi la storia la immagina chi ascolta. I brani sono nati intorno al 2023 e al 2024 ed escono insieme nel 2027, con il volume uniformato per ascoltarli tutti di seguito."
+   },
+   "kind": {
+    "es": "Música independiente",
+    "ru": "Самостоятельная музыка",
+    "en": "Independent music",
+    "it": "Musica indipendente"
+   },
+   "discs": [
+    {
+     "name": {
+      "es": "Зимняя музыка",
+      "ru": "Зимняя музыка",
+      "en": "Зимняя музыка",
+      "it": "Зимняя музыка"
+     },
+     "cover": "img/mundos/zimnyaya-muzyka.jpg",
+     "released": "2027-01-01",
+     "tracks": [
+      {
+       "t": "Ночной снегопад",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/01-nochnoj-snegopad.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "3:44"
+      },
+      {
+       "t": "Замороженные надежды",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/02-zamorozhennye-nadezhdy.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "3:31"
+      },
+      {
+       "t": "Лабиринт надежд",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/03-labirint-nadezhd.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "2:32"
+      },
+      {
+       "t": "Ледяной замок",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/04-ledyanoj-zamok.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "2:48"
+      },
+      {
+       "t": "Метель",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/05-metel.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "5:28"
+      },
+      {
+       "t": "Мороз",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/06-moroz.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "4:39"
+      },
+      {
+       "t": "На встречу",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/07-na-vstrechu.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "2:48"
+      },
+      {
+       "t": "Снежки",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/08-snezhki.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "4:16"
+      },
+      {
+       "t": "Снежный поцелуй",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/09-snezhnyj-poceluj.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "3:44"
+      },
+      {
+       "t": "Холодный выдох",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/10-holodnyj-vydoh.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "4:32"
+      },
+      {
+       "t": "Загадочная душа",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/zimnyaya-muzyka/11-zagadochnaya-dusha.mp3",
+       "up": "2027-01-01T14:32:00Z",
+       "d": "3:18"
+      }
+     ],
+     "pending": 0,
+     "mood": "MLMMFLEEALM",
+     "voice": "iiiiiiiiiii"
+    }
+   ]
   },
   {
    "id": "radio-ru",

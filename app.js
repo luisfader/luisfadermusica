@@ -5,7 +5,7 @@
   /* Ranking «Lo más escuchado»: dirección y clave pública (anon) del proyecto de Supabase.
      Vacío = la sección no aparece y no se cuenta nada. Ver supabase/ranking.sql */
   const RANKING = { url: "https://nvhzkbbjskibqotiwqee.supabase.co", key: "sb_publishable_kn8ScAq4TfpjyNsYh0gUdA_Wgp5LsOo" };
-  const SHORT = {misterio:"Misterio",corazonada:"Corazonada",horizonte:"Горизонт",volny:"Волны",predchuvstvie:"Предчувствие",onde:"Onde", ondas:"Ondas", zvezdy:"Звёзды", severnaya:"Север",momento:"Città", maschera:"Maschera", future:"Future", silenzio:"Silenzio", rezonans:"Резонанс", retrato:"Retrato", drakon:"Дракон", golos:"Голос", dikij:"Дикий час", piramidy:"Пирамиды", tangotriste:"El tango", scrittore:"Scrittore", ladro:"Ladro"};
+  const SHORT = {misterio:"Misterio",corazonada:"Corazonada",horizonte:"Горизонт",volny:"Волны",predchuvstvie:"Предчувствие",onde:"Onde", ondas:"Ondas", zvezdy:"Звёзды", severnaya:"Север",momento:"Città", maschera:"Maschera", future:"Future", silenzio:"Silenzio", rezonans:"Резонанс", retrato:"Retrato", drakon:"Дракон", golos:"Голос", dikij:"Дикий час", piramidy:"Пирамиды", tangotriste:"El tango", scrittore:"Scrittore", ladro:"Ladro", zima:"Зима"};
 
   /* Nombres de idiomas: [castellano, ruso, inglés, italiano] */
   const LN = {
@@ -26,7 +26,7 @@
   const S = {
     es:{
       newH:"Nuevo álbum", newOut:d=>"Salió el "+d, newSoon:"Ya está para escuchar", newClose:"Ocultar el anuncio", newBadge:"Nuevo",
-      viewPick:"Cómo ver los discos", viewAll:"Todos", viewSaga:"Por saga", sagaInfo:(n,d)=>n+(n===1?" novela":" novelas")+" · "+d+(d===1?" disco":" discos"), sagaDiscs:d=>d+(d===1?" disco":" discos"), sagaPlay:"Escuchar la saga", sagaOthers:"Otras novelas", sagaOthersP:"Bandas sonoras de un solo disco",
+      viewPick:"Cómo ver los discos", viewAll:"Todos", viewSaga:"Por saga", sagaInfo:(n,d)=>n+(n===1?" novela":" novelas")+" · "+d+(d===1?" disco":" discos"), sagaDiscs:d=>d+(d===1?" disco":" discos"), sagaPlay:"Escuchar la saga", sagaOthers:"Otras novelas", sagaOthersP:"Bandas sonoras de un solo disco", indepH:"Música independiente", indepP:"Álbumes que no pertenecen a ninguna novela",
       navLast:"Últimos", lastH:"Últimos", lastP:"Las dos pistas más recientes que se subieron al portal.", lastUp:d=>"Subida el "+d, lastOpen:"Abrir el disco", lastPost:"Ver la publicación", navCanal:"Canal", chanH:"Música nueva", chanP:"Canciones e instrumentales que van saliendo de a una, de las novelas o de cualquier otra cosa.", chanFrom:"Canal de Luis Fader", chanMore:"Ver publicaciones anteriores", chanShare:"Compartir", chanCopied:"Enlace copiado", chanLyrics:"Ver la letra",
       title:"Luis Fader — bandas sonoras de sus novelas",
       desc:"Las bandas sonoras de las novelas de Luis Fader en un solo lugar: Mendoza, la fortaleza turquesa, el horizonte después de la catástrofe, Verdegrado y Sinea.",
@@ -52,7 +52,7 @@
     },
     ru:{
       newH:"Новый альбом", newOut:d=>"Вышел "+d, newSoon:"Уже можно слушать", newClose:"Скрыть объявление", newBadge:"Новинка",
-      viewPick:"Как показывать альбомы", viewAll:"Все", viewSaga:"По сагам", sagaInfo:(n,d)=>ruPlural(n,"роман","романа","романов")+" · "+ruPlural(d,"альбом","альбома","альбомов"), sagaDiscs:d=>ruPlural(d,"альбом","альбома","альбомов"), sagaPlay:"Слушать сагу", sagaOthers:"Другие романы", sagaOthersP:"Саундтреки из одного альбома",
+      viewPick:"Как показывать альбомы", viewAll:"Все", viewSaga:"По сагам", sagaInfo:(n,d)=>ruPlural(n,"роман","романа","романов")+" · "+ruPlural(d,"альбом","альбома","альбомов"), sagaDiscs:d=>ruPlural(d,"альбом","альбома","альбомов"), sagaPlay:"Слушать сагу", sagaOthers:"Другие романы", sagaOthersP:"Саундтреки из одного альбома", indepH:"Самостоятельная музыка", indepP:"Альбомы, не связанные с романами",
       navLast:"Новое", lastH:"Последние", lastP:"Два трека, которые появились на портале последними.", lastUp:d=>"Добавлен "+d, lastOpen:"Открыть альбом", lastPost:"Открыть публикацию", navCanal:"Канал", chanH:"Новая музыка", chanP:"Песни и инструментальные треки, которые выходят по одному: из романов и не только.", chanFrom:"Канал Луиса Фадера", chanMore:"Показать предыдущие публикации", chanShare:"Поделиться", chanCopied:"Ссылка скопирована", chanLyrics:"Показать текст",
       title:"Луис Фадер — саундтреки к его романам",
       desc:"Саундтреки к романам Луиса Фадера в одном месте: Мендоса, бирюзовая крепость, горизонт после катастрофы, Вердеград и Синея.",
@@ -78,7 +78,7 @@
     },
     en:{
       newH:"New album", newOut:d=>"Out "+d, newSoon:"Out now", newClose:"Hide this announcement", newBadge:"New",
-      viewPick:"How to show the albums", viewAll:"All", viewSaga:"By saga", sagaInfo:(n,d)=>n+(n===1?" novel":" novels")+" · "+d+(d===1?" album":" albums"), sagaDiscs:d=>d+(d===1?" album":" albums"), sagaPlay:"Play the saga", sagaOthers:"Other novels", sagaOthersP:"Single-album soundtracks",
+      viewPick:"How to show the albums", viewAll:"All", viewSaga:"By saga", sagaInfo:(n,d)=>n+(n===1?" novel":" novels")+" · "+d+(d===1?" album":" albums"), sagaDiscs:d=>d+(d===1?" album":" albums"), sagaPlay:"Play the saga", sagaOthers:"Other novels", sagaOthersP:"Single-album soundtracks", indepH:"Independent music", indepP:"Albums that do not belong to any novel",
       navLast:"Latest", lastH:"Latest", lastP:"The two most recent tracks uploaded to the portal.", lastUp:d=>"Uploaded "+d, lastOpen:"Open the album", lastPost:"See the post", navCanal:"Channel", chanH:"New music", chanP:"Songs and instrumentals released one at a time, from the novels or from anywhere else.", chanFrom:"Luis Fader's channel", chanMore:"Show earlier posts", chanShare:"Share", chanCopied:"Link copied", chanLyrics:"Show the lyrics",
       title:"Luis Fader — soundtracks to his novels",
       desc:"The soundtracks to Luis Fader's novels in one place: Mendoza, the turquoise fortress, the horizon after the catastrophe, Verdegrad and Sinea.",
@@ -104,7 +104,7 @@
     },
     it:{
       newH:"Nuovo album", newOut:d=>"Uscito il "+d, newSoon:"Già da ascoltare", newClose:"Nascondi l'annuncio", newBadge:"Nuovo",
-      viewPick:"Come mostrare gli album", viewAll:"Tutti", viewSaga:"Per saga", sagaInfo:(n,d)=>n+(n===1?" romanzo":" romanzi")+" · "+d+(d===1?" album":" album"), sagaDiscs:d=>d+" album", sagaPlay:"Ascolta la saga", sagaOthers:"Altri romanzi", sagaOthersP:"Colonne sonore di un solo album",
+      viewPick:"Come mostrare gli album", viewAll:"Tutti", viewSaga:"Per saga", sagaInfo:(n,d)=>n+(n===1?" romanzo":" romanzi")+" · "+d+(d===1?" album":" album"), sagaDiscs:d=>d+" album", sagaPlay:"Ascolta la saga", sagaOthers:"Altri romanzi", sagaOthersP:"Colonne sonore di un solo album", indepH:"Musica indipendente", indepP:"Album che non appartengono a nessun romanzo",
       navLast:"Ultimi", lastH:"Ultimi", lastP:"Gli ultimi due brani caricati sul portale.", lastUp:d=>"Caricato il "+d, lastOpen:"Apri l'album", lastPost:"Vedi il post", navCanal:"Canale", chanH:"Musica nuova", chanP:"Canzoni e brani strumentali che escono uno alla volta, dai romanzi o da qualsiasi altra cosa.", chanFrom:"Il canale di Luis Fader", chanMore:"Mostra i post precedenti", chanShare:"Condividi", chanCopied:"Link copiato", chanLyrics:"Mostra il testo",
       title:"Luis Fader — le colonne sonore dei suoi romanzi",
       desc:"Le colonne sonore dei romanzi di Luis Fader in un solo posto: Mendoza, la fortezza turchese, l'orizzonte dopo la catastrofe, Verdegrado e Sinea.",
@@ -387,7 +387,7 @@
     $("#hero-tr").textContent = tx(w.tr && w.tr[L]);
     $("#hero-blurb").textContent = tx(w.blurb);
     $("#hero-tracks").href = albumHash(w.discs[0]);
-    $("#hero-count").textContent = tx(w.kind) + ". " + T.tracks(countTracks(w)) + ", " + inLang(w.lang) + ".";
+    $("#hero-count").textContent = tx(w.kind) + ". " + T.tracks(countTracks(w)) + (w.indep ? "" : ", " + inLang(w.lang)) + ".";
     heroState();
     if(fromUser){ try{ history.replaceState(null,"",location.search+"#"+w.id); }catch(e){} }
   }
@@ -551,7 +551,7 @@
         '<div class="new-text">'+
           '<p class="new-kicker"><span class="new-dot" aria-hidden="true"></span>'+esc(T.newH)+'<span class="new-when">'+esc(when)+'</span></p>'+
           '<h2 lang="'+esc(w.lang)+'"><a href="'+albumHash(d)+'" data-album="'+di+'">'+esc(name)+'</a></h2>'+
-          '<p class="new-sub">'+(!sameName(name, w) ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : '')+esc(discInfo(d))+'</p>'+
+          '<p class="new-sub">'+(!sameName(name, w) ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : w.indep ? esc(tx(w.kind))+' · ' : '')+esc(discInfo(d))+'</p>'+
           '<div class="new-actions"><button type="button" class="btn primary" data-playdisc="'+di+'">'+esc(T.listen)+'</button>'+
           '<a class="btn" href="'+albumHash(d)+'" data-album="'+di+'">'+esc(T.seeTracks)+'</a>'+
           '<button type="button" class="btn share-btn" data-sharedisc="'+di+'">'+SHARE_SVG+'<span>'+esc(T.chanShare)+'</span></button></div>'+
@@ -582,7 +582,7 @@
       '<a class="al-link" href="'+albumHash(d)+'" data-album="'+di+'" aria-label="'+esc(T.openAlbum(name))+'">'+
         '<span class="al-img"><img src="'+esc(d.cover)+'" alt="" loading="lazy" width="560" height="560">'+(isNew(d) ? '<span class="al-new">'+esc(T.newBadge)+'</span>' : '')+'</span>'+
         '<span class="al-name" lang="'+esc(w.lang)+'">'+esc(name)+'</span>'+
-        '<span class="al-sub">'+(!sameName(name, w) ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : '')+esc(T.tracks(d.tracks.length))+'</span>'+
+        '<span class="al-sub">'+(!sameName(name, w) ? '<span lang="'+esc(w.lang)+'">'+esc(w.title)+'</span> · ' : w.indep ? esc(tx(w.kind))+' · ' : '')+esc(T.tracks(d.tracks.length))+'</span>'+
       '</a>'+
       '<span class="al-sq"><button type="button" class="al-play" data-playdisc="'+di+'" aria-label="'+esc(T.playN(name))+'">'+PLAY_ICON+'</button></span>'+
     '</div>';
@@ -599,12 +599,12 @@
       '<div class="av-bar"><button type="button" class="av-back" id="av-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>'+esc(T.back)+'</span></button></div>'+
       '<div class="av-inner">'+
         '<div class="av-head">'+
-          '<img class="world-cover av-cover" src="'+esc(d.cover)+'" alt="'+esc(T.cover(name))+'" width="560" height="840">'+
+          '<img class="world-cover av-cover'+(w.indep ? " sq" : "")+'" src="'+esc(d.cover)+'" alt="'+esc(T.cover(name))+'" width="560" height="'+(w.indep ? 560 : 840)+'">'+
           '<div class="av-text">'+
-            '<p class="av-kicker">'+esc(w.radio ? tx(w.kind)+" · "+w.title : T.albumOf(w.title))+'</p>'+
+            '<p class="av-kicker">'+esc(w.indep ? tx(w.kind) : w.radio ? tx(w.kind)+" · "+w.title : T.albumOf(w.title))+'</p>'+
             '<h2 id="av-title" lang="'+esc(w.lang)+'">'+esc(name)+'</h2>'+
             (tr && sameName(name, w) ? '<p class="av-tr">'+esc(tr)+'</p>' : '')+
-            '<p class="av-meta"><b>'+esc(tx(w.place))+'</b>. '+esc(w.author)+', '+esc(inLang(w.lang))+'. '+esc(discInfo(d))+(d.note ? '. '+esc(tx(d.note)) : '')+'.</p>'+
+            '<p class="av-meta"><b>'+esc(tx(w.place))+'</b>. '+esc(w.author)+(w.indep ? '' : ', '+esc(inLang(w.lang)))+'. '+esc(discInfo(d))+(d.note ? '. '+esc(tx(d.note)) : '')+'.</p>'+
             '<p class="av-desc">'+esc(tx(d.blurb || w.blurb))+'</p>'+
             '<div class="av-actions"><button type="button" class="btn primary" data-playdisc="'+di+'"'+(getQueue("d"+di).length ? '' : ' disabled')+'>'+esc(T.listen)+'</button><button type="button" class="btn share-btn" data-sharedisc="'+di+'">'+SHARE_SVG+'<span>'+esc(T.chanShare)+'</span></button></div>'+
           '</div>'+
@@ -663,10 +663,11 @@
       if(!ws.length) return; ws.forEach(w => used.add(w));
       groups.push({key: "s:"+sg.id, name: tx(sg.name), note: tx(sg.note), worlds: ws});
     });
-    D.worlds.filter(w => !used.has(w) && w.discs.length > 1).forEach(w => { used.add(w);
+    D.worlds.filter(w => !used.has(w) && !w.indep && w.discs.length > 1).forEach(w => { used.add(w);
       groups.push({key: "s:"+w.id, name: w.title, lang: w.lang, note: w.tr && w.tr[L] || "", worlds: [w]}); });
-    const rest = D.worlds.filter(w => !used.has(w));
+    const rest = D.worlds.filter(w => !used.has(w) && !w.indep), indep = D.worlds.filter(w => w.indep);
     if(rest.length) groups.push({key: "s:otras", name: T.sagaOthers, note: T.sagaOthersP, worlds: rest, others: true});
+    if(indep.length) groups.push({key: "s:indep", name: T.indepH, note: T.indepP, worlds: indep, others: true});
     groups.forEach(g => { g.discs = g.worlds.flatMap(w => w.discs); queues[g.key] = g.discs.flatMap(d => queues["d"+discs.indexOf(d)] || []); });
     return groups;
   };
@@ -720,7 +721,7 @@
         '<span class="mc-name">'+esc(tx(m.name))+'</span><span class="mc-n">'+q.length+'</span>'+(playing ? '<span class="mc-on" aria-hidden="true"></span>' : '')+'</button>';
     }).join("");
     const m = D.mixes.find(x => x.id === mixSel), key = "m:"+m.id, q = getQueue(key);
-    const per = new Set(q.map(it => it.d.world)).size;
+    const per = new Set(q.map(it => it.d.world).filter(w => !w.indep)).size;
     const info = [T.tracks(q.length), minutes(q.map(it => it.d.tracks[it.t])), T.novels(per)].filter(Boolean).join(", ");
     $("#mix-list").style.setProperty("--w", m.color);
     $("#mix-list-t").textContent = T.mixList(tx(m.name), info);
