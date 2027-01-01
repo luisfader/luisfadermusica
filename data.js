@@ -3742,11 +3742,19 @@ window.PORTAL={
        "d": "3:39",
        "s": "Nidia cerca il fiore nel Bosco Bianco",
        "ly": 1
+      },
+      {
+       "t": "No, per amore",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/amore-d-inverno/no-per-amore.mp3",
+       "up": "2027-01-01T23:58:00Z",
+       "d": "3:18",
+       "s": "Murat parte nella tempesta",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "A",
-     "voice": "S"
+     "mood": "AA",
+     "voice": "SS"
     }
    ],
    "tr": {

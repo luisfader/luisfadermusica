@@ -44,7 +44,7 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 | Машина снов | ruso | en este mismo portal (`audio/mashina-snov/`) |
 | Lo scrittore | italiano | [radiofader-musica](https://robertfader4-pixel.github.io/radiofader-musica/) (`audio/music/it/`) |
 | Ladro di cuori | italiano | en este mismo portal (`audio/ladrodicuori/`); «Tu sei il mio segreto» suena desde [animaitaliana](https://luisfader.github.io/animaitaliana/) y está también en «Onda alla Fader: in onda», con el mismo MP3 |
-| Amore d'inverno | italiano | «Stella d'inverno» suena desde [radiofader](https://luisfader.github.io/radiofader/) (`audio/music/it/`) |
+| Amore d'inverno | italiano | «Stella d'inverno» suena desde [radiofader](https://luisfader.github.io/radiofader/) (`audio/music/it/`); «No, per amore», desde [radiofader-musica](https://robertfader4-pixel.github.io/radiofader-musica/) (`audio/music/album/amore-d-inverno/`) |
 
 ## Álbumes independientes
 
