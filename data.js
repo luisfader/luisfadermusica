@@ -3715,15 +3715,15 @@ window.PORTAL={
    },
    "blurb": {
     "es": "Este álbum no es la banda sonora de ninguna novela: es música independiente de Luis Fader. Once instrumentales sobre el invierno, con nevadas nocturnas, ventiscas, un castillo de hielo y un beso en la nieve. Acá no hay personajes ni trama que seguir, así que la historia la pone quien escucha. Las piezas nacieron hacia 2023 y 2024 y salen reunidas en 2027, con el volumen emparejado para escucharlas de corrido.",
-    "ru": "Этот альбом — не саундтрек к роману, а самостоятельная музыка Луиса Фадера. Одиннадцать инструментальных пьес о зиме: ночной снегопад, метель, ледяной замок, поцелуй на снегу. Здесь нет ни героев, ни сюжета, и историю каждый слушатель придумывает сам. Пьесы появились примерно в 2023–2024 годах, а в 2027-м вышли вместе: громкость выровнена, чтобы альбом было приятно слушать целиком.",
+    "ru": "Этот альбом — не саундтрек к роману, а независимая музыка Луиса Фадера. Одиннадцать инструментальных пьес о зиме: ночной снегопад, метель, ледяной замок, поцелуй на снегу. Здесь нет ни героев, ни сюжета, и историю каждый слушатель придумывает сам. Пьесы появились примерно в 2023–2024 годах, а в 2027-м вышли вместе: громкость выровнена, чтобы альбом было приятно слушать целиком.",
     "en": "This album is not the soundtrack to any novel: it is Luis Fader's independent music. Eleven instrumentals about winter, with snow falling at night, blizzards, an ice castle and a kiss in the snow. There are no characters or plot to follow here, so the story is up to the listener. The pieces date from around 2023 and 2024 and come out together in 2027, with their volume evened out so the album plays smoothly from start to finish.",
     "it": "Questo album non è la colonna sonora di nessun romanzo: è musica indipendente di Luis Fader. Undici brani strumentali sull'inverno, tra nevicate notturne, bufere, un castello di ghiaccio e un bacio sulla neve. Qui non ci sono personaggi né una trama da seguire, quindi la storia la immagina chi ascolta. I brani sono nati intorno al 2023 e al 2024 ed escono insieme nel 2027, con il volume uniformato per ascoltarli tutti di seguito."
    },
    "kind": {
-    "es": "Música independiente",
-    "ru": "Самостоятельная музыка",
-    "en": "Independent music",
-    "it": "Musica indipendente"
+    "es": "Álbum independiente",
+    "ru": "Независимый альбом",
+    "en": "Independent album",
+    "it": "Album indipendente"
    },
    "discs": [
     {

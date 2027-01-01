@@ -26,7 +26,7 @@
   const S = {
     es:{
       newH:"Nuevo álbum", newOut:d=>"Salió el "+d, newSoon:"Ya está para escuchar", newClose:"Ocultar el anuncio", newBadge:"Nuevo",
-      viewPick:"Cómo ver los discos", viewAll:"Todos", viewSaga:"Por saga", sagaInfo:(n,d)=>n+(n===1?" novela":" novelas")+" · "+d+(d===1?" disco":" discos"), sagaDiscs:d=>d+(d===1?" disco":" discos"), sagaPlay:"Escuchar la saga", sagaOthers:"Otras novelas", sagaOthersP:"Bandas sonoras de un solo disco", indepH:"Música independiente", indepP:"Álbumes que no pertenecen a ninguna novela",
+      viewPick:"Cómo ver los discos", viewAll:"Todos", viewSaga:"Por saga", sagaInfo:(n,d)=>n+(n===1?" novela":" novelas")+" · "+d+(d===1?" disco":" discos"), sagaDiscs:d=>d+(d===1?" disco":" discos"), sagaPlay:"Escuchar la saga", sagaOthers:"Otras novelas", sagaOthersP:"Bandas sonoras de un solo disco", indepH:"Álbumes independientes", indepP:"Álbumes que no pertenecen a ninguna novela",
       navLast:"Últimos", lastH:"Últimos", lastP:"Las dos pistas más recientes que se subieron al portal.", lastUp:d=>"Subida el "+d, lastOpen:"Abrir el disco", lastPost:"Ver la publicación", navCanal:"Canal", chanH:"Música nueva", chanP:"Canciones e instrumentales que van saliendo de a una, de las novelas o de cualquier otra cosa.", chanFrom:"Canal de Luis Fader", chanMore:"Ver publicaciones anteriores", chanShare:"Compartir", chanCopied:"Enlace copiado", chanLyrics:"Ver la letra",
       title:"Luis Fader — bandas sonoras de sus novelas",
       desc:"Las bandas sonoras de las novelas de Luis Fader en un solo lugar: Mendoza, la fortaleza turquesa, el horizonte después de la catástrofe, Verdegrado y Sinea.",
@@ -52,7 +52,7 @@
     },
     ru:{
       newH:"Новый альбом", newOut:d=>"Вышел "+d, newSoon:"Уже можно слушать", newClose:"Скрыть объявление", newBadge:"Новинка",
-      viewPick:"Как показывать альбомы", viewAll:"Все", viewSaga:"По сагам", sagaInfo:(n,d)=>ruPlural(n,"роман","романа","романов")+" · "+ruPlural(d,"альбом","альбома","альбомов"), sagaDiscs:d=>ruPlural(d,"альбом","альбома","альбомов"), sagaPlay:"Слушать сагу", sagaOthers:"Другие романы", sagaOthersP:"Саундтреки из одного альбома", indepH:"Самостоятельная музыка", indepP:"Альбомы, не связанные с романами",
+      viewPick:"Как показывать альбомы", viewAll:"Все", viewSaga:"По сагам", sagaInfo:(n,d)=>ruPlural(n,"роман","романа","романов")+" · "+ruPlural(d,"альбом","альбома","альбомов"), sagaDiscs:d=>ruPlural(d,"альбом","альбома","альбомов"), sagaPlay:"Слушать сагу", sagaOthers:"Другие романы", sagaOthersP:"Саундтреки из одного альбома", indepH:"Независимые альбомы", indepP:"Альбомы, не связанные с романами",
       navLast:"Новое", lastH:"Последние", lastP:"Два трека, которые появились на портале последними.", lastUp:d=>"Добавлен "+d, lastOpen:"Открыть альбом", lastPost:"Открыть публикацию", navCanal:"Канал", chanH:"Новая музыка", chanP:"Песни и инструментальные треки, которые выходят по одному: из романов и не только.", chanFrom:"Канал Луиса Фадера", chanMore:"Показать предыдущие публикации", chanShare:"Поделиться", chanCopied:"Ссылка скопирована", chanLyrics:"Показать текст",
       title:"Луис Фадер — саундтреки к его романам",
       desc:"Саундтреки к романам Луиса Фадера в одном месте: Мендоса, бирюзовая крепость, горизонт после катастрофы, Вердеград и Синея.",
@@ -78,7 +78,7 @@
     },
     en:{
       newH:"New album", newOut:d=>"Out "+d, newSoon:"Out now", newClose:"Hide this announcement", newBadge:"New",
-      viewPick:"How to show the albums", viewAll:"All", viewSaga:"By saga", sagaInfo:(n,d)=>n+(n===1?" novel":" novels")+" · "+d+(d===1?" album":" albums"), sagaDiscs:d=>d+(d===1?" album":" albums"), sagaPlay:"Play the saga", sagaOthers:"Other novels", sagaOthersP:"Single-album soundtracks", indepH:"Independent music", indepP:"Albums that do not belong to any novel",
+      viewPick:"How to show the albums", viewAll:"All", viewSaga:"By saga", sagaInfo:(n,d)=>n+(n===1?" novel":" novels")+" · "+d+(d===1?" album":" albums"), sagaDiscs:d=>d+(d===1?" album":" albums"), sagaPlay:"Play the saga", sagaOthers:"Other novels", sagaOthersP:"Single-album soundtracks", indepH:"Independent albums", indepP:"Albums that do not belong to any novel",
       navLast:"Latest", lastH:"Latest", lastP:"The two most recent tracks uploaded to the portal.", lastUp:d=>"Uploaded "+d, lastOpen:"Open the album", lastPost:"See the post", navCanal:"Channel", chanH:"New music", chanP:"Songs and instrumentals released one at a time, from the novels or from anywhere else.", chanFrom:"Luis Fader's channel", chanMore:"Show earlier posts", chanShare:"Share", chanCopied:"Link copied", chanLyrics:"Show the lyrics",
       title:"Luis Fader — soundtracks to his novels",
       desc:"The soundtracks to Luis Fader's novels in one place: Mendoza, the turquoise fortress, the horizon after the catastrophe, Verdegrad and Sinea.",
@@ -104,7 +104,7 @@
     },
     it:{
       newH:"Nuovo album", newOut:d=>"Uscito il "+d, newSoon:"Già da ascoltare", newClose:"Nascondi l'annuncio", newBadge:"Nuovo",
-      viewPick:"Come mostrare gli album", viewAll:"Tutti", viewSaga:"Per saga", sagaInfo:(n,d)=>n+(n===1?" romanzo":" romanzi")+" · "+d+(d===1?" album":" album"), sagaDiscs:d=>d+" album", sagaPlay:"Ascolta la saga", sagaOthers:"Altri romanzi", sagaOthersP:"Colonne sonore di un solo album", indepH:"Musica indipendente", indepP:"Album che non appartengono a nessun romanzo",
+      viewPick:"Come mostrare gli album", viewAll:"Tutti", viewSaga:"Per saga", sagaInfo:(n,d)=>n+(n===1?" romanzo":" romanzi")+" · "+d+(d===1?" album":" album"), sagaDiscs:d=>d+" album", sagaPlay:"Ascolta la saga", sagaOthers:"Altri romanzi", sagaOthersP:"Colonne sonore di un solo album", indepH:"Album indipendenti", indepP:"Album che non appartengono a nessun romanzo",
       navLast:"Ultimi", lastH:"Ultimi", lastP:"Gli ultimi due brani caricati sul portale.", lastUp:d=>"Caricato il "+d, lastOpen:"Apri l'album", lastPost:"Vedi il post", navCanal:"Canale", chanH:"Musica nuova", chanP:"Canzoni e brani strumentali che escono uno alla volta, dai romanzi o da qualsiasi altra cosa.", chanFrom:"Il canale di Luis Fader", chanMore:"Mostra i post precedenti", chanShare:"Condividi", chanCopied:"Link copiato", chanLyrics:"Mostra il testo",
       title:"Luis Fader — le colonne sonore dei suoi romanzi",
       desc:"Le colonne sonore dei romanzi di Luis Fader in un solo posto: Mendoza, la fortezza turchese, l'orizzonte dopo la catastrofe, Verdegrado e Sinea.",

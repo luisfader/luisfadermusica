@@ -47,7 +47,7 @@ Cada pista se reproduce desde el sitio de su novela, aunque el visitante nunca s
 
 ## Álbumes independientes
 
-**«Зимняя музыка»** (`#zima`, 2027) no pertenece a ninguna novela: son once instrumentales de Luis Fader de hacia 2023 y 2024, llevados todos a −16 LUFS. Los MP3 viven en [radiofader-musica](https://robertfader4-pixel.github.io/radiofader-musica/) (`audio/music/album/zimnyaya-muzyka/`), porque este repositorio está cerca del límite de 1 GB de GitHub Pages. Un mundo con `"indep": 1` en `data.js` se muestra como «Música independiente» en lugar de «Banda sonora de…», con la portada cuadrada, y en «Por saga» va en su propio grupo.
+**«Зимняя музыка»** (`#zima`, 2027) no pertenece a ninguna novela: son once instrumentales de Luis Fader de hacia 2023 y 2024, llevados todos a −16 LUFS. Los MP3 viven en [radiofader-musica](https://robertfader4-pixel.github.io/radiofader-musica/) (`audio/music/album/zimnyaya-muzyka/`), porque este repositorio está cerca del límite de 1 GB de GitHub Pages. Un mundo con `"indep": 1` en `data.js` se muestra como «Álbum independiente» en lugar de «Banda sonora de…», con la portada cuadrada, y en «Por saga» va en su propio grupo.
 
 ## Álbumes de las radios
 
