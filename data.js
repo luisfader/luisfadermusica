@@ -7,6 +7,7 @@
    varios discos que no esté en ninguna saga sale sola como grupo; las de un solo disco van juntas al final.
    «released» (AAAA-MM-DD): fecha de salida del disco; durante 21 días el portal lo anuncia
    arriba como «Nuevo álbum». Todo disco nuevo debería llevarla.
+   «nonew»: 1 en un disco lo saca de los nuevos (anuncio y marca «Nuevo») antes de los 21 días.
    «up» (fecha y hora, ISO): cuándo se subió la pista; la sección «Últimos» muestra las dos más
    recientes (junto con las publicaciones del canal). Cada pista nueva debería llevarla.
    «nolast»: 1 en una pista la deja fuera de «Últimos» aunque sea nueva.
@@ -3413,6 +3414,7 @@ window.PORTAL={
       "it": "La hora salvaje: El tango más triste"
      },
      "released": "2026-12-31",
+     "nonew": 1,
      "cover": "img/mundos/la-hora-salvaje-tango.jpg",
      "tracks": [
       {
@@ -3521,6 +3523,7 @@ window.PORTAL={
      },
      "cover": "img/mundos/mashina-snov.jpg",
      "released": "2026-12-13",
+     "nonew": 1,
      "tracks": [
       {
        "t": "Я вижу тебя во сне",
@@ -3571,6 +3574,7 @@ window.PORTAL={
      },
      "cover": "img/mundos/lo-scrittore.jpg",
      "released": "2026-12-22",
+     "nonew": 1,
      "tracks": [
       {
        "t": "Sinea di notte",
@@ -3651,6 +3655,7 @@ window.PORTAL={
      },
      "cover": "img/mundos/ladro-di-cuori.jpg",
      "released": "2026-12-28",
+     "nonew": 1,
      "tracks": [
       {
        "t": "Ora siamo amici",
