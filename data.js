@@ -2434,11 +2434,18 @@ window.PORTAL={
        "up": "2027-01-02T17:40:27Z",
        "d": "3:38",
        "ly": 1
+      },
+      {
+       "t": "Cupola di vetro",
+       "src": "https://robertfader4-pixel.github.io/radiomaschera/audio/canzoni/cupola-di-vetro.mp3",
+       "up": "2027-01-02T18:12:05Z",
+       "d": "3:38",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "FAAAE",
-     "voice": "SSSSS"
+     "mood": "FAAAEA",
+     "voice": "SSSSSS"
     }
    ],
    "oldIds": [
