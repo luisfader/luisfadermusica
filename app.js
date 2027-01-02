@@ -5,7 +5,7 @@
   /* Ranking «Lo más escuchado»: dirección y clave pública (anon) del proyecto de Supabase.
      Vacío = la sección no aparece y no se cuenta nada. Ver supabase/ranking.sql */
   const RANKING = { url: "https://nvhzkbbjskibqotiwqee.supabase.co", key: "sb_publishable_kn8ScAq4TfpjyNsYh0gUdA_Wgp5LsOo" };
-  const SHORT = {misterio:"Misterio",corazonada:"Corazonada",horizonte:"Горизонт",volny:"Волны",predchuvstvie:"Предчувствие",onde:"Onde", ondas:"Ondas", zvezdy:"Звёзды", severnaya:"Север",momento:"Città", maschera:"Maschera", future:"Future", silenzio:"Silenzio", rezonans:"Резонанс", retrato:"Retrato", drakon:"Дракон", golos:"Голос", dikij:"Дикий час", piramidy:"Пирамиды", tangotriste:"El tango", scrittore:"Scrittore", ladro:"Ladro", zima:"Зима", inverno:"Inverno"};
+  const SHORT = {misterio:"Misterio",corazonada:"Corazonada",horizonte:"Горизонт",volny:"Волны",predchuvstvie:"Предчувствие",onde:"Onde", ondas:"Ondas", zvezdy:"Звёзды", severnaya:"Север",momento:"Città", maschera:"Maschera", future:"Future", silenzio:"Silenzio", rezonans:"Резонанс", retrato:"Retrato", drakon:"Дракон", golos:"Голос", dikij:"Дикий час", piramidy:"Пирамиды", tangotriste:"El tango", scrittore:"Scrittore", ladro:"Ladro", zima:"Зима", inverno:"Inverno", podzemni:"Podzemní"};
 
   /* Nombres de idiomas: [castellano, ruso, inglés, italiano] */
   const LN = {
@@ -17,10 +17,10 @@
   };
   /* «en castellano», «на испанском», «in Spanish» */
   const IN = {
-    es:{es:"en castellano",ru:"en ruso",it:"en italiano",en:"en inglés",pt:"en portugués"},
-    ru:{es:"на испанском",ru:"на русском",it:"на итальянском",en:"на английском",pt:"на португальском"},
-    en:{es:"in Spanish",ru:"in Russian",it:"in Italian",en:"in English",pt:"in Portuguese"},
-    it:{es:"in spagnolo",ru:"in russo",it:"in italiano",en:"in inglese",pt:"in portoghese"}
+    es:{es:"en castellano",ru:"en ruso",it:"en italiano",en:"en inglés",pt:"en portugués",cs:"en checo"},
+    ru:{es:"на испанском",ru:"на русском",it:"на итальянском",en:"на английском",pt:"на португальском",cs:"на чешском"},
+    en:{es:"in Spanish",ru:"in Russian",it:"in Italian",en:"in English",pt:"in Portuguese",cs:"in Czech"},
+    it:{es:"in spagnolo",ru:"in russo",it:"in italiano",en:"in inglese",pt:"in portoghese",cs:"in ceco"}
   };
 
   const S = {
