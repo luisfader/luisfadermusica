@@ -3700,6 +3700,62 @@ window.PORTAL={
    }
   },
   {
+   "id": "podzemni",
+   "repo": "podzemni-tajemstvi",
+   "title": "Podzemní tajemství",
+   "lang": "cs",
+   "author": "Robert Fader",
+   "accent": "#c8404f",
+   "place": {
+    "es": "Praga y su ciudad subterránea",
+    "ru": "Прага и её подземелья",
+    "en": "Prague and the city beneath it",
+    "it": "Praga e la sua città sotterranea"
+   },
+   "blurb": {
+    "es": "Luis, un músico argentino, conoce a Jana en un café de Praga. Con Mark, detective y fotógrafo, y Lucie, guía de la ciudad, bajan a la Praga subterránea, donde la música de Luis despierta a la triste princesa Ludmila. Para salvar la ciudad harán falta una canción y una falda bordó bordada.",
+    "ru": "Луис, музыкант из Аргентины, знакомится с Яной в пражском кафе. Вместе с детективом и фотографом Марком и экскурсоводом Луцией они спускаются в подземелья Праги, где музыка Луиса пробуждает печальную принцессу Людмилу. Чтобы спасти город, понадобятся песня и бордовая юбка с вышивкой.",
+    "en": "Luis, a musician from Argentina, meets Jana in a Prague café. With Mark, a detective and photographer, and Lucie, a city guide, they go down into underground Prague, where Luis's music awakens the sad princess Ludmila. Saving the city will take a song and an embroidered burgundy skirt.",
+    "it": "Luis, un musicista argentino, incontra Jana in un caffè di Praga. Con Mark, detective e fotografo, e Lucie, guida della città, scendono nella Praga sotterranea, dove la musica di Luis risveglia la triste principessa Ludmila. Per salvare la città serviranno una canzone e una gonna bordeaux ricamata."
+   },
+   "kind": {
+    "es": "Música de la novela",
+    "ru": "Музыка к роману",
+    "en": "Music from the novel",
+    "it": "Musica del romanzo"
+   },
+   "discs": [
+    {
+     "name": {
+      "es": "Podzemní tajemství",
+      "ru": "Podzemní tajemství",
+      "en": "Podzemní tajemství",
+      "it": "Podzemní tajemství"
+     },
+     "cover": "img/mundos/podzemni-tajemstvi.jpg",
+     "released": "2027-01-02",
+     "tracks": [
+      {
+       "t": "Tanči na mostě",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/podzemni-tajemstvi/tanci-na-moste.mp3",
+       "up": "2027-01-02T01:15:00Z",
+       "d": "4:04",
+       "s": "Jana tančí na Karlově mostě",
+       "ly": 1
+      }
+     ],
+     "pending": 0,
+     "mood": "E",
+     "voice": "S"
+    }
+   ],
+   "tr": {
+    "es": "Misterio subterráneo",
+    "ru": "Подземная тайна",
+    "en": "Underground Mystery"
+   }
+  },
+  {
    "id": "inverno",
    "repo": "amore-d-inverno",
    "title": "Amore d'inverno",
