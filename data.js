@@ -3750,11 +3750,19 @@ window.PORTAL={
        "d": "3:18",
        "s": "Murat parte nella tempesta",
        "ly": 1
+      },
+      {
+       "t": "La primavera può aspettare",
+       "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/album/amore-d-inverno/la-primavera-puo-aspettare.mp3",
+       "up": "2027-01-02T00:08:00Z",
+       "d": "3:55",
+       "s": "Nidia e Murat nella serra, il finale",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "AA",
-     "voice": "SS"
+     "mood": "AAA",
+     "voice": "SSS"
     }
    ],
    "tr": {
