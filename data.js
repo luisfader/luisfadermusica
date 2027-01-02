@@ -2420,11 +2420,25 @@ window.PORTAL={
        "up": "2026-12-31T17:01:57Z",
        "d": "4:04",
        "ly": 1
+      },
+      {
+       "t": "Il labirinto dei tuoi baci",
+       "src": "https://robertfader4-pixel.github.io/radiomaschera/audio/canzoni/il-labirinto-dei-tuoi-baci.mp3",
+       "up": "2027-01-02T17:40:27Z",
+       "d": "3:40",
+       "ly": 1
+      },
+      {
+       "t": "Alba sulla Serenissima",
+       "src": "https://robertfader4-pixel.github.io/radiomaschera/audio/canzoni/alba-sulla-serenissima.mp3",
+       "up": "2027-01-02T17:40:27Z",
+       "d": "3:38",
+       "ly": 1
       }
      ],
      "pending": 0,
-     "mood": "FAA",
-     "voice": "SSS"
+     "mood": "FAAAE",
+     "voice": "SSSSS"
     }
    ],
    "oldIds": [
